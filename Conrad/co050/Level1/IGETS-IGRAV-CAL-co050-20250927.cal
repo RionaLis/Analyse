@@ -1,0 +1,17 @@
+Filename            : IGETS-SG-CAL-iGrav050-20250927.cal                          
+Station             : Conrad Observatory (CO), Austria              
+Instrument          : GWR iGrav-050                            
+Author              : B.Meurers (bruno.meurers@univie.ac.at)
+                      P.Arneitz (Patrick.arneitz@geosphere.at)     
+each line provides the date and any updated value such as gcal, pcal, the time lag, 
+their errors and 'applied since' date. The format is (a8,4f10.4,2f10.3,5x,a8)
+Scale factors valid until 20250514 and since 20250528 respectively as well as time lag
+have been estimated by comparing observed data and the local tidal model combined 
+with ATMACS model at CO, FG5 intercomparisons taken into account since 20250628
+yyyymmdd gcal(nm/s^2/V); err; pcal(hPa/V); err;   time lag(s); err;   applied since
+C**************************************************************************************
+20250514 -914.4393    0.2046    1.0000               8.613               20240416
+99999999 
+20250927 -914.1632    0.2323
+20250628 -913.8109    0.1859                                           
+20250927 -914.0066    0.2476    1.0000               8.613               20250528
