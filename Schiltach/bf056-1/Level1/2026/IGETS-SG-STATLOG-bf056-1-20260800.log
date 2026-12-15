@@ -1,0 +1,23 @@
+Filename            : IGETS-SG-STATLOG-bf056-1-20260800.log
+Station             : Black Forest Observatory, Schiltach, Germany
+Instrument          : SG-056_L
+Author              : clara.beck@gis.uni-stuttgart.de
+yyyymmdd hhmmss  commets
+C********************************************************
+77777777
+20260803 070600  cleared PPS, CLK and DAC status.
+20260805 103400  power cycle of LAN switch (LINKSYS) in the TREE,
+                 network connection to DAC is established
+20260805 104000  A data gap from 2026-08-05 06:25 to 2026-08-05 06:41 in both barometer
+                 and gravimeter data was filled in the same way as between 2026-06-23 and 
+                 2026-07-02,  for a detailed discrption see the .log file of June 2026,
+                 the RMS of the residuals of the fit are about 2e-5 V for the lower gravity
+                 sensor, 1e-5 V for the upper gravity sensor and 0.096 hPa for the barometer data
+20260806 074100  UIPC host has lost network connection
+20260829 080000  A data gap from 2026-08-06 06:25 to 2026-08-06 06:41 in both barometer
+                 and gravimeter data was filled in the same way as between 2026-06-23 and 
+                 2026-07-02,  for a detailed discrption see the .log file of June 2026,
+                 the RMS of the residuals of the fit are about 2e-5 V for the lower gravity
+                 sensor, 1e-5 V for the upper gravity sensor and 0.105 hPa for the barometer data
+20260806 092100  cleared alarms manually: CLK, PPS, DAC
+20260831 075308  cleared PPS and DATA Alarms manually

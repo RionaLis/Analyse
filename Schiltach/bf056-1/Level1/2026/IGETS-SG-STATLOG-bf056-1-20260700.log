@@ -1,0 +1,56 @@
+Filename            : IGETS-SG-STATLOG-bf056-1-20260700.log
+Station             : Black Forest Observatory, Schiltach, Germany
+Instrument          : SG-056_L
+Author              : clara.beck@gis.uni-stuttgart.de
+yyyymmdd hhmmss  commets
+C********************************************************
+77777777
+20260702 174600  Reformatted the CF card, CF-card produces an I/O error after writing 622MB
+                 of zeros to it. Still we use it, was we have no other CF card ready, 
+                 the DAC boots with two beeps, all Alarms stay off
+20260702 180000  The data gap from 2026-06-23 11:02 to 2026-07-02 17:35 in both barometer
+                 and gravimeter data was filled. For a detailed discrption see the .log file
+                 of June 2026
+20260703 062500  cleared PPS and data alarm status.
+20260709 113300  We are replacing the CF card in the controller because the installed card
+                 caused an I/O read/write error.
+20260709 143200  SG Membran is and remains relaxed
+20260709 144000  We experimented with three CF cards, but none of them worked: 
+                 the TERN refused to write to these cards.
+20260709 144000  The data gap from 2026-07-09 11:25 to 2026-07-09 14:36 in both barometer
+                 and gravimeter data was filled in the same way as between 2026-06-23 and 
+                 2026-07-02,  for a detailed discrption see the .log file of June 2026,
+                 the RMS of the residuals of the fit are about 1e-5 V for both gravity sensors
+                 and 0.078 hPa for the barometer data
+20260721 150013  cleared data alarm from Guatemala event.
+20260721 151300  New attempt with new CF card for controller:
+                 a new Transcend CompactFlash 133 2GB TS2GCF133, after installation 
+                 the controller writes the two files drpuser.txt and drpstore.txt to the CF card, 
+                 after that the boot process of the controller hangs
+20260221 161700  After reinserting the CF card into the controller, the controller now boots with a beep; 
+                 all data is restored, and the DCF time and PPS are OK.
+20260721 163000  The data gap from 2026-07-21 15:16  2026-07-21 16:21 in both barometer
+                 and gravimeter data was filled in the same way as between 2026-06-23 and 
+                 2026-07-02,  for a detailed discrption see the .log file of June 2026,
+                 the RMS of the residuals of the fit are about 1e-5 V for both gravity sensors
+                 and 0.088 hPa for the barometer data
+20260727 085100  replugged CAT5 cable between switch (in TREE) and UIPC host (Fit2PC) at both ends,
+                 using a differnt port at the switch, LAN connection is operational
+20260727 090000  A data gap from 2026-07-27 05:58 to 2026-07-27 06:14 in both barometer
+                 and gravimeter data was filled in the same way as between 2026-06-23 and 
+                 2026-07-02,  for a detailed discrption see the .log file of June 2026,
+                 the RMS of the residuals of the fit are about 1e-5 V for both gravity sensors
+                 and 0.113 hPa for the barometer data
+20260729 095300  UIPC host cannot be reached from mine LAN
+20260729 100100  used the repair button in the Windows System network settings
+                 for the local area connection without success
+20260729 100200  I cannot ping the DAC from the UIPC host, although the DAC can be pinged from external
+20260729 131900  data is coming in from DAC, this takes a long time, and the UIPC causes a mess
+                 in the data files (data in files with wrong filename)
+20260729 140000  A data gap from 2026-07-29 05:58 to 2026-07-29 06:14 in both barometer
+                 and gravimeter data was filled in the same way as between 2026-06-23 and 
+                 2026-07-02,  for a detailed discrption see the .log file of June 2026,
+                 the RMS of the residuals of the fit are about 3e-5 V for the lower gravity
+                 sensor, 1e-5 V for the upper gravity sensor and 0.099 hPa for the barometer data
+
+

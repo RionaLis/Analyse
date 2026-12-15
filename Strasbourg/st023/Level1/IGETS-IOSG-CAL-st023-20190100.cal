@@ -1,0 +1,11 @@
+Filename            : IGETS-IOSG-CAL-st023-20190100.cal
+Station             : Strasbourg, France              
+Instrument          : GWR IOSG 23                            
+Author              : J.-P. Boy (jeanpaul.boy@unistra.fr)      
+each line gives the date and any updated value such as gcal, pcal, the time lag, 
+their errors and 'applied since' date. The format is (a8,4f10.4,2f10.3,5x,a8) 
+yyyymmdd gcal(nm/s^2/V); err; pcal(hPa/V); err;   time lag(s); err;   applied since
+C*********************************************
+77777777
+20160201 -451.0000    1.0000    1.0000    0.0000     5.800     0.100
+99999999

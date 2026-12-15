@@ -1,0 +1,15 @@
+This work is freely available under a Creative Commons - Attribution 4.0 (CC-BY) Licence. 
+When using the dataset please cite this DOI: 
+https://doi.org/10.5880/BFO
+Filename            : IGETS-SG-CAL-bf056-1-20210100.cal                          
+Station             : Black Forest Observatory, Schiltach, Germany              
+Instrument          : GWR OSG-056_L
+Author              : C. Beck (clara.beck@gis.uni-stuttgart.de)
+each line gives the date and any updated value such as gcal, pcal, the time lag, 
+their errors and 'applied since' date. The format is (a8,4f10.4,2f10.3,5x,a8) 
+yyyymmdd gcal(nm/s^2/V); err; pcal(hPa/V); err;   time lag(s); err;   applied since
+C**************************************************************************************
+20091001 -400.6600    0.3000     1.000      .000     9.650     0.050     20091001
+20101118 -401.1000    0.3000
+20250224 -401.1000    0.3000     1.000      .000     9.650     0.050     20091001
+99999999

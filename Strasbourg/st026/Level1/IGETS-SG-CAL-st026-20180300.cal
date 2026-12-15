@@ -1,0 +1,17 @@
+Filename            : IGETS-SG-CAL-st026-20180300.cal
+Station             : Strasbourg, France              
+Instrument          : GWR SG 026                            
+Author              : J.-P. Boy (jeanpaul.boy@unistra.fr)      
+each line gives the date and any updated value such as gcal, pcal, the time lag, 
+their errors and 'applied since' date. The format is (a8,4f10.4,2f10.3,5x,a8) 
+yyyymmdd gcal(nm/s^2/V); err; pcal(hPa/V); err;   time lag(s); err;   applied since
+C**************************************************************************************
+19970101 -792.0000    1.0000  200.0000    1.0000    31.700     0.010
+19971210 -792.0000    1.0000  200.0000    1.0000    17.180     0.010
+19980528 -792.0000    1.0000  200.0000    1.0000    31.700     0.010
+19980612 -792.0000    1.0000  200.0000    1.0000    17.180     0.010
+19980812 -792.0000    1.0000  200.0000    1.0000    31.700     0.010
+19980821 -792.0000    1.0000  200.0000    1.0000    17.180     0.010
+19990922 -792.0000    1.0000   22.2222    0.1000    17.180     0.010
+20100426 -792.0000    1.0000    1.0000    0.0001     9.700     0.400
+99999999

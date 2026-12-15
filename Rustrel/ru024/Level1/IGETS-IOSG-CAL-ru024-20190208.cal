@@ -1,0 +1,11 @@
+Filename            : IGETS-IOSG-CAL-ru024-20190208.cal
+Station             : Rustrel, France
+Instrument          : iOSG 024
+Author              : S. Rosat (severine.rosat@unistra.fr)
+each line gives the date and any updated value such as gcal, pcal, the time lag,
+their standard deviations and 'applied since' date. the format is (a8,6f10.3,5x,a8)
+This .cal file is a priliminary one, it will be improved, particularly in terms of uncertainty
+yyyymmdd gcal(nm/s^2/V); std; pcal(hPa/V); std; time lag(s); std; applied since
+C**********************************************************************************
+20150901  -451.0000   2.0000     1.0000    0.0001                     20150901
+99999999
