@@ -1,0 +1,17 @@
+Filename : IGETS-SG-CAL-pe050-20200900.cal
+Station : Pecny, Czech Republic
+Instrument : GWR OSG-050
+Author : Vojtech Palinkas (vojtech.palinkas@pecny.cz)
+
+OSG-050 was moved to the new laboratory at Pecny in 31.10.2017
+
+each line gives the date and any updated value such as gcal, pcal, the time lag,
+their standard deviations and 'applied since' date. the format is (a8,6f10.3,5x,a8)
+yyyymmdd gcal(nm/s^2/V); std; pcal(hPa/V); std; time lag(s); std; applied since
+C**********************************************************************************
+20070501  -733.890     0.700     1.000     0.010     8.860     0.020     20070501
+20090101  -733.890     0.500
+20090100  -733.890     0.500     1.000     0.010     8.860     0.020     20070501
+20110301  -733.500     0.200     1.000     0.006
+20110301  -733.500     0.200     1.000     0.006     8.860     0.020     20070501
+99999999

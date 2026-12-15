@@ -1,0 +1,20 @@
+Filename            : PE170100.LOG
+Station             : Pecny, Czech Republic
+Instrument          : GWR OSG-050
+Author              : vojtech.palinkas@pecny.cz
+yyyymmdd hhmmss   comment
+C*******************************************************************************
+77777777
+20170103 103140 DAC does't communicate and trigger LEDs permanently ON. Power cycle of DAC. Start send data from midnight 00:00:01 of 2017-01-03 (probably bad
+20170103 103140 epoch). After wake up time GPS, the epoch time is OK (10:30:40...)
+20170104 150500 DAC problem.
+20170104 190000 DAC is running.
+20170116 175238 The new CF card with GWRDAC.BIN was installed to DAC3. Server operating system was updated by Service Pack R2. Now we wait to CF card
+20170116 175238 initialization. Jakub
+20170116 185424 Logging is running. Alarm levels setting.
+20170125 170904 From about 09:27UT today +15V DC from GEP3 power supply are bad. Tilts are wrong, gravity sigal also. From now - temporary repair by steps from E.
+20170125 170904 Brinton mail (power of thermal levelers, manual setting of zero tilt position...)
+20170125 173955 Unfortunatelly, the manual levelling OK, but reconnection goes to wrong state. Now, the automatic levelling is ot working. Gravity data bad.
+20170126 090000 tilt compensated manually.
+20170131 123020 tilt compensated manually
+99999999

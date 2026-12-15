@@ -1,0 +1,78 @@
+Filename            : PE171100.LOG
+Station             : Pecny, Czech Republic
+Instrument          : GWR OSG-050
+Author              : vojtech.palinkas@pecny.cz
+yyyymmdd hhmmss   comment
+C*******************************************************************************
+77777777
+20171101 085850 DAC not working. Installed new CF card, did not fix problem. Found battery on DAC tern controller had no voltage. Searching for a way to replace.
+20171101 090004 He Gas voltage value is 6.02 and diaphragm is loose indicating pressure is controlling. Cant determine heater control value because DAC is not working. Decide to start gas injection in order to begin refilling.
+20171101 091017 Gas flow to Dewar started. Purged gas hose lines with He to get rid of air in lines. Instlled low pressure regulator ad adjusted so diaphragm is slightly inflated and gas pressure is at 6.35V. Wait for equilibration and test popoff valve for leaking later.
+20171101 145322 Replaced Battery and CF card on DAC and now it is working. Was NOT necessary to FLASH DAC EEPROM after replacing battery. 
+20171101 150011 Preparing to re-center sphere. Current position is +7.52V on BD4 OLD FINAL Current vlues for 14-02-2007: UC = 3.9800, LC  = 3.8210 6x pulses of guards simultaneously. Note we are now at higher elevation and expected delta-g is about 2.6mGal / 73uGal/volt = 36.3 volts in Run...This could be responsible for at least part of the upward movement of the sphere during transport
+20171101 150123 Decide to release small amount of gas from getter to reduce possability of a quench. First try auto getter heater for 5 sec and watch heater power to see if any gas is released.
+20171101 150751 Getter heater for 5 sec 2x almost no effect,  next try 10 sec
+20171101 151204 getter heater 10 sec 1 x ,  small effect,  next try 15 sec
+20171101 151808 getter heater 15 1x had also small effect, try 20 sec 1x next
+20171101 154141 LC pilse 1 x 2.5ms:   3.8210 up
+20171101 154241 3.8200  down
+20171101 155804 3.8190  down slowly for several pulses then down hard. Try to bring back up with 3.8210
+20171101 155950 3.8210  up
+20171101 160106 3.8205  up
+20171101 164906 5.03V Med FB  BD6, LC3.8205 to zero and pulse guards 4.15V, Delta is 0.88v, 4.65 => 6.11 = 1.46 whenn energizing, make target +1.4, 3.8201 down, 3.8202  down, 1.213 => -0.09 LC off delta = 1.30, 3.8205 up, 3.8200 down
+20171102 080806 3.8200 down
+20171102 080806 3.8202 no change
+20171102 080806 3.8201down
+20171102 080806 3.8204  up
+20171102 080806 1.084 mfb  1x guards at 2.5ms
+20171102 080806 0.900  mfb   2x guards at 2.5ms
+20171102 080806 0.660  mfb   3x guards at 2.5ms
+20171102 080806 0.5xx  mfb   4x guards at 2.5ms
+20171102 080806 0.250 mfb   5x guards at 2.5ms
+20171102 080806 0.15 mfb   6x guards at 2.5ms   = +3.2V run
+20171102 080806 -0.90 mfb   7x guards at 2.5ms   = -1.6V run
+20171102 080806 try 6x again
+20171102 080806 0.10 mfb   6x guards at 2.5ms   = +2.6V run
+20171102 080806 try 6x @ 2.6ms
+20171102 080806 0.10 mfb   6x guards at 2.6ms   = +2.5V run
+20171102 080806 try 6x @ 3.0ms
+20171102 080806 0.10 mfb   6x guards at 3.0ms   = +V run
+20171102 080806 ...this was last night...forgot to add to log
+20171102 081918 Liquefaction rate: 57.649% /10hours *24 = 4.7/day
+20171102 084137 Gravity Signal is now +2.8 volts with nominal tidal value of +0.1v. Decide to try and center closer to 0V.
+20171102 084726 add gas from getter on for 25sec
+20171102 102821 Heater pulser centering method continued:
+20171102 102821 0.14 mfb   starting poin
+20171102 102821 check effect with 1 x pulses
+20171102 102821 1x at 3.0 ms
+20171102 102821 1.12 mfb 1x guards at 3.0ms
+20171102 102821 1.12 mfb 6x guards at 3.5ms
+20171102 102821 1.12mfb 6x guards at 4.5ms
+20171102 102821 -0.06 mfb 7x guards at 2.5ms  = -1.2 in RUN
+20171102 102821 Try unplugging temp FB alow slight cool then same # pulses to get slightly closer to 0
+20171102 102821 unplug Temp FB then  +0.05 mfb 6x guards at 2.5ms
+20171102 102821 Last t ime the temp cooled to -0.005 temp<6k with Temp Feedbac was unplugged prior to pulsing
+20171102 102821 This was too much
+20171102 102821 This time try unplugging temp FB alow slight cool then pulse when Temp<6K reaches -0.002  this aallws max temp to reac +0.062 on temp <6K
+20171102 102821 -0.04 mfb 7x guards at 2.5ms  = -0.4 in RUN
+20171102 102821 OK...just right
+20171102 103435 FINAL CURRENTS AND CENTERING INFORMATION
+20171102 103435 UC:  3.9800 (NOT CHANGED FROM BEFORE...NO adjustments were made)
+20171102 103435 LC:   3.8204 A (up)
+20171102 103435 Centering:  pulse LG@2.5ms / UG@10ms 7X with Temp FB unplugged and cooled to Temp<6K -0.002V
+20171102 104123 LHe sampling changed from 1-hour 2-hour
+20171102 123148 Turn off DAC to install cover
+20171102 125009 For installing cover it was not needed to turn DAC off, just disconnect ethernet and observed the offline and downloading of buffered data correctly. All appeared to work correctly.
+20171102 125047 Next test power cycling of DAC. DAC OFF
+20171102 125128 DAC ON
+20171102 125558 DAC power cyle was OK.  System resumed normal operation.
+20171102 130722 Turn off Liquefaction gas for quick check that system comes into cotrol
+20171102 134115 Tune Dewar pressure set point.
+20171102 134115 Use knobs at top of frame to center coldhead so thgat diphragam is at most relaxed poition.
+20171102 134115 Final value 0.032 PSI.
+20171102 134359 Open liquefaction valve to continue filling 
+20171106 200502 No status mails received. Add mail address for tests.  
+20171109 061216 Mails are working. Deleted added mail addresses.
+20171109 062226 Dewar He gas valve closed. Gas cylinder empty. LHe level 82.0
+99999999
+ 

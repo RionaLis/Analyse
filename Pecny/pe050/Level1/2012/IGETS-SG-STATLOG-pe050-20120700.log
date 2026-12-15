@@ -1,0 +1,32 @@
+Filename            : PE120700.LOG
+Station             : Pecny, Czech Republic
+Instrument          : GWR OSG-050
+Author              : vojtech.palinkas@pecny.cz
+yyyymmdd hhmmss   comment
+C*******************************************************************************
+77777777
+20120703 014600 No RAW data are registered since this time. However, the meter works well.
+20120709 094000 Restart of UIPC - no change.
+20120710 095200 Reset of DAC, checking of fuses - no change.
+20120711 060800 GEP3 turned of for 10 sec - no change.
+20120713 233940 NOte:  There appears to be no comunication between DAC and UIPC at all.  This is different from the screen shots sent to GWR previously.
+20120713 233940 ....Eric
+20120716 132500 Compressor turned OFF.
+20120716 164241 DAC-3 has been modified  by new trigger wiring and the firmware has been updated on the CF card
+20120716 164434 The GEP-3 Remote has been replaced by the new model
+20120716 174241 Compressor turned ON.
+20120716 182423 Hello from GWR
+20120716 182423 ....EB
+20120716 182750 Have you had a chance to make screen shots of the current UIPC setups?
+20120716 182750 ...EB
+20120716 184352 Hello, screenshots have been done and also the *.cfg files are saved.
+20120716 184352 
+20120716 184827 The UIPC software will be unistalled now...
+20120716 200659 UIPC software has been updated ver.09072012
+20120716 201543 Hi Eric, the new UIPC software was installed. However, there is no communication between DAC and UIPC via serial RS422. We will try the
+20120716 201543 communication via Ethernet.
+20120716 213800 Serial communication doesn't work. Ethernet communication UIPC-DAC is used.
+20120723 092000 excursion in the registration room, 3 people, 09:20-09:30
+99999999
+
+

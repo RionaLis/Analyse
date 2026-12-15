@@ -1,0 +1,2212 @@
+Filename:                    IGETS-SG-STATLOG-os054-20241000.log
+Station:                   Onsala, Sweden
+Instrument:                   GWR OSG 054
+Author:                 (hgs@chalmers.se)
+yyyymmdd hhmmss   comment
+C********************************************
+77777777
+20241001 000101 ********* Daily User Log start **********
+20241001 063330 user:Administrator:
+20241001 063330 >  Update of LHE filling: 84.350V
+20241001 063330 >  Will increase the valve to 1/4 turn
+20241001 063330 -----------------------------------
+20241001 082510 user:Administrator:
+20241001 082510 >  Update of LHe filling: 84.497V
+20241001 082510 -----------------------------------
+20241001 110659 user:Administrator:
+20241001 110659 >  Update of LHe filling: 84.656V
+20241001 110659 -----------------------------------
+20241001 153530 user:Administrator:
+20241001 153530 >  Update of LHe filling: 84.927 V
+20241001 153530 -----------------------------------
+20241001 204611 user:Administrator:
+20241001 204611 >  Update of LHe filling: 85.305 V
+20241001 204611 -----------------------------------
+20241001 235959 ********* Daily User Log end **********
+20241001 000021 user:none -- Voltage Standard Monthly internal calibration start.
+20241001 000101 user:none -- ********* Daily System Log start **********
+20241001 000101 user:none -- System id o054, System data root directory C:.
+20241001 000101 user:none -- UIPC Program code version Build 20110811A
+20241001 000101 user:none -- UIPC Program code Released Aug 11, 2011
+20241001 000101 user:none -- DAC Program code version 3.26 (C) 2010 
+20241001 000101 user:none -- DAC Program code release 16 Mar 2012 
+20241001 000101 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241001 000101 user:none -- 
+20241001 000101 user:none -- Bridging Gravity signals during Vstd readings.
+20241001 000101 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241001 000101 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241001 000101 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241001 000101 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241001 000101 user:none -- 
+20241001 000101 user:none -- DAC Status = Active
+20241001 000101 user:none -- GPS Status = Active
+20241001 000101 user:none -- PPS = GPS PPS
+20241001 000101 user:none -- Clock = GPS Clock
+20241001 000101 user:none -- 
+20241001 000101 user:none -- Disk Status: 80.22 Gbytes Free 
+20241001 000101 user:none -- 
+20241001 000101 user:none -- Data storage format is TSF.
+20241001 000101 user:none -- Data storage for G2 enabled.
+20241001 000101 user:none -- Data storage for B2 disabled.
+20241001 000101 user:none -- 
+20241001 000101 user:none -- Mail message 14 connection failed.
+20241001 001545 user:none -- Daily zip of RAW, for G1
+20241001 001630 user:none -- Daily zip of RAW, for A1
+20241001 001715 user:none -- Daily zip of RAW, for A2
+20241001 001800 user:none -- Daily zip of RAW, for V1 aborted, file not found.
+20241001 001845 user:none -- Daily zip of RAW, for L1
+20241001 001930 user:none -- Daily zip of RAW, for L2
+20241001 002015 user:none -- Daily zip of RAW, for H1 aborted, file not found.
+20241001 002100 user:none -- Daily zip of FLT, for F1
+20241001 002145 user:none -- Daily zip of FLT, for F5
+20241001 002230 user:none -- Daily zip of CLC, for C1
+20241001 010006 user:none -- UPS report: (Unit ID "EY224FV001")
+20241001 010006 user:none -- UPS report: {Inverter: On}
+20241001 010106 user:none -- UPS report: (Unit ID "EY224FV001")
+20241001 010106 user:none -- UPS report: {Inverter: Off}
+20241001 063157 user:Administrator -- Login of user Administrator.
+20241001 094552 user:Administrator -- Automatic logout of user Administrator.
+20241001 110606 user:Administrator -- Login of user Administrator.
+20241001 115912 user:Administrator -- Automatic logout of user Administrator.
+20241001 153306 user:Administrator -- Login of user Administrator.
+20241001 160250 user:Administrator -- Automatic logout of user Administrator.
+20241001 204336 user:Administrator -- Login of user Administrator.
+20241001 211320 user:Administrator -- Automatic logout of user Administrator.
+20241001 235959 user:none -- ********* Daily System Log end of day Report (start) **********
+20241001 235959 user:none -- System id o054, System data root directory C:.
+20241001 235959 user:none -- UIPC Program code version Build 20110811A
+20241001 235959 user:none -- UIPC Program code Released Aug 11, 2011
+20241001 235959 user:none -- DAC Program code version 3.26 (C) 2010 
+20241001 235959 user:none -- DAC Program code release 16 Mar 2012 
+20241001 235959 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241001 235959 user:none -- 
+20241001 235959 user:none -- Bridging Gravity signals during Vstd readings.
+20241001 235959 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241001 235959 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241001 235959 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241001 235959 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241001 235959 user:none -- 
+20241001 235959 user:none -- DAC Status = Active
+20241001 235959 user:none -- GPS Status = Active
+20241001 235959 user:none -- PPS = GPS PPS
+20241001 235959 user:none -- Clock = GPS Clock
+20241001 235959 user:none -- 
+20241001 235959 user:none -- Disk Status: 80.15 Gbytes Free 
+20241001 235959 user:none -- 
+20241001 235959 user:none -- Data storage format is TSF.
+20241001 235959 user:none -- Data storage for G2 enabled.
+20241001 235959 user:none -- Data storage for B2 disabled.
+20241001 235959 user:none -- 
+20241001 235959 user:none -- ********* Daily System Log end of day Report (end) **********
+20241002 000101 ********* Daily User Log start **********
+20241002 070445 user:Administrator:
+20241002 070445 >  Update of LHe filling: 86.021V
+20241002 070445 -----------------------------------
+20241002 070628 user:Administrator:
+20241002 070628 >  Increasing pressure from main flask from 6.5 to 7 Bar
+20241002 070628 -----------------------------------
+20241002 093038 user:Administrator:
+20241002 093038 >  Update of LHe filling: 86.168V
+20241002 093038 -----------------------------------
+20241002 093301 user:Administrator:
+20241002 093301 >  incresed the regulator to manifold on the wall by about 1/8 turn
+20241002 093301 -----------------------------------
+20241002 093357 user:Administrator:
+20241002 093357 >  pressure drops from 0.032 to 0.029
+20241002 093357 -----------------------------------
+20241002 094003 user:Administrator:
+20241002 094003 >  pressure keeps dropping. Tested to decrease on the regulator, but with no result. Back to initial setting.
+20241002 094003 -----------------------------------
+20241002 094127 user:Administrator:
+20241002 094127 >  Also changing the main flask regulator to around 6.5 Bar to see where it settles
+20241002 094127 -----------------------------------
+20241002 103243 user:Administrator:
+20241002 103243 >  Update LHe filling: 86.240 V
+20241002 103243 -----------------------------------
+20241002 140746 user:Administrator:
+20241002 140746 >  Update LHe filling: 86.500 V
+20241002 140746 -----------------------------------
+20241002 151756 user:Administrator:
+20241002 151756 >  New reading LHe fill, unknown whether there was another measurement
+20241002 151756 >  (the LHe tab's content is void and the measurement shown there is outdated).
+20241002 151756 >  At 15:15 UTC:  86.579 V
+20241002 151756  
+20241002 151756 -----------------------------------
+20241002 221654 user:Administrator:
+20241002 221654 >  Did the usual LHe measurement, 4 samples 10 s apart.
+20241002 221654 >  Level value turned quickly up to 100 0x1.22ee87p-924nd Dewar-P to 0.06 PSI
+20241002 221654 >  Dewar-P went back to 0.03 after a few minutes  (lower than normal but welcome)
+20241002 221654 >  New measurement needed. /HGS
+20241002 221654  
+20241002 221654 -----------------------------------
+20241002 222118 user:Administrator:
+20241002 222118 >  New measurement LHe, now only two cycles
+20241002 222118 >  Level 87.115 V
+20241002 222118 >  FROM NOW ON, ONLY TWO CYCLES PLEASE!
+20241002 222118 >  /HGS
+20241002 222118 -----------------------------------
+20241002 235959 ********* Daily User Log end **********
+20241002 000101 user:none -- ********* Daily System Log start **********
+20241002 000101 user:none -- System id o054, System data root directory C:.
+20241002 000101 user:none -- UIPC Program code version Build 20110811A
+20241002 000101 user:none -- UIPC Program code Released Aug 11, 2011
+20241002 000101 user:none -- DAC Program code version 3.26 (C) 2010 
+20241002 000101 user:none -- DAC Program code release 16 Mar 2012 
+20241002 000101 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241002 000101 user:none -- 
+20241002 000101 user:none -- Bridging Gravity signals during Vstd readings.
+20241002 000101 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241002 000101 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241002 000101 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241002 000101 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241002 000101 user:none -- 
+20241002 000101 user:none -- DAC Status = Active
+20241002 000101 user:none -- GPS Status = Active
+20241002 000101 user:none -- PPS = GPS PPS
+20241002 000101 user:none -- Clock = GPS Clock
+20241002 000101 user:none -- 
+20241002 000101 user:none -- Disk Status: 80.16 Gbytes Free 
+20241002 000101 user:none -- 
+20241002 000101 user:none -- Data storage format is TSF.
+20241002 000101 user:none -- Data storage for G2 enabled.
+20241002 000101 user:none -- Data storage for B2 disabled.
+20241002 000101 user:none -- 
+20241002 000101 user:none -- Mail message 15 connection failed.
+20241002 001545 user:none -- Daily zip of RAW, for G1
+20241002 001630 user:none -- Daily zip of RAW, for A1
+20241002 001715 user:none -- Daily zip of RAW, for A2
+20241002 001800 user:none -- Daily zip of RAW, for V1 aborted, file not found.
+20241002 001845 user:none -- Daily zip of RAW, for L1
+20241002 001930 user:none -- Daily zip of RAW, for L2
+20241002 002015 user:none -- Daily zip of RAW, for H1 aborted, file not found.
+20241002 002100 user:none -- Daily zip of FLT, for F1
+20241002 002145 user:none -- Daily zip of FLT, for F5
+20241002 002230 user:none -- Daily zip of CLC, for C1
+20241002 070335 user:Administrator -- Login of user Administrator.
+20241002 092411 user:Administrator -- Automatic logout of user Administrator.
+20241002 092928 user:Administrator -- Login of user Administrator.
+20241002 101151 user:Administrator -- Automatic logout of user Administrator.
+20241002 101213 user:Administrator -- Login of user Administrator.
+20241002 105907 user:Administrator -- Automatic logout of user Administrator.
+20241002 113237 user:Administrator -- Login of user Administrator.
+20241002 130017 user:Administrator -- Automatic logout of user Administrator.
+20241002 140541 user:Administrator -- Login of user Administrator.
+20241002 143602 user:Administrator -- Automatic logout of user Administrator.
+20241002 150607 user:Administrator -- Login of user Administrator.
+20241002 154451 user:Administrator -- Automatic logout of user Administrator.
+20241002 220509 user:Administrator -- Login of user Administrator.
+20241002 224900 user:Administrator -- Automatic logout of user Administrator.
+20241002 235959 user:none -- ********* Daily System Log end of day Report (start) **********
+20241002 235959 user:none -- System id o054, System data root directory C:.
+20241002 235959 user:none -- UIPC Program code version Build 20110811A
+20241002 235959 user:none -- UIPC Program code Released Aug 11, 2011
+20241002 235959 user:none -- DAC Program code version 3.26 (C) 2010 
+20241002 235959 user:none -- DAC Program code release 16 Mar 2012 
+20241002 235959 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241002 235959 user:none -- 
+20241002 235959 user:none -- Bridging Gravity signals during Vstd readings.
+20241002 235959 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241002 235959 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241002 235959 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241002 235959 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241002 235959 user:none -- 
+20241002 235959 user:none -- DAC Status = Active
+20241002 235959 user:none -- GPS Status = Active
+20241002 235959 user:none -- PPS = GPS PPS
+20241002 235959 user:none -- Clock = GPS Clock
+20241002 235959 user:none -- 
+20241002 235959 user:none -- Disk Status: 80.08 Gbytes Free 
+20241002 235959 user:none -- 
+20241002 235959 user:none -- Data storage format is TSF.
+20241002 235959 user:none -- Data storage for G2 enabled.
+20241002 235959 user:none -- Data storage for B2 disabled.
+20241002 235959 user:none -- 
+20241002 235959 user:none -- ********* Daily System Log end of day Report (end) **********
+20241003 000101 ********* Daily User Log start **********
+20241003 084730 user:Administrator:
+20241003 084730 >  Update LHe filling: Level 87.952 V
+20241003 084730 -----------------------------------
+20241003 153447 user:Administrator:
+20241003 153447 >  Update LHe filling: Level 88.499 V
+20241003 153447 -----------------------------------
+20241003 235959 ********* Daily User Log end **********
+20241003 000101 user:none -- ********* Daily System Log start **********
+20241003 000101 user:none -- System id o054, System data root directory C:.
+20241003 000101 user:none -- UIPC Program code version Build 20110811A
+20241003 000101 user:none -- UIPC Program code Released Aug 11, 2011
+20241003 000101 user:none -- DAC Program code version 3.26 (C) 2010 
+20241003 000101 user:none -- DAC Program code release 16 Mar 2012 
+20241003 000101 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241003 000101 user:none -- 
+20241003 000101 user:none -- Bridging Gravity signals during Vstd readings.
+20241003 000101 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241003 000101 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241003 000101 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241003 000101 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241003 000101 user:none -- 
+20241003 000101 user:none -- DAC Status = Active
+20241003 000101 user:none -- GPS Status = Active
+20241003 000101 user:none -- PPS = GPS PPS
+20241003 000101 user:none -- Clock = GPS Clock
+20241003 000101 user:none -- 
+20241003 000101 user:none -- Disk Status: 80.09 Gbytes Free 
+20241003 000101 user:none -- 
+20241003 000101 user:none -- Data storage format is TSF.
+20241003 000101 user:none -- Data storage for G2 enabled.
+20241003 000101 user:none -- Data storage for B2 disabled.
+20241003 000101 user:none -- 
+20241003 000101 user:none -- Mail message 16 connection failed.
+20241003 001545 user:none -- Daily zip of RAW, for G1
+20241003 001630 user:none -- Daily zip of RAW, for A1
+20241003 001715 user:none -- Daily zip of RAW, for A2
+20241003 001800 user:none -- Daily zip of RAW, for V1 aborted, file not found.
+20241003 001845 user:none -- Daily zip of RAW, for L1
+20241003 001930 user:none -- Daily zip of RAW, for L2
+20241003 002015 user:none -- Daily zip of RAW, for H1 aborted, file not found.
+20241003 002100 user:none -- Daily zip of FLT, for F1
+20241003 002145 user:none -- Daily zip of FLT, for F5
+20241003 002230 user:none -- Daily zip of CLC, for C1
+20241003 084520 user:Administrator -- Login of user Administrator.
+20241003 091408 user:Administrator -- Automatic logout of user Administrator.
+20241003 143803 user:Administrator -- Login of user Administrator.
+20241003 150436 user:Administrator -- Automatic logout of user Administrator.
+20241003 153237 user:Administrator -- Login of user Administrator.
+20241003 160845 user:Administrator -- Automatic logout of user Administrator.
+20241003 235959 user:none -- ********* Daily System Log end of day Report (start) **********
+20241003 235959 user:none -- System id o054, System data root directory C:.
+20241003 235959 user:none -- UIPC Program code version Build 20110811A
+20241003 235959 user:none -- UIPC Program code Released Aug 11, 2011
+20241003 235959 user:none -- DAC Program code version 3.26 (C) 2010 
+20241003 235959 user:none -- DAC Program code release 16 Mar 2012 
+20241003 235959 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241003 235959 user:none -- 
+20241003 235959 user:none -- Bridging Gravity signals during Vstd readings.
+20241003 235959 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241003 235959 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241003 235959 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241003 235959 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241003 235959 user:none -- 
+20241003 235959 user:none -- DAC Status = Active
+20241003 235959 user:none -- GPS Status = Active
+20241003 235959 user:none -- PPS = GPS PPS
+20241003 235959 user:none -- Clock = GPS Clock
+20241003 235959 user:none -- 
+20241003 235959 user:none -- Disk Status: 79.63 Gbytes Free 
+20241003 235959 user:none -- 
+20241003 235959 user:none -- Data storage format is TSF.
+20241003 235959 user:none -- Data storage for G2 enabled.
+20241003 235959 user:none -- Data storage for B2 disabled.
+20241003 235959 user:none -- 
+20241003 235959 user:none -- ********* Daily System Log end of day Report (end) **********
+20241004 000101 ********* Daily User Log start **********
+20241004 082917 user:Administrator:
+20241004 082917 >  Update LHe filling: Level 89.929 0.815
+20241004 082917 -----------------------------------
+20241004 142105 user:Administrator:
+20241004 142105 >  Update of LHe filling: 90.340V
+20241004 142105 >  Turning off filling for the weekend. 
+20241004 142105 -----------------------------------
+20241004 235959 ********* Daily User Log end **********
+20241004 000101 user:none -- ********* Daily System Log start **********
+20241004 000101 user:none -- System id o054, System data root directory C:.
+20241004 000101 user:none -- UIPC Program code version Build 20110811A
+20241004 000101 user:none -- UIPC Program code Released Aug 11, 2011
+20241004 000101 user:none -- DAC Program code version 3.26 (C) 2010 
+20241004 000101 user:none -- DAC Program code release 16 Mar 2012 
+20241004 000101 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241004 000101 user:none -- 
+20241004 000101 user:none -- Bridging Gravity signals during Vstd readings.
+20241004 000101 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241004 000101 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241004 000101 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241004 000101 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241004 000101 user:none -- 
+20241004 000101 user:none -- DAC Status = Active
+20241004 000101 user:none -- GPS Status = Active
+20241004 000101 user:none -- PPS = GPS PPS
+20241004 000101 user:none -- Clock = GPS Clock
+20241004 000101 user:none -- 
+20241004 000101 user:none -- Disk Status: 79.64 Gbytes Free 
+20241004 000101 user:none -- 
+20241004 000101 user:none -- Data storage format is TSF.
+20241004 000101 user:none -- Data storage for G2 enabled.
+20241004 000101 user:none -- Data storage for B2 disabled.
+20241004 000101 user:none -- 
+20241004 000101 user:none -- Mail message 17 connection failed.
+20241004 001545 user:none -- Daily zip of RAW, for G1
+20241004 001630 user:none -- Daily zip of RAW, for A1
+20241004 001715 user:none -- Daily zip of RAW, for A2
+20241004 001800 user:none -- Daily zip of RAW, for V1 aborted, file not found.
+20241004 001845 user:none -- Daily zip of RAW, for L1
+20241004 001930 user:none -- Daily zip of RAW, for L2
+20241004 002015 user:none -- Daily zip of RAW, for H1 aborted, file not found.
+20241004 002100 user:none -- Daily zip of FLT, for F1
+20241004 002145 user:none -- Daily zip of FLT, for F5
+20241004 002230 user:none -- Daily zip of CLC, for C1
+20241004 082634 user:Administrator -- Login of user Administrator.
+20241004 092048 user:Administrator -- Automatic logout of user Administrator.
+20241004 093733 user:Administrator -- Login of user Administrator.
+20241004 100413 user:Administrator -- Automatic logout of user Administrator.
+20241004 121053 user:Administrator -- Login of user Administrator.
+20241004 124127 user:Administrator -- Automatic logout of user Administrator.
+20241004 141935 user:Administrator -- Login of user Administrator.
+20241004 145753 user:Administrator -- Automatic logout of user Administrator.
+20241004 235959 user:none -- ********* Daily System Log end of day Report (start) **********
+20241004 235959 user:none -- System id o054, System data root directory C:.
+20241004 235959 user:none -- UIPC Program code version Build 20110811A
+20241004 235959 user:none -- UIPC Program code Released Aug 11, 2011
+20241004 235959 user:none -- DAC Program code version 3.26 (C) 2010 
+20241004 235959 user:none -- DAC Program code release 16 Mar 2012 
+20241004 235959 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241004 235959 user:none -- 
+20241004 235959 user:none -- Bridging Gravity signals during Vstd readings.
+20241004 235959 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241004 235959 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241004 235959 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241004 235959 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241004 235959 user:none -- 
+20241004 235959 user:none -- DAC Status = Active
+20241004 235959 user:none -- GPS Status = Active
+20241004 235959 user:none -- PPS = GPS PPS
+20241004 235959 user:none -- Clock = GPS Clock
+20241004 235959 user:none -- 
+20241004 235959 user:none -- Disk Status: 79.56 Gbytes Free 
+20241004 235959 user:none -- 
+20241004 235959 user:none -- Data storage format is TSF.
+20241004 235959 user:none -- Data storage for G2 enabled.
+20241004 235959 user:none -- Data storage for B2 disabled.
+20241004 235959 user:none -- 
+20241004 235959 user:none -- ********* Daily System Log end of day Report (end) **********
+20241005 000101 ********* Daily User Log start **********
+20241005 235959 ********* Daily User Log end **********
+20241005 000101 user:none -- ********* Daily System Log start **********
+20241005 000101 user:none -- System id o054, System data root directory C:.
+20241005 000101 user:none -- UIPC Program code version Build 20110811A
+20241005 000101 user:none -- UIPC Program code Released Aug 11, 2011
+20241005 000101 user:none -- DAC Program code version 3.26 (C) 2010 
+20241005 000101 user:none -- DAC Program code release 16 Mar 2012 
+20241005 000101 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241005 000101 user:none -- 
+20241005 000101 user:none -- Bridging Gravity signals during Vstd readings.
+20241005 000101 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241005 000101 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241005 000101 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241005 000101 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241005 000101 user:none -- 
+20241005 000101 user:none -- DAC Status = Active
+20241005 000101 user:none -- GPS Status = Active
+20241005 000101 user:none -- PPS = GPS PPS
+20241005 000101 user:none -- Clock = GPS Clock
+20241005 000101 user:none -- 
+20241005 000101 user:none -- Disk Status: 79.57 Gbytes Free 
+20241005 000101 user:none -- 
+20241005 000101 user:none -- Data storage format is TSF.
+20241005 000101 user:none -- Data storage for G2 enabled.
+20241005 000101 user:none -- Data storage for B2 disabled.
+20241005 000101 user:none -- 
+20241005 000101 user:none -- Mail message 18 connection failed.
+20241005 001545 user:none -- Daily zip of RAW, for G1
+20241005 001630 user:none -- Daily zip of RAW, for A1
+20241005 001715 user:none -- Daily zip of RAW, for A2
+20241005 001800 user:none -- Daily zip of RAW, for V1 aborted, file not found.
+20241005 001845 user:none -- Daily zip of RAW, for L1
+20241005 001930 user:none -- Daily zip of RAW, for L2
+20241005 002015 user:none -- Daily zip of RAW, for H1 aborted, file not found.
+20241005 002100 user:none -- Daily zip of FLT, for F1
+20241005 002145 user:none -- Daily zip of FLT, for F5
+20241005 002230 user:none -- Daily zip of CLC, for C1
+20241005 235959 user:none -- ********* Daily System Log end of day Report (start) **********
+20241005 235959 user:none -- System id o054, System data root directory C:.
+20241005 235959 user:none -- UIPC Program code version Build 20110811A
+20241005 235959 user:none -- UIPC Program code Released Aug 11, 2011
+20241005 235959 user:none -- DAC Program code version 3.26 (C) 2010 
+20241005 235959 user:none -- DAC Program code release 16 Mar 2012 
+20241005 235959 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241005 235959 user:none -- 
+20241005 235959 user:none -- Bridging Gravity signals during Vstd readings.
+20241005 235959 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241005 235959 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241005 235959 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241005 235959 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241005 235959 user:none -- 
+20241005 235959 user:none -- DAC Status = Active
+20241005 235959 user:none -- GPS Status = Active
+20241005 235959 user:none -- PPS = GPS PPS
+20241005 235959 user:none -- Clock = GPS Clock
+20241005 235959 user:none -- 
+20241005 235959 user:none -- Disk Status: 79.49 Gbytes Free 
+20241005 235959 user:none -- 
+20241005 235959 user:none -- Data storage format is TSF.
+20241005 235959 user:none -- Data storage for G2 enabled.
+20241005 235959 user:none -- Data storage for B2 disabled.
+20241005 235959 user:none -- 
+20241005 235959 user:none -- ********* Daily System Log end of day Report (end) **********
+20241006 000101 ********* Daily User Log start **********
+20241006 235959 ********* Daily User Log end **********
+20241006 000101 user:none -- ********* Daily System Log start **********
+20241006 000101 user:none -- System id o054, System data root directory C:.
+20241006 000101 user:none -- UIPC Program code version Build 20110811A
+20241006 000101 user:none -- UIPC Program code Released Aug 11, 2011
+20241006 000101 user:none -- DAC Program code version 3.26 (C) 2010 
+20241006 000101 user:none -- DAC Program code release 16 Mar 2012 
+20241006 000101 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241006 000101 user:none -- 
+20241006 000101 user:none -- Bridging Gravity signals during Vstd readings.
+20241006 000101 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241006 000101 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241006 000101 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241006 000101 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241006 000101 user:none -- 
+20241006 000101 user:none -- DAC Status = Active
+20241006 000101 user:none -- GPS Status = Active
+20241006 000101 user:none -- PPS = GPS PPS
+20241006 000101 user:none -- Clock = GPS Clock
+20241006 000101 user:none -- 
+20241006 000101 user:none -- Disk Status: 79.50 Gbytes Free 
+20241006 000101 user:none -- 
+20241006 000101 user:none -- Data storage format is TSF.
+20241006 000101 user:none -- Data storage for G2 enabled.
+20241006 000101 user:none -- Data storage for B2 disabled.
+20241006 000101 user:none -- 
+20241006 000101 user:none -- Mail message 19 connection failed.
+20241006 001545 user:none -- Daily zip of RAW, for G1
+20241006 001630 user:none -- Daily zip of RAW, for A1
+20241006 001715 user:none -- Daily zip of RAW, for A2
+20241006 001800 user:none -- Daily zip of RAW, for V1 aborted, file not found.
+20241006 001845 user:none -- Daily zip of RAW, for L1
+20241006 001930 user:none -- Daily zip of RAW, for L2
+20241006 002015 user:none -- Daily zip of RAW, for H1 aborted, file not found.
+20241006 002100 user:none -- Daily zip of FLT, for F1
+20241006 002145 user:none -- Daily zip of FLT, for F5
+20241006 002230 user:none -- Daily zip of CLC, for C1
+20241006 235959 user:none -- ********* Daily System Log end of day Report (start) **********
+20241006 235959 user:none -- System id o054, System data root directory C:.
+20241006 235959 user:none -- UIPC Program code version Build 20110811A
+20241006 235959 user:none -- UIPC Program code Released Aug 11, 2011
+20241006 235959 user:none -- DAC Program code version 3.26 (C) 2010 
+20241006 235959 user:none -- DAC Program code release 16 Mar 2012 
+20241006 235959 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241006 235959 user:none -- 
+20241006 235959 user:none -- Bridging Gravity signals during Vstd readings.
+20241006 235959 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241006 235959 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241006 235959 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241006 235959 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241006 235959 user:none -- 
+20241006 235959 user:none -- DAC Status = Active
+20241006 235959 user:none -- GPS Status = Active
+20241006 235959 user:none -- PPS = GPS PPS
+20241006 235959 user:none -- Clock = GPS Clock
+20241006 235959 user:none -- 
+20241006 235959 user:none -- Disk Status: 79.42 Gbytes Free 
+20241006 235959 user:none -- 
+20241006 235959 user:none -- Data storage format is TSF.
+20241006 235959 user:none -- Data storage for G2 enabled.
+20241006 235959 user:none -- Data storage for B2 disabled.
+20241006 235959 user:none -- 
+20241006 235959 user:none -- ********* Daily System Log end of day Report (end) **********
+20241007 000101 ********* Daily User Log start **********
+20241007 100359 user:Administrator:
+20241007 100359 >  Update of LHe filling: Restarted after weekend. 90.080V
+20241007 100359 -----------------------------------
+20241007 134737 user:Administrator:
+20241007 134737 >  Update of LHe filling: 90.400V
+20241007 134737 -----------------------------------
+20241007 235959 ********* Daily User Log end **********
+20241007 000101 user:none -- ********* Daily System Log start **********
+20241007 000101 user:none -- System id o054, System data root directory C:.
+20241007 000101 user:none -- UIPC Program code version Build 20110811A
+20241007 000101 user:none -- UIPC Program code Released Aug 11, 2011
+20241007 000101 user:none -- DAC Program code version 3.26 (C) 2010 
+20241007 000101 user:none -- DAC Program code release 16 Mar 2012 
+20241007 000101 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241007 000101 user:none -- 
+20241007 000101 user:none -- Bridging Gravity signals during Vstd readings.
+20241007 000101 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241007 000101 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241007 000101 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241007 000101 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241007 000101 user:none -- 
+20241007 000101 user:none -- DAC Status = Active
+20241007 000101 user:none -- GPS Status = Active
+20241007 000101 user:none -- PPS = GPS PPS
+20241007 000101 user:none -- Clock = GPS Clock
+20241007 000101 user:none -- 
+20241007 000101 user:none -- Disk Status: 79.43 Gbytes Free 
+20241007 000101 user:none -- 
+20241007 000101 user:none -- Data storage format is TSF.
+20241007 000101 user:none -- Data storage for G2 enabled.
+20241007 000101 user:none -- Data storage for B2 disabled.
+20241007 000101 user:none -- 
+20241007 000101 user:none -- Mail message 20 connection failed.
+20241007 001545 user:none -- Daily zip of RAW, for G1
+20241007 001630 user:none -- Daily zip of RAW, for A1
+20241007 001715 user:none -- Daily zip of RAW, for A2
+20241007 001800 user:none -- Daily zip of RAW, for V1 aborted, file not found.
+20241007 001845 user:none -- Daily zip of RAW, for L1
+20241007 001930 user:none -- Daily zip of RAW, for L2
+20241007 002015 user:none -- Daily zip of RAW, for H1 aborted, file not found.
+20241007 002100 user:none -- Daily zip of FLT, for F1
+20241007 002145 user:none -- Daily zip of FLT, for F5
+20241007 002230 user:none -- Daily zip of CLC, for C1
+20241007 100209 user:Administrator -- Login of user Administrator.
+20241007 103026 user:Administrator -- Automatic logout of user Administrator.
+20241007 134642 user:Administrator -- Login of user Administrator.
+20241007 142304 user:Administrator -- Automatic logout of user Administrator.
+20241007 235959 user:none -- ********* Daily System Log end of day Report (start) **********
+20241007 235959 user:none -- System id o054, System data root directory C:.
+20241007 235959 user:none -- UIPC Program code version Build 20110811A
+20241007 235959 user:none -- UIPC Program code Released Aug 11, 2011
+20241007 235959 user:none -- DAC Program code version 3.26 (C) 2010 
+20241007 235959 user:none -- DAC Program code release 16 Mar 2012 
+20241007 235959 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241007 235959 user:none -- 
+20241007 235959 user:none -- Bridging Gravity signals during Vstd readings.
+20241007 235959 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241007 235959 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241007 235959 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241007 235959 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241007 235959 user:none -- 
+20241007 235959 user:none -- DAC Status = Active
+20241007 235959 user:none -- GPS Status = Active
+20241007 235959 user:none -- PPS = GPS PPS
+20241007 235959 user:none -- Clock = GPS Clock
+20241007 235959 user:none -- 
+20241007 235959 user:none -- Disk Status: 79.35 Gbytes Free 
+20241007 235959 user:none -- 
+20241007 235959 user:none -- Data storage format is TSF.
+20241007 235959 user:none -- Data storage for G2 enabled.
+20241007 235959 user:none -- Data storage for B2 disabled.
+20241007 235959 user:none -- 
+20241007 235959 user:none -- ********* Daily System Log end of day Report (end) **********
+20241008 000101 ********* Daily User Log start **********
+20241008 070912 user:Administrator:
+20241008 070912 >  Update of LHe filling: 91.675V
+20241008 070912 -----------------------------------
+20241008 144741 user:Administrator:
+20241008 144741 >  Update of LHe filling: 92.147V
+20241008 144741 -----------------------------------
+20241008 200919 user:Administrator:
+20241008 200919 >  Update of LHe filling: 92.437 V
+20241008 200919 -----------------------------------
+20241008 235959 ********* Daily User Log end **********
+20241008 000101 user:none -- ********* Daily System Log start **********
+20241008 000101 user:none -- System id o054, System data root directory C:.
+20241008 000101 user:none -- UIPC Program code version Build 20110811A
+20241008 000101 user:none -- UIPC Program code Released Aug 11, 2011
+20241008 000101 user:none -- DAC Program code version 3.26 (C) 2010 
+20241008 000101 user:none -- DAC Program code release 16 Mar 2012 
+20241008 000101 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241008 000101 user:none -- 
+20241008 000101 user:none -- Bridging Gravity signals during Vstd readings.
+20241008 000101 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241008 000101 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241008 000101 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241008 000101 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241008 000101 user:none -- 
+20241008 000101 user:none -- DAC Status = Active
+20241008 000101 user:none -- GPS Status = Active
+20241008 000101 user:none -- PPS = GPS PPS
+20241008 000101 user:none -- Clock = GPS Clock
+20241008 000101 user:none -- 
+20241008 000101 user:none -- Disk Status: 79.36 Gbytes Free 
+20241008 000101 user:none -- 
+20241008 000101 user:none -- Data storage format is TSF.
+20241008 000101 user:none -- Data storage for G2 enabled.
+20241008 000101 user:none -- Data storage for B2 disabled.
+20241008 000101 user:none -- 
+20241008 000101 user:none -- Mail message 21 connection failed.
+20241008 001545 user:none -- Daily zip of RAW, for G1
+20241008 001630 user:none -- Daily zip of RAW, for A1
+20241008 001715 user:none -- Daily zip of RAW, for A2
+20241008 001800 user:none -- Daily zip of RAW, for V1 aborted, file not found.
+20241008 001845 user:none -- Daily zip of RAW, for L1
+20241008 001930 user:none -- Daily zip of RAW, for L2
+20241008 002015 user:none -- Daily zip of RAW, for H1 aborted, file not found.
+20241008 002100 user:none -- Daily zip of FLT, for F1
+20241008 002145 user:none -- Daily zip of FLT, for F5
+20241008 002230 user:none -- Daily zip of CLC, for C1
+20241008 010006 user:none -- UPS report: (Unit ID "EY224FV001")
+20241008 010006 user:none -- UPS report: {Inverter: On}
+20241008 010105 user:none -- UPS report: (Unit ID "EY224FV001")
+20241008 010105 user:none -- UPS report: {Inverter: Off}
+20241008 070813 user:Administrator -- Login of user Administrator.
+20241008 075539 user:Administrator -- Automatic logout of user Administrator.
+20241008 144647 user:Administrator -- Login of user Administrator.
+20241008 151426 user:Administrator -- Automatic logout of user Administrator.
+20241008 200711 user:Administrator -- Login of user Administrator.
+20241008 203611 user:Administrator -- Automatic logout of user Administrator.
+20241008 235959 user:none -- ********* Daily System Log end of day Report (start) **********
+20241008 235959 user:none -- System id o054, System data root directory C:.
+20241008 235959 user:none -- UIPC Program code version Build 20110811A
+20241008 235959 user:none -- UIPC Program code Released Aug 11, 2011
+20241008 235959 user:none -- DAC Program code version 3.26 (C) 2010 
+20241008 235959 user:none -- DAC Program code release 16 Mar 2012 
+20241008 235959 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241008 235959 user:none -- 
+20241008 235959 user:none -- Bridging Gravity signals during Vstd readings.
+20241008 235959 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241008 235959 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241008 235959 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241008 235959 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241008 235959 user:none -- 
+20241008 235959 user:none -- DAC Status = Active
+20241008 235959 user:none -- GPS Status = Active
+20241008 235959 user:none -- PPS = GPS PPS
+20241008 235959 user:none -- Clock = GPS Clock
+20241008 235959 user:none -- 
+20241008 235959 user:none -- Disk Status: 79.05 Gbytes Free 
+20241008 235959 user:none -- 
+20241008 235959 user:none -- Data storage format is TSF.
+20241008 235959 user:none -- Data storage for G2 enabled.
+20241008 235959 user:none -- Data storage for B2 disabled.
+20241008 235959 user:none -- 
+20241008 235959 user:none -- ********* Daily System Log end of day Report (end) **********
+20241009 000101 ********* Daily User Log start **********
+20241009 152211 user:Administrator:
+20241009 152211 >  Before LHe measurement, Dewar-P = 0.054
+20241009 152211 >  Update LHe filling: 93.829 V
+20241009 152211 -----------------------------------
+20241009 231043 user:Administrator:
+20241009 231043 >  Before LHe measurement, Dewar-P = 0.052
+20241009 231043 >  Update LHe filling: 94.26 V
+20241009 231043 -----------------------------------
+20241009 235959 ********* Daily User Log end **********
+20241009 000101 user:none -- ********* Daily System Log start **********
+20241009 000101 user:none -- System id o054, System data root directory C:.
+20241009 000101 user:none -- UIPC Program code version Build 20110811A
+20241009 000101 user:none -- UIPC Program code Released Aug 11, 2011
+20241009 000101 user:none -- DAC Program code version 3.26 (C) 2010 
+20241009 000101 user:none -- DAC Program code release 16 Mar 2012 
+20241009 000101 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241009 000101 user:none -- 
+20241009 000101 user:none -- Bridging Gravity signals during Vstd readings.
+20241009 000101 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241009 000101 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241009 000101 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241009 000101 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241009 000101 user:none -- 
+20241009 000101 user:none -- DAC Status = Active
+20241009 000101 user:none -- GPS Status = Active
+20241009 000101 user:none -- PPS = GPS PPS
+20241009 000101 user:none -- Clock = GPS Clock
+20241009 000101 user:none -- 
+20241009 000101 user:none -- Disk Status: 79.05 Gbytes Free 
+20241009 000101 user:none -- 
+20241009 000101 user:none -- Data storage format is TSF.
+20241009 000101 user:none -- Data storage for G2 enabled.
+20241009 000101 user:none -- Data storage for B2 disabled.
+20241009 000101 user:none -- 
+20241009 000101 user:none -- Mail message 22 connection failed.
+20241009 001545 user:none -- Daily zip of RAW, for G1
+20241009 001630 user:none -- Daily zip of RAW, for A1
+20241009 001715 user:none -- Daily zip of RAW, for A2
+20241009 001800 user:none -- Daily zip of RAW, for V1 aborted, file not found.
+20241009 001845 user:none -- Daily zip of RAW, for L1
+20241009 001930 user:none -- Daily zip of RAW, for L2
+20241009 002015 user:none -- Daily zip of RAW, for H1 aborted, file not found.
+20241009 002100 user:none -- Daily zip of FLT, for F1
+20241009 002145 user:none -- Daily zip of FLT, for F5
+20241009 002230 user:none -- Daily zip of CLC, for C1
+20241009 151947 user:Administrator -- Login of user Administrator.
+20241009 154854 user:Administrator -- Automatic logout of user Administrator.
+20241009 230754 user:Administrator -- Login of user Administrator.
+20241009 235615 user:Administrator -- Automatic logout of user Administrator.
+20241009 235959 user:none -- ********* Daily System Log end of day Report (start) **********
+20241009 235959 user:none -- System id o054, System data root directory C:.
+20241009 235959 user:none -- UIPC Program code version Build 20110811A
+20241009 235959 user:none -- UIPC Program code Released Aug 11, 2011
+20241009 235959 user:none -- DAC Program code version 3.26 (C) 2010 
+20241009 235959 user:none -- DAC Program code release 16 Mar 2012 
+20241009 235959 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241009 235959 user:none -- 
+20241009 235959 user:none -- Bridging Gravity signals during Vstd readings.
+20241009 235959 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241009 235959 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241009 235959 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241009 235959 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241009 235959 user:none -- 
+20241009 235959 user:none -- DAC Status = Active
+20241009 235959 user:none -- GPS Status = Active
+20241009 235959 user:none -- PPS = GPS PPS
+20241009 235959 user:none -- Clock = GPS Clock
+20241009 235959 user:none -- 
+20241009 235959 user:none -- Disk Status: 78.98 Gbytes Free 
+20241009 235959 user:none -- 
+20241009 235959 user:none -- Data storage format is TSF.
+20241009 235959 user:none -- Data storage for G2 enabled.
+20241009 235959 user:none -- Data storage for B2 disabled.
+20241009 235959 user:none -- 
+20241009 235959 user:none -- ********* Daily System Log end of day Report (end) **********
+20241010 000101 ********* Daily User Log start **********
+20241010 070435 user:Administrator:
+20241010 070435 >  Update of LHe filling: 94.606V
+20241010 070435 -----------------------------------
+20241010 110643 user:Administrator:
+20241010 110643 >  Update of LHe filling: 94.851V
+20241010 110643 -----------------------------------
+20241010 122403 user:Administrator:
+20241010 122403 >  Update of LHe filling: 95.032 V
+20241010 122403 -----------------------------------
+20241010 134902 user:Administrator:
+20241010 134902 >  Stopping LHe filling at: 95.047V
+20241010 134902 >  Flask pressure is just under 20Bar. Need change before next time.
+20241010 134902 -----------------------------------
+20241010 235959 ********* Daily User Log end **********
+20241010 000101 user:none -- ********* Daily System Log start **********
+20241010 000101 user:none -- System id o054, System data root directory C:.
+20241010 000101 user:none -- UIPC Program code version Build 20110811A
+20241010 000101 user:none -- UIPC Program code Released Aug 11, 2011
+20241010 000101 user:none -- DAC Program code version 3.26 (C) 2010 
+20241010 000101 user:none -- DAC Program code release 16 Mar 2012 
+20241010 000101 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241010 000101 user:none -- 
+20241010 000101 user:none -- Bridging Gravity signals during Vstd readings.
+20241010 000101 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241010 000101 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241010 000101 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241010 000101 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241010 000101 user:none -- 
+20241010 000101 user:none -- DAC Status = Active
+20241010 000101 user:none -- GPS Status = Active
+20241010 000101 user:none -- PPS = GPS PPS
+20241010 000101 user:none -- Clock = GPS Clock
+20241010 000101 user:none -- 
+20241010 000101 user:none -- Disk Status: 78.98 Gbytes Free 
+20241010 000101 user:none -- 
+20241010 000101 user:none -- Data storage format is TSF.
+20241010 000101 user:none -- Data storage for G2 enabled.
+20241010 000101 user:none -- Data storage for B2 disabled.
+20241010 000101 user:none -- 
+20241010 000101 user:none -- Mail message 23 connection failed.
+20241010 001545 user:none -- Daily zip of RAW, for G1
+20241010 001630 user:none -- Daily zip of RAW, for A1
+20241010 001715 user:none -- Daily zip of RAW, for A2
+20241010 001800 user:none -- Daily zip of RAW, for V1 aborted, file not found.
+20241010 001845 user:none -- Daily zip of RAW, for L1
+20241010 001930 user:none -- Daily zip of RAW, for L2
+20241010 002015 user:none -- Daily zip of RAW, for H1 aborted, file not found.
+20241010 002100 user:none -- Daily zip of FLT, for F1
+20241010 002145 user:none -- Daily zip of FLT, for F5
+20241010 002230 user:none -- Daily zip of CLC, for C1
+20241010 070315 user:Administrator -- Login of user Administrator.
+20241010 073049 user:Administrator -- Automatic logout of user Administrator.
+20241010 082734 user:Administrator -- Login of user Administrator.
+20241010 085444 user:Administrator -- Automatic logout of user Administrator.
+20241010 110556 user:Administrator -- Login of user Administrator.
+20241010 113256 user:Administrator -- Automatic logout of user Administrator.
+20241010 122202 user:Administrator -- Login of user Administrator.
+20241010 125351 user:Administrator -- Automatic logout of user Administrator.
+20241010 134532 user:Administrator -- Login of user Administrator.
+20241010 141534 user:Administrator -- Automatic logout of user Administrator.
+20241010 235959 user:none -- ********* Daily System Log end of day Report (start) **********
+20241010 235959 user:none -- System id o054, System data root directory C:.
+20241010 235959 user:none -- UIPC Program code version Build 20110811A
+20241010 235959 user:none -- UIPC Program code Released Aug 11, 2011
+20241010 235959 user:none -- DAC Program code version 3.26 (C) 2010 
+20241010 235959 user:none -- DAC Program code release 16 Mar 2012 
+20241010 235959 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241010 235959 user:none -- 
+20241010 235959 user:none -- Bridging Gravity signals during Vstd readings.
+20241010 235959 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241010 235959 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241010 235959 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241010 235959 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241010 235959 user:none -- 
+20241010 235959 user:none -- DAC Status = Active
+20241010 235959 user:none -- GPS Status = Active
+20241010 235959 user:none -- PPS = GPS PPS
+20241010 235959 user:none -- Clock = GPS Clock
+20241010 235959 user:none -- 
+20241010 235959 user:none -- Disk Status: 78.91 Gbytes Free 
+20241010 235959 user:none -- 
+20241010 235959 user:none -- Data storage format is TSF.
+20241010 235959 user:none -- Data storage for G2 enabled.
+20241010 235959 user:none -- Data storage for B2 disabled.
+20241010 235959 user:none -- 
+20241010 235959 user:none -- ********* Daily System Log end of day Report (end) **********
+20241011 000101 ********* Daily User Log start **********
+20241011 235959 ********* Daily User Log end **********
+20241011 000101 user:none -- ********* Daily System Log start **********
+20241011 000101 user:none -- System id o054, System data root directory C:.
+20241011 000101 user:none -- UIPC Program code version Build 20110811A
+20241011 000101 user:none -- UIPC Program code Released Aug 11, 2011
+20241011 000101 user:none -- DAC Program code version 3.26 (C) 2010 
+20241011 000101 user:none -- DAC Program code release 16 Mar 2012 
+20241011 000101 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241011 000101 user:none -- 
+20241011 000101 user:none -- Bridging Gravity signals during Vstd readings.
+20241011 000101 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241011 000101 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241011 000101 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241011 000101 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241011 000101 user:none -- 
+20241011 000101 user:none -- DAC Status = Active
+20241011 000101 user:none -- GPS Status = Active
+20241011 000101 user:none -- PPS = GPS PPS
+20241011 000101 user:none -- Clock = GPS Clock
+20241011 000101 user:none -- 
+20241011 000101 user:none -- Disk Status: 78.91 Gbytes Free 
+20241011 000101 user:none -- 
+20241011 000101 user:none -- Data storage format is TSF.
+20241011 000101 user:none -- Data storage for G2 enabled.
+20241011 000101 user:none -- Data storage for B2 disabled.
+20241011 000101 user:none -- 
+20241011 000101 user:none -- Mail message 24 connection failed.
+20241011 001545 user:none -- Daily zip of RAW, for G1
+20241011 001630 user:none -- Daily zip of RAW, for A1
+20241011 001715 user:none -- Daily zip of RAW, for A2
+20241011 001800 user:none -- Daily zip of RAW, for V1 aborted, file not found.
+20241011 001845 user:none -- Daily zip of RAW, for L1
+20241011 001930 user:none -- Daily zip of RAW, for L2
+20241011 002015 user:none -- Daily zip of RAW, for H1 aborted, file not found.
+20241011 002100 user:none -- Daily zip of FLT, for F1
+20241011 002145 user:none -- Daily zip of FLT, for F5
+20241011 002230 user:none -- Daily zip of CLC, for C1
+20241011 123258 user:Administrator -- Login of user Administrator.
+20241011 132220 user:Administrator -- Automatic logout of user Administrator.
+20241011 133633 user:Administrator -- Login of user Administrator.
+20241011 142840 user:Administrator -- Automatic logout of user Administrator.
+20241011 155518 user:Administrator -- Login of user Administrator.
+20241011 162150 user:Administrator -- Automatic logout of user Administrator.
+20241011 194912 user:Administrator -- Login of user Administrator.
+20241011 203230 user:Administrator -- Automatic logout of user Administrator.
+20241011 235959 user:none -- ********* Daily System Log end of day Report (start) **********
+20241011 235959 user:none -- System id o054, System data root directory C:.
+20241011 235959 user:none -- UIPC Program code version Build 20110811A
+20241011 235959 user:none -- UIPC Program code Released Aug 11, 2011
+20241011 235959 user:none -- DAC Program code version 3.26 (C) 2010 
+20241011 235959 user:none -- DAC Program code release 16 Mar 2012 
+20241011 235959 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241011 235959 user:none -- 
+20241011 235959 user:none -- Bridging Gravity signals during Vstd readings.
+20241011 235959 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241011 235959 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241011 235959 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241011 235959 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241011 235959 user:none -- 
+20241011 235959 user:none -- DAC Status = Active
+20241011 235959 user:none -- GPS Status = Active
+20241011 235959 user:none -- PPS = GPS PPS
+20241011 235959 user:none -- Clock = GPS Clock
+20241011 235959 user:none -- 
+20241011 235959 user:none -- Disk Status: 78.84 Gbytes Free 
+20241011 235959 user:none -- 
+20241011 235959 user:none -- Data storage format is TSF.
+20241011 235959 user:none -- Data storage for G2 enabled.
+20241011 235959 user:none -- Data storage for B2 disabled.
+20241011 235959 user:none -- 
+20241011 235959 user:none -- ********* Daily System Log end of day Report (end) **********
+20241012 000101 ********* Daily User Log start **********
+20241012 235959 ********* Daily User Log end **********
+20241012 000101 user:none -- ********* Daily System Log start **********
+20241012 000101 user:none -- System id o054, System data root directory C:.
+20241012 000101 user:none -- UIPC Program code version Build 20110811A
+20241012 000101 user:none -- UIPC Program code Released Aug 11, 2011
+20241012 000101 user:none -- DAC Program code version 3.26 (C) 2010 
+20241012 000101 user:none -- DAC Program code release 16 Mar 2012 
+20241012 000101 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241012 000101 user:none -- 
+20241012 000101 user:none -- Bridging Gravity signals during Vstd readings.
+20241012 000101 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241012 000101 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241012 000101 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241012 000101 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241012 000101 user:none -- 
+20241012 000101 user:none -- DAC Status = Active
+20241012 000101 user:none -- GPS Status = Active
+20241012 000101 user:none -- PPS = GPS PPS
+20241012 000101 user:none -- Clock = GPS Clock
+20241012 000101 user:none -- 
+20241012 000101 user:none -- Disk Status: 78.84 Gbytes Free 
+20241012 000101 user:none -- 
+20241012 000101 user:none -- Data storage format is TSF.
+20241012 000101 user:none -- Data storage for G2 enabled.
+20241012 000101 user:none -- Data storage for B2 disabled.
+20241012 000101 user:none -- 
+20241012 000101 user:none -- Mail message 25 connection failed.
+20241012 001545 user:none -- Daily zip of RAW, for G1
+20241012 001630 user:none -- Daily zip of RAW, for A1
+20241012 001715 user:none -- Daily zip of RAW, for A2
+20241012 001800 user:none -- Daily zip of RAW, for V1 aborted, file not found.
+20241012 001845 user:none -- Daily zip of RAW, for L1
+20241012 001930 user:none -- Daily zip of RAW, for L2
+20241012 002015 user:none -- Daily zip of RAW, for H1 aborted, file not found.
+20241012 002100 user:none -- Daily zip of FLT, for F1
+20241012 002145 user:none -- Daily zip of FLT, for F5
+20241012 002230 user:none -- Daily zip of CLC, for C1
+20241012 235959 user:none -- ********* Daily System Log end of day Report (start) **********
+20241012 235959 user:none -- System id o054, System data root directory C:.
+20241012 235959 user:none -- UIPC Program code version Build 20110811A
+20241012 235959 user:none -- UIPC Program code Released Aug 11, 2011
+20241012 235959 user:none -- DAC Program code version 3.26 (C) 2010 
+20241012 235959 user:none -- DAC Program code release 16 Mar 2012 
+20241012 235959 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241012 235959 user:none -- 
+20241012 235959 user:none -- Bridging Gravity signals during Vstd readings.
+20241012 235959 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241012 235959 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241012 235959 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241012 235959 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241012 235959 user:none -- 
+20241012 235959 user:none -- DAC Status = Active
+20241012 235959 user:none -- GPS Status = Active
+20241012 235959 user:none -- PPS = GPS PPS
+20241012 235959 user:none -- Clock = GPS Clock
+20241012 235959 user:none -- 
+20241012 235959 user:none -- Disk Status: 78.77 Gbytes Free 
+20241012 235959 user:none -- 
+20241012 235959 user:none -- Data storage format is TSF.
+20241012 235959 user:none -- Data storage for G2 enabled.
+20241012 235959 user:none -- Data storage for B2 disabled.
+20241012 235959 user:none -- 
+20241012 235959 user:none -- ********* Daily System Log end of day Report (end) **********
+20241013 000101 ********* Daily User Log start **********
+20241013 235959 ********* Daily User Log end **********
+20241013 000101 user:none -- ********* Daily System Log start **********
+20241013 000101 user:none -- System id o054, System data root directory C:.
+20241013 000101 user:none -- UIPC Program code version Build 20110811A
+20241013 000101 user:none -- UIPC Program code Released Aug 11, 2011
+20241013 000101 user:none -- DAC Program code version 3.26 (C) 2010 
+20241013 000101 user:none -- DAC Program code release 16 Mar 2012 
+20241013 000101 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241013 000101 user:none -- 
+20241013 000101 user:none -- Bridging Gravity signals during Vstd readings.
+20241013 000101 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241013 000101 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241013 000101 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241013 000101 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241013 000101 user:none -- 
+20241013 000101 user:none -- DAC Status = Active
+20241013 000101 user:none -- GPS Status = Active
+20241013 000101 user:none -- PPS = GPS PPS
+20241013 000101 user:none -- Clock = GPS Clock
+20241013 000101 user:none -- 
+20241013 000101 user:none -- Disk Status: 78.77 Gbytes Free 
+20241013 000101 user:none -- 
+20241013 000101 user:none -- Data storage format is TSF.
+20241013 000101 user:none -- Data storage for G2 enabled.
+20241013 000101 user:none -- Data storage for B2 disabled.
+20241013 000101 user:none -- 
+20241013 000101 user:none -- Mail message 26 connection failed.
+20241013 001545 user:none -- Daily zip of RAW, for G1
+20241013 001630 user:none -- Daily zip of RAW, for A1
+20241013 001715 user:none -- Daily zip of RAW, for A2
+20241013 001800 user:none -- Daily zip of RAW, for V1 aborted, file not found.
+20241013 001845 user:none -- Daily zip of RAW, for L1
+20241013 001930 user:none -- Daily zip of RAW, for L2
+20241013 002015 user:none -- Daily zip of RAW, for H1 aborted, file not found.
+20241013 002100 user:none -- Daily zip of FLT, for F1
+20241013 002145 user:none -- Daily zip of FLT, for F5
+20241013 002230 user:none -- Daily zip of CLC, for C1
+20241013 235959 user:none -- ********* Daily System Log end of day Report (start) **********
+20241013 235959 user:none -- System id o054, System data root directory C:.
+20241013 235959 user:none -- UIPC Program code version Build 20110811A
+20241013 235959 user:none -- UIPC Program code Released Aug 11, 2011
+20241013 235959 user:none -- DAC Program code version 3.26 (C) 2010 
+20241013 235959 user:none -- DAC Program code release 16 Mar 2012 
+20241013 235959 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241013 235959 user:none -- 
+20241013 235959 user:none -- Bridging Gravity signals during Vstd readings.
+20241013 235959 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241013 235959 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241013 235959 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241013 235959 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241013 235959 user:none -- 
+20241013 235959 user:none -- DAC Status = Active
+20241013 235959 user:none -- GPS Status = Active
+20241013 235959 user:none -- PPS = GPS PPS
+20241013 235959 user:none -- Clock = GPS Clock
+20241013 235959 user:none -- 
+20241013 235959 user:none -- Disk Status: 78.70 Gbytes Free 
+20241013 235959 user:none -- 
+20241013 235959 user:none -- Data storage format is TSF.
+20241013 235959 user:none -- Data storage for G2 enabled.
+20241013 235959 user:none -- Data storage for B2 disabled.
+20241013 235959 user:none -- 
+20241013 235959 user:none -- ********* Daily System Log end of day Report (end) **********
+20241014 000101 ********* Daily User Log start **********
+20241014 235959 ********* Daily User Log end **********
+20241014 000101 user:none -- ********* Daily System Log start **********
+20241014 000101 user:none -- System id o054, System data root directory C:.
+20241014 000101 user:none -- UIPC Program code version Build 20110811A
+20241014 000101 user:none -- UIPC Program code Released Aug 11, 2011
+20241014 000101 user:none -- DAC Program code version 3.26 (C) 2010 
+20241014 000101 user:none -- DAC Program code release 16 Mar 2012 
+20241014 000101 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241014 000101 user:none -- 
+20241014 000101 user:none -- Bridging Gravity signals during Vstd readings.
+20241014 000101 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241014 000101 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241014 000101 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241014 000101 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241014 000101 user:none -- 
+20241014 000101 user:none -- DAC Status = Active
+20241014 000101 user:none -- GPS Status = Active
+20241014 000101 user:none -- PPS = GPS PPS
+20241014 000101 user:none -- Clock = GPS Clock
+20241014 000101 user:none -- 
+20241014 000101 user:none -- Disk Status: 78.70 Gbytes Free 
+20241014 000101 user:none -- 
+20241014 000101 user:none -- Data storage format is TSF.
+20241014 000101 user:none -- Data storage for G2 enabled.
+20241014 000101 user:none -- Data storage for B2 disabled.
+20241014 000101 user:none -- 
+20241014 000101 user:none -- Mail message 27 connection failed.
+20241014 001545 user:none -- Daily zip of RAW, for G1
+20241014 001630 user:none -- Daily zip of RAW, for A1
+20241014 001715 user:none -- Daily zip of RAW, for A2
+20241014 001800 user:none -- Daily zip of RAW, for V1 aborted, file not found.
+20241014 001845 user:none -- Daily zip of RAW, for L1
+20241014 001930 user:none -- Daily zip of RAW, for L2
+20241014 002015 user:none -- Daily zip of RAW, for H1 aborted, file not found.
+20241014 002100 user:none -- Daily zip of FLT, for F1
+20241014 002145 user:none -- Daily zip of FLT, for F5
+20241014 002230 user:none -- Daily zip of CLC, for C1
+20241014 235959 user:none -- ********* Daily System Log end of day Report (start) **********
+20241014 235959 user:none -- System id o054, System data root directory C:.
+20241014 235959 user:none -- UIPC Program code version Build 20110811A
+20241014 235959 user:none -- UIPC Program code Released Aug 11, 2011
+20241014 235959 user:none -- DAC Program code version 3.26 (C) 2010 
+20241014 235959 user:none -- DAC Program code release 16 Mar 2012 
+20241014 235959 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241014 235959 user:none -- 
+20241014 235959 user:none -- Bridging Gravity signals during Vstd readings.
+20241014 235959 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241014 235959 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241014 235959 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241014 235959 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241014 235959 user:none -- 
+20241014 235959 user:none -- DAC Status = Active
+20241014 235959 user:none -- GPS Status = Active
+20241014 235959 user:none -- PPS = GPS PPS
+20241014 235959 user:none -- Clock = GPS Clock
+20241014 235959 user:none -- 
+20241014 235959 user:none -- Disk Status: 78.39 Gbytes Free 
+20241014 235959 user:none -- 
+20241014 235959 user:none -- Data storage format is TSF.
+20241014 235959 user:none -- Data storage for G2 enabled.
+20241014 235959 user:none -- Data storage for B2 disabled.
+20241014 235959 user:none -- 
+20241014 235959 user:none -- ********* Daily System Log end of day Report (end) **********
+20241015 000101 ********* Daily User Log start **********
+20241015 235959 ********* Daily User Log end **********
+20241015 000101 user:none -- ********* Daily System Log start **********
+20241015 000101 user:none -- System id o054, System data root directory C:.
+20241015 000101 user:none -- UIPC Program code version Build 20110811A
+20241015 000101 user:none -- UIPC Program code Released Aug 11, 2011
+20241015 000101 user:none -- DAC Program code version 3.26 (C) 2010 
+20241015 000101 user:none -- DAC Program code release 16 Mar 2012 
+20241015 000101 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241015 000101 user:none -- 
+20241015 000101 user:none -- Bridging Gravity signals during Vstd readings.
+20241015 000101 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241015 000101 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241015 000101 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241015 000101 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241015 000101 user:none -- 
+20241015 000101 user:none -- DAC Status = Active
+20241015 000101 user:none -- GPS Status = Active
+20241015 000101 user:none -- PPS = GPS PPS
+20241015 000101 user:none -- Clock = GPS Clock
+20241015 000101 user:none -- 
+20241015 000101 user:none -- Disk Status: 78.40 Gbytes Free 
+20241015 000101 user:none -- 
+20241015 000101 user:none -- Data storage format is TSF.
+20241015 000101 user:none -- Data storage for G2 enabled.
+20241015 000101 user:none -- Data storage for B2 disabled.
+20241015 000101 user:none -- 
+20241015 000101 user:none -- Mail message 28 connection failed.
+20241015 001545 user:none -- Daily zip of RAW, for G1
+20241015 001630 user:none -- Daily zip of RAW, for A1
+20241015 001715 user:none -- Daily zip of RAW, for A2
+20241015 001800 user:none -- Daily zip of RAW, for V1 aborted, file not found.
+20241015 001845 user:none -- Daily zip of RAW, for L1
+20241015 001930 user:none -- Daily zip of RAW, for L2
+20241015 002015 user:none -- Daily zip of RAW, for H1 aborted, file not found.
+20241015 002100 user:none -- Daily zip of FLT, for F1
+20241015 002145 user:none -- Daily zip of FLT, for F5
+20241015 002230 user:none -- Daily zip of CLC, for C1
+20241015 010005 user:none -- UPS report: (Unit ID "EY224FV001")
+20241015 010005 user:none -- UPS report: {Inverter: On}
+20241015 010105 user:none -- UPS report: (Unit ID "EY224FV001")
+20241015 010105 user:none -- UPS report: {Inverter: Off}
+20241015 235959 user:none -- ********* Daily System Log end of day Report (start) **********
+20241015 235959 user:none -- System id o054, System data root directory C:.
+20241015 235959 user:none -- UIPC Program code version Build 20110811A
+20241015 235959 user:none -- UIPC Program code Released Aug 11, 2011
+20241015 235959 user:none -- DAC Program code version 3.26 (C) 2010 
+20241015 235959 user:none -- DAC Program code release 16 Mar 2012 
+20241015 235959 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241015 235959 user:none -- 
+20241015 235959 user:none -- Bridging Gravity signals during Vstd readings.
+20241015 235959 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241015 235959 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241015 235959 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241015 235959 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241015 235959 user:none -- 
+20241015 235959 user:none -- DAC Status = Active
+20241015 235959 user:none -- GPS Status = Active
+20241015 235959 user:none -- PPS = GPS PPS
+20241015 235959 user:none -- Clock = GPS Clock
+20241015 235959 user:none -- 
+20241015 235959 user:none -- Disk Status: 78.32 Gbytes Free 
+20241015 235959 user:none -- 
+20241015 235959 user:none -- Data storage format is TSF.
+20241015 235959 user:none -- Data storage for G2 enabled.
+20241015 235959 user:none -- Data storage for B2 disabled.
+20241015 235959 user:none -- 
+20241015 235959 user:none -- ********* Daily System Log end of day Report (end) **********
+20241016 000101 ********* Daily User Log start **********
+20241016 235959 ********* Daily User Log end **********
+20241016 000101 user:none -- ********* Daily System Log start **********
+20241016 000101 user:none -- System id o054, System data root directory C:.
+20241016 000101 user:none -- UIPC Program code version Build 20110811A
+20241016 000101 user:none -- UIPC Program code Released Aug 11, 2011
+20241016 000101 user:none -- DAC Program code version 3.26 (C) 2010 
+20241016 000101 user:none -- DAC Program code release 16 Mar 2012 
+20241016 000101 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241016 000101 user:none -- 
+20241016 000101 user:none -- Bridging Gravity signals during Vstd readings.
+20241016 000101 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241016 000101 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241016 000101 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241016 000101 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241016 000101 user:none -- 
+20241016 000101 user:none -- DAC Status = Active
+20241016 000101 user:none -- GPS Status = Active
+20241016 000101 user:none -- PPS = GPS PPS
+20241016 000101 user:none -- Clock = GPS Clock
+20241016 000101 user:none -- 
+20241016 000101 user:none -- Disk Status: 78.32 Gbytes Free 
+20241016 000101 user:none -- 
+20241016 000101 user:none -- Data storage format is TSF.
+20241016 000101 user:none -- Data storage for G2 enabled.
+20241016 000101 user:none -- Data storage for B2 disabled.
+20241016 000101 user:none -- 
+20241016 000101 user:none -- Mail message 29 connection failed.
+20241016 001545 user:none -- Daily zip of RAW, for G1
+20241016 001630 user:none -- Daily zip of RAW, for A1
+20241016 001715 user:none -- Daily zip of RAW, for A2
+20241016 001800 user:none -- Daily zip of RAW, for V1 aborted, file not found.
+20241016 001845 user:none -- Daily zip of RAW, for L1
+20241016 001930 user:none -- Daily zip of RAW, for L2
+20241016 002015 user:none -- Daily zip of RAW, for H1 aborted, file not found.
+20241016 002100 user:none -- Daily zip of FLT, for F1
+20241016 002145 user:none -- Daily zip of FLT, for F5
+20241016 002230 user:none -- Daily zip of CLC, for C1
+20241016 235959 user:none -- ********* Daily System Log end of day Report (start) **********
+20241016 235959 user:none -- System id o054, System data root directory C:.
+20241016 235959 user:none -- UIPC Program code version Build 20110811A
+20241016 235959 user:none -- UIPC Program code Released Aug 11, 2011
+20241016 235959 user:none -- DAC Program code version 3.26 (C) 2010 
+20241016 235959 user:none -- DAC Program code release 16 Mar 2012 
+20241016 235959 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241016 235959 user:none -- 
+20241016 235959 user:none -- Bridging Gravity signals during Vstd readings.
+20241016 235959 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241016 235959 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241016 235959 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241016 235959 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241016 235959 user:none -- 
+20241016 235959 user:none -- DAC Status = Active
+20241016 235959 user:none -- GPS Status = Active
+20241016 235959 user:none -- PPS = GPS PPS
+20241016 235959 user:none -- Clock = GPS Clock
+20241016 235959 user:none -- 
+20241016 235959 user:none -- Disk Status: 78.25 Gbytes Free 
+20241016 235959 user:none -- 
+20241016 235959 user:none -- Data storage format is TSF.
+20241016 235959 user:none -- Data storage for G2 enabled.
+20241016 235959 user:none -- Data storage for B2 disabled.
+20241016 235959 user:none -- 
+20241016 235959 user:none -- ********* Daily System Log end of day Report (end) **********
+20241017 000101 ********* Daily User Log start **********
+20241017 235959 ********* Daily User Log end **********
+20241017 000101 user:none -- ********* Daily System Log start **********
+20241017 000101 user:none -- System id o054, System data root directory C:.
+20241017 000101 user:none -- UIPC Program code version Build 20110811A
+20241017 000101 user:none -- UIPC Program code Released Aug 11, 2011
+20241017 000101 user:none -- DAC Program code version 3.26 (C) 2010 
+20241017 000101 user:none -- DAC Program code release 16 Mar 2012 
+20241017 000101 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241017 000101 user:none -- 
+20241017 000101 user:none -- Bridging Gravity signals during Vstd readings.
+20241017 000101 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241017 000101 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241017 000101 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241017 000101 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241017 000101 user:none -- 
+20241017 000101 user:none -- DAC Status = Active
+20241017 000101 user:none -- GPS Status = Active
+20241017 000101 user:none -- PPS = GPS PPS
+20241017 000101 user:none -- Clock = GPS Clock
+20241017 000101 user:none -- 
+20241017 000101 user:none -- Disk Status: 78.25 Gbytes Free 
+20241017 000101 user:none -- 
+20241017 000101 user:none -- Data storage format is TSF.
+20241017 000101 user:none -- Data storage for G2 enabled.
+20241017 000101 user:none -- Data storage for B2 disabled.
+20241017 000101 user:none -- 
+20241017 000101 user:none -- Mail message 30 connection failed.
+20241017 001545 user:none -- Daily zip of RAW, for G1
+20241017 001630 user:none -- Daily zip of RAW, for A1
+20241017 001715 user:none -- Daily zip of RAW, for A2
+20241017 001800 user:none -- Daily zip of RAW, for V1 aborted, file not found.
+20241017 001845 user:none -- Daily zip of RAW, for L1
+20241017 001930 user:none -- Daily zip of RAW, for L2
+20241017 002015 user:none -- Daily zip of RAW, for H1 aborted, file not found.
+20241017 002100 user:none -- Daily zip of FLT, for F1
+20241017 002145 user:none -- Daily zip of FLT, for F5
+20241017 002230 user:none -- Daily zip of CLC, for C1
+20241017 114743 user:Administrator -- Login of user Administrator.
+20241017 121402 user:Administrator -- Automatic logout of user Administrator.
+20241017 121547 user:Administrator -- Login of user Administrator.
+20241017 124201 user:Administrator -- Automatic logout of user Administrator.
+20241017 235959 user:none -- ********* Daily System Log end of day Report (start) **********
+20241017 235959 user:none -- System id o054, System data root directory C:.
+20241017 235959 user:none -- UIPC Program code version Build 20110811A
+20241017 235959 user:none -- UIPC Program code Released Aug 11, 2011
+20241017 235959 user:none -- DAC Program code version 3.26 (C) 2010 
+20241017 235959 user:none -- DAC Program code release 16 Mar 2012 
+20241017 235959 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241017 235959 user:none -- 
+20241017 235959 user:none -- Bridging Gravity signals during Vstd readings.
+20241017 235959 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241017 235959 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241017 235959 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241017 235959 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241017 235959 user:none -- 
+20241017 235959 user:none -- DAC Status = Active
+20241017 235959 user:none -- GPS Status = Active
+20241017 235959 user:none -- PPS = GPS PPS
+20241017 235959 user:none -- Clock = GPS Clock
+20241017 235959 user:none -- 
+20241017 235959 user:none -- Disk Status: 78.18 Gbytes Free 
+20241017 235959 user:none -- 
+20241017 235959 user:none -- Data storage format is TSF.
+20241017 235959 user:none -- Data storage for G2 enabled.
+20241017 235959 user:none -- Data storage for B2 disabled.
+20241017 235959 user:none -- 
+20241017 235959 user:none -- ********* Daily System Log end of day Report (end) **********
+20241018 000101 ********* Daily User Log start **********
+20241018 235959 ********* Daily User Log end **********
+20241018 000101 user:none -- ********* Daily System Log start **********
+20241018 000101 user:none -- System id o054, System data root directory C:.
+20241018 000101 user:none -- UIPC Program code version Build 20110811A
+20241018 000101 user:none -- UIPC Program code Released Aug 11, 2011
+20241018 000101 user:none -- DAC Program code version 3.26 (C) 2010 
+20241018 000101 user:none -- DAC Program code release 16 Mar 2012 
+20241018 000101 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241018 000101 user:none -- 
+20241018 000101 user:none -- Bridging Gravity signals during Vstd readings.
+20241018 000101 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241018 000101 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241018 000101 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241018 000101 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241018 000101 user:none -- 
+20241018 000101 user:none -- DAC Status = Active
+20241018 000101 user:none -- GPS Status = Active
+20241018 000101 user:none -- PPS = GPS PPS
+20241018 000101 user:none -- Clock = GPS Clock
+20241018 000101 user:none -- 
+20241018 000101 user:none -- Disk Status: 78.18 Gbytes Free 
+20241018 000101 user:none -- 
+20241018 000101 user:none -- Data storage format is TSF.
+20241018 000101 user:none -- Data storage for G2 enabled.
+20241018 000101 user:none -- Data storage for B2 disabled.
+20241018 000101 user:none -- 
+20241018 000101 user:none -- Mail message 31 connection failed.
+20241018 001545 user:none -- Daily zip of RAW, for G1
+20241018 001630 user:none -- Daily zip of RAW, for A1
+20241018 001715 user:none -- Daily zip of RAW, for A2
+20241018 001800 user:none -- Daily zip of RAW, for V1 aborted, file not found.
+20241018 001845 user:none -- Daily zip of RAW, for L1
+20241018 001930 user:none -- Daily zip of RAW, for L2
+20241018 002015 user:none -- Daily zip of RAW, for H1 aborted, file not found.
+20241018 002100 user:none -- Daily zip of FLT, for F1
+20241018 002145 user:none -- Daily zip of FLT, for F5
+20241018 002230 user:none -- Daily zip of CLC, for C1
+20241018 073409 user:Administrator -- Login of user Administrator.
+20241018 080230 user:Administrator -- Automatic logout of user Administrator.
+20241018 161304 user:Administrator -- Login of user Administrator.
+20241018 164109 user:Administrator -- Automatic logout of user Administrator.
+20241018 235959 user:none -- ********* Daily System Log end of day Report (start) **********
+20241018 235959 user:none -- System id o054, System data root directory C:.
+20241018 235959 user:none -- UIPC Program code version Build 20110811A
+20241018 235959 user:none -- UIPC Program code Released Aug 11, 2011
+20241018 235959 user:none -- DAC Program code version 3.26 (C) 2010 
+20241018 235959 user:none -- DAC Program code release 16 Mar 2012 
+20241018 235959 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241018 235959 user:none -- 
+20241018 235959 user:none -- Bridging Gravity signals during Vstd readings.
+20241018 235959 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241018 235959 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241018 235959 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241018 235959 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241018 235959 user:none -- 
+20241018 235959 user:none -- DAC Status = Active
+20241018 235959 user:none -- GPS Status = Active
+20241018 235959 user:none -- PPS = GPS PPS
+20241018 235959 user:none -- Clock = GPS Clock
+20241018 235959 user:none -- 
+20241018 235959 user:none -- Disk Status: 78.11 Gbytes Free 
+20241018 235959 user:none -- 
+20241018 235959 user:none -- Data storage format is TSF.
+20241018 235959 user:none -- Data storage for G2 enabled.
+20241018 235959 user:none -- Data storage for B2 disabled.
+20241018 235959 user:none -- 
+20241018 235959 user:none -- ********* Daily System Log end of day Report (end) **********
+20241019 000101 ********* Daily User Log start **********
+20241019 235959 ********* Daily User Log end **********
+20241019 000101 user:none -- ********* Daily System Log start **********
+20241019 000101 user:none -- System id o054, System data root directory C:.
+20241019 000101 user:none -- UIPC Program code version Build 20110811A
+20241019 000101 user:none -- UIPC Program code Released Aug 11, 2011
+20241019 000101 user:none -- DAC Program code version 3.26 (C) 2010 
+20241019 000101 user:none -- DAC Program code release 16 Mar 2012 
+20241019 000101 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241019 000101 user:none -- 
+20241019 000101 user:none -- Bridging Gravity signals during Vstd readings.
+20241019 000101 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241019 000101 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241019 000101 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241019 000101 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241019 000101 user:none -- 
+20241019 000101 user:none -- DAC Status = Active
+20241019 000101 user:none -- GPS Status = Active
+20241019 000101 user:none -- PPS = GPS PPS
+20241019 000101 user:none -- Clock = GPS Clock
+20241019 000101 user:none -- 
+20241019 000101 user:none -- Disk Status: 78.12 Gbytes Free 
+20241019 000101 user:none -- 
+20241019 000101 user:none -- Data storage format is TSF.
+20241019 000101 user:none -- Data storage for G2 enabled.
+20241019 000101 user:none -- Data storage for B2 disabled.
+20241019 000101 user:none -- 
+20241019 000101 user:none -- Mail message 32 connection failed.
+20241019 001545 user:none -- Daily zip of RAW, for G1
+20241019 001630 user:none -- Daily zip of RAW, for A1
+20241019 001715 user:none -- Daily zip of RAW, for A2
+20241019 001800 user:none -- Daily zip of RAW, for V1 aborted, file not found.
+20241019 001845 user:none -- Daily zip of RAW, for L1
+20241019 001930 user:none -- Daily zip of RAW, for L2
+20241019 002015 user:none -- Daily zip of RAW, for H1 aborted, file not found.
+20241019 002100 user:none -- Daily zip of FLT, for F1
+20241019 002145 user:none -- Daily zip of FLT, for F5
+20241019 002230 user:none -- Daily zip of CLC, for C1
+20241019 235959 user:none -- ********* Daily System Log end of day Report (start) **********
+20241019 235959 user:none -- System id o054, System data root directory C:.
+20241019 235959 user:none -- UIPC Program code version Build 20110811A
+20241019 235959 user:none -- UIPC Program code Released Aug 11, 2011
+20241019 235959 user:none -- DAC Program code version 3.26 (C) 2010 
+20241019 235959 user:none -- DAC Program code release 16 Mar 2012 
+20241019 235959 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241019 235959 user:none -- 
+20241019 235959 user:none -- Bridging Gravity signals during Vstd readings.
+20241019 235959 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241019 235959 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241019 235959 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241019 235959 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241019 235959 user:none -- 
+20241019 235959 user:none -- DAC Status = Active
+20241019 235959 user:none -- GPS Status = Active
+20241019 235959 user:none -- PPS = GPS PPS
+20241019 235959 user:none -- Clock = GPS Clock
+20241019 235959 user:none -- 
+20241019 235959 user:none -- Disk Status: 78.04 Gbytes Free 
+20241019 235959 user:none -- 
+20241019 235959 user:none -- Data storage format is TSF.
+20241019 235959 user:none -- Data storage for G2 enabled.
+20241019 235959 user:none -- Data storage for B2 disabled.
+20241019 235959 user:none -- 
+20241019 235959 user:none -- ********* Daily System Log end of day Report (end) **********
+20241020 000101 ********* Daily User Log start **********
+20241020 235959 ********* Daily User Log end **********
+20241020 000101 user:none -- ********* Daily System Log start **********
+20241020 000101 user:none -- System id o054, System data root directory C:.
+20241020 000101 user:none -- UIPC Program code version Build 20110811A
+20241020 000101 user:none -- UIPC Program code Released Aug 11, 2011
+20241020 000101 user:none -- DAC Program code version 3.26 (C) 2010 
+20241020 000101 user:none -- DAC Program code release 16 Mar 2012 
+20241020 000101 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241020 000101 user:none -- 
+20241020 000101 user:none -- Bridging Gravity signals during Vstd readings.
+20241020 000101 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241020 000101 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241020 000101 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241020 000101 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241020 000101 user:none -- 
+20241020 000101 user:none -- DAC Status = Active
+20241020 000101 user:none -- GPS Status = Active
+20241020 000101 user:none -- PPS = GPS PPS
+20241020 000101 user:none -- Clock = GPS Clock
+20241020 000101 user:none -- 
+20241020 000101 user:none -- Disk Status: 78.04 Gbytes Free 
+20241020 000101 user:none -- 
+20241020 000101 user:none -- Data storage format is TSF.
+20241020 000101 user:none -- Data storage for G2 enabled.
+20241020 000101 user:none -- Data storage for B2 disabled.
+20241020 000101 user:none -- 
+20241020 000101 user:none -- Mail message 33 connection failed.
+20241020 001545 user:none -- Daily zip of RAW, for G1
+20241020 001630 user:none -- Daily zip of RAW, for A1
+20241020 001715 user:none -- Daily zip of RAW, for A2
+20241020 001800 user:none -- Daily zip of RAW, for V1 aborted, file not found.
+20241020 001845 user:none -- Daily zip of RAW, for L1
+20241020 001930 user:none -- Daily zip of RAW, for L2
+20241020 002015 user:none -- Daily zip of RAW, for H1 aborted, file not found.
+20241020 002100 user:none -- Daily zip of FLT, for F1
+20241020 002145 user:none -- Daily zip of FLT, for F5
+20241020 002230 user:none -- Daily zip of CLC, for C1
+20241020 180348 user:Administrator -- Login of user Administrator.
+20241020 183617 user:Administrator -- Automatic logout of user Administrator.
+20241020 235959 user:none -- ********* Daily System Log end of day Report (start) **********
+20241020 235959 user:none -- System id o054, System data root directory C:.
+20241020 235959 user:none -- UIPC Program code version Build 20110811A
+20241020 235959 user:none -- UIPC Program code Released Aug 11, 2011
+20241020 235959 user:none -- DAC Program code version 3.26 (C) 2010 
+20241020 235959 user:none -- DAC Program code release 16 Mar 2012 
+20241020 235959 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241020 235959 user:none -- 
+20241020 235959 user:none -- Bridging Gravity signals during Vstd readings.
+20241020 235959 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241020 235959 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241020 235959 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241020 235959 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241020 235959 user:none -- 
+20241020 235959 user:none -- DAC Status = Active
+20241020 235959 user:none -- GPS Status = Active
+20241020 235959 user:none -- PPS = GPS PPS
+20241020 235959 user:none -- Clock = GPS Clock
+20241020 235959 user:none -- 
+20241020 235959 user:none -- Disk Status: 77.97 Gbytes Free 
+20241020 235959 user:none -- 
+20241020 235959 user:none -- Data storage format is TSF.
+20241020 235959 user:none -- Data storage for G2 enabled.
+20241020 235959 user:none -- Data storage for B2 disabled.
+20241020 235959 user:none -- 
+20241020 235959 user:none -- ********* Daily System Log end of day Report (end) **********
+20241021 000101 ********* Daily User Log start **********
+20241021 235959 ********* Daily User Log end **********
+20241021 000101 user:none -- ********* Daily System Log start **********
+20241021 000101 user:none -- System id o054, System data root directory C:.
+20241021 000101 user:none -- UIPC Program code version Build 20110811A
+20241021 000101 user:none -- UIPC Program code Released Aug 11, 2011
+20241021 000101 user:none -- DAC Program code version 3.26 (C) 2010 
+20241021 000101 user:none -- DAC Program code release 16 Mar 2012 
+20241021 000101 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241021 000101 user:none -- 
+20241021 000101 user:none -- Bridging Gravity signals during Vstd readings.
+20241021 000101 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241021 000101 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241021 000101 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241021 000101 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241021 000101 user:none -- 
+20241021 000101 user:none -- DAC Status = Active
+20241021 000101 user:none -- GPS Status = Active
+20241021 000101 user:none -- PPS = GPS PPS
+20241021 000101 user:none -- Clock = GPS Clock
+20241021 000101 user:none -- 
+20241021 000101 user:none -- Disk Status: 77.97 Gbytes Free 
+20241021 000101 user:none -- 
+20241021 000101 user:none -- Data storage format is TSF.
+20241021 000101 user:none -- Data storage for G2 enabled.
+20241021 000101 user:none -- Data storage for B2 disabled.
+20241021 000101 user:none -- 
+20241021 000101 user:none -- Mail message 34 connection failed.
+20241021 001545 user:none -- Daily zip of RAW, for G1
+20241021 001630 user:none -- Daily zip of RAW, for A1
+20241021 001715 user:none -- Daily zip of RAW, for A2
+20241021 001800 user:none -- Daily zip of RAW, for V1 aborted, file not found.
+20241021 001845 user:none -- Daily zip of RAW, for L1
+20241021 001930 user:none -- Daily zip of RAW, for L2
+20241021 002015 user:none -- Daily zip of RAW, for H1 aborted, file not found.
+20241021 002100 user:none -- Daily zip of FLT, for F1
+20241021 002145 user:none -- Daily zip of FLT, for F5
+20241021 002230 user:none -- Daily zip of CLC, for C1
+20241021 235959 user:none -- ********* Daily System Log end of day Report (start) **********
+20241021 235959 user:none -- System id o054, System data root directory C:.
+20241021 235959 user:none -- UIPC Program code version Build 20110811A
+20241021 235959 user:none -- UIPC Program code Released Aug 11, 2011
+20241021 235959 user:none -- DAC Program code version 3.26 (C) 2010 
+20241021 235959 user:none -- DAC Program code release 16 Mar 2012 
+20241021 235959 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241021 235959 user:none -- 
+20241021 235959 user:none -- Bridging Gravity signals during Vstd readings.
+20241021 235959 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241021 235959 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241021 235959 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241021 235959 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241021 235959 user:none -- 
+20241021 235959 user:none -- DAC Status = Active
+20241021 235959 user:none -- GPS Status = Active
+20241021 235959 user:none -- PPS = GPS PPS
+20241021 235959 user:none -- Clock = GPS Clock
+20241021 235959 user:none -- 
+20241021 235959 user:none -- Disk Status: 77.66 Gbytes Free 
+20241021 235959 user:none -- 
+20241021 235959 user:none -- Data storage format is TSF.
+20241021 235959 user:none -- Data storage for G2 enabled.
+20241021 235959 user:none -- Data storage for B2 disabled.
+20241021 235959 user:none -- 
+20241021 235959 user:none -- ********* Daily System Log end of day Report (end) **********
+20241022 000101 ********* Daily User Log start **********
+20241022 235959 ********* Daily User Log end **********
+20241022 000101 user:none -- ********* Daily System Log start **********
+20241022 000101 user:none -- System id o054, System data root directory C:.
+20241022 000101 user:none -- UIPC Program code version Build 20110811A
+20241022 000101 user:none -- UIPC Program code Released Aug 11, 2011
+20241022 000101 user:none -- DAC Program code version 3.26 (C) 2010 
+20241022 000101 user:none -- DAC Program code release 16 Mar 2012 
+20241022 000101 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241022 000101 user:none -- 
+20241022 000101 user:none -- Bridging Gravity signals during Vstd readings.
+20241022 000101 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241022 000101 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241022 000101 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241022 000101 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241022 000101 user:none -- 
+20241022 000101 user:none -- DAC Status = Active
+20241022 000101 user:none -- GPS Status = Active
+20241022 000101 user:none -- PPS = GPS PPS
+20241022 000101 user:none -- Clock = GPS Clock
+20241022 000101 user:none -- 
+20241022 000101 user:none -- Disk Status: 77.66 Gbytes Free 
+20241022 000101 user:none -- 
+20241022 000101 user:none -- Data storage format is TSF.
+20241022 000101 user:none -- Data storage for G2 enabled.
+20241022 000101 user:none -- Data storage for B2 disabled.
+20241022 000101 user:none -- 
+20241022 000101 user:none -- Mail message 35 connection failed.
+20241022 001545 user:none -- Daily zip of RAW, for G1
+20241022 001630 user:none -- Daily zip of RAW, for A1
+20241022 001715 user:none -- Daily zip of RAW, for A2
+20241022 001800 user:none -- Daily zip of RAW, for V1 aborted, file not found.
+20241022 001845 user:none -- Daily zip of RAW, for L1
+20241022 001930 user:none -- Daily zip of RAW, for L2
+20241022 002015 user:none -- Daily zip of RAW, for H1 aborted, file not found.
+20241022 002100 user:none -- Daily zip of FLT, for F1
+20241022 002145 user:none -- Daily zip of FLT, for F5
+20241022 002230 user:none -- Daily zip of CLC, for C1
+20241022 010006 user:none -- UPS report: (Unit ID "EY224FV001")
+20241022 010006 user:none -- UPS report: {Inverter: On}
+20241022 010105 user:none -- UPS report: (Unit ID "EY224FV001")
+20241022 010105 user:none -- UPS report: {Inverter: Off}
+20241022 235959 user:none -- ********* Daily System Log end of day Report (start) **********
+20241022 235959 user:none -- System id o054, System data root directory C:.
+20241022 235959 user:none -- UIPC Program code version Build 20110811A
+20241022 235959 user:none -- UIPC Program code Released Aug 11, 2011
+20241022 235959 user:none -- DAC Program code version 3.26 (C) 2010 
+20241022 235959 user:none -- DAC Program code release 16 Mar 2012 
+20241022 235959 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241022 235959 user:none -- 
+20241022 235959 user:none -- Bridging Gravity signals during Vstd readings.
+20241022 235959 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241022 235959 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241022 235959 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241022 235959 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241022 235959 user:none -- 
+20241022 235959 user:none -- DAC Status = Active
+20241022 235959 user:none -- GPS Status = Active
+20241022 235959 user:none -- PPS = GPS PPS
+20241022 235959 user:none -- Clock = GPS Clock
+20241022 235959 user:none -- 
+20241022 235959 user:none -- Disk Status: 77.59 Gbytes Free 
+20241022 235959 user:none -- 
+20241022 235959 user:none -- Data storage format is TSF.
+20241022 235959 user:none -- Data storage for G2 enabled.
+20241022 235959 user:none -- Data storage for B2 disabled.
+20241022 235959 user:none -- 
+20241022 235959 user:none -- ********* Daily System Log end of day Report (end) **********
+20241023 000101 ********* Daily User Log start **********
+20241023 235959 ********* Daily User Log end **********
+20241023 000101 user:none -- ********* Daily System Log start **********
+20241023 000101 user:none -- System id o054, System data root directory C:.
+20241023 000101 user:none -- UIPC Program code version Build 20110811A
+20241023 000101 user:none -- UIPC Program code Released Aug 11, 2011
+20241023 000101 user:none -- DAC Program code version 3.26 (C) 2010 
+20241023 000101 user:none -- DAC Program code release 16 Mar 2012 
+20241023 000101 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241023 000101 user:none -- 
+20241023 000101 user:none -- Bridging Gravity signals during Vstd readings.
+20241023 000101 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241023 000101 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241023 000101 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241023 000101 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241023 000101 user:none -- 
+20241023 000101 user:none -- DAC Status = Active
+20241023 000101 user:none -- GPS Status = Active
+20241023 000101 user:none -- PPS = GPS PPS
+20241023 000101 user:none -- Clock = GPS Clock
+20241023 000101 user:none -- 
+20241023 000101 user:none -- Disk Status: 77.59 Gbytes Free 
+20241023 000101 user:none -- 
+20241023 000101 user:none -- Data storage format is TSF.
+20241023 000101 user:none -- Data storage for G2 enabled.
+20241023 000101 user:none -- Data storage for B2 disabled.
+20241023 000101 user:none -- 
+20241023 000101 user:none -- Mail message 36 connection failed.
+20241023 001545 user:none -- Daily zip of RAW, for G1
+20241023 001630 user:none -- Daily zip of RAW, for A1
+20241023 001715 user:none -- Daily zip of RAW, for A2
+20241023 001800 user:none -- Daily zip of RAW, for V1 aborted, file not found.
+20241023 001845 user:none -- Daily zip of RAW, for L1
+20241023 001930 user:none -- Daily zip of RAW, for L2
+20241023 002015 user:none -- Daily zip of RAW, for H1 aborted, file not found.
+20241023 002100 user:none -- Daily zip of FLT, for F1
+20241023 002145 user:none -- Daily zip of FLT, for F5
+20241023 002230 user:none -- Daily zip of CLC, for C1
+20241023 235959 user:none -- ********* Daily System Log end of day Report (start) **********
+20241023 235959 user:none -- System id o054, System data root directory C:.
+20241023 235959 user:none -- UIPC Program code version Build 20110811A
+20241023 235959 user:none -- UIPC Program code Released Aug 11, 2011
+20241023 235959 user:none -- DAC Program code version 3.26 (C) 2010 
+20241023 235959 user:none -- DAC Program code release 16 Mar 2012 
+20241023 235959 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241023 235959 user:none -- 
+20241023 235959 user:none -- Bridging Gravity signals during Vstd readings.
+20241023 235959 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241023 235959 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241023 235959 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241023 235959 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241023 235959 user:none -- 
+20241023 235959 user:none -- DAC Status = Active
+20241023 235959 user:none -- GPS Status = Active
+20241023 235959 user:none -- PPS = GPS PPS
+20241023 235959 user:none -- Clock = GPS Clock
+20241023 235959 user:none -- 
+20241023 235959 user:none -- Disk Status: 77.52 Gbytes Free 
+20241023 235959 user:none -- 
+20241023 235959 user:none -- Data storage format is TSF.
+20241023 235959 user:none -- Data storage for G2 enabled.
+20241023 235959 user:none -- Data storage for B2 disabled.
+20241023 235959 user:none -- 
+20241023 235959 user:none -- ********* Daily System Log end of day Report (end) **********
+20241024 000101 ********* Daily User Log start **********
+20241024 235959 ********* Daily User Log end **********
+20241024 000101 user:none -- ********* Daily System Log start **********
+20241024 000101 user:none -- System id o054, System data root directory C:.
+20241024 000101 user:none -- UIPC Program code version Build 20110811A
+20241024 000101 user:none -- UIPC Program code Released Aug 11, 2011
+20241024 000101 user:none -- DAC Program code version 3.26 (C) 2010 
+20241024 000101 user:none -- DAC Program code release 16 Mar 2012 
+20241024 000101 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241024 000101 user:none -- 
+20241024 000101 user:none -- Bridging Gravity signals during Vstd readings.
+20241024 000101 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241024 000101 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241024 000101 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241024 000101 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241024 000101 user:none -- 
+20241024 000101 user:none -- DAC Status = Active
+20241024 000101 user:none -- GPS Status = Active
+20241024 000101 user:none -- PPS = GPS PPS
+20241024 000101 user:none -- Clock = GPS Clock
+20241024 000101 user:none -- 
+20241024 000101 user:none -- Disk Status: 77.52 Gbytes Free 
+20241024 000101 user:none -- 
+20241024 000101 user:none -- Data storage format is TSF.
+20241024 000101 user:none -- Data storage for G2 enabled.
+20241024 000101 user:none -- Data storage for B2 disabled.
+20241024 000101 user:none -- 
+20241024 000101 user:none -- Mail message 37 connection failed.
+20241024 001545 user:none -- Daily zip of RAW, for G1
+20241024 001630 user:none -- Daily zip of RAW, for A1
+20241024 001715 user:none -- Daily zip of RAW, for A2
+20241024 001800 user:none -- Daily zip of RAW, for V1 aborted, file not found.
+20241024 001845 user:none -- Daily zip of RAW, for L1
+20241024 001930 user:none -- Daily zip of RAW, for L2
+20241024 002015 user:none -- Daily zip of RAW, for H1 aborted, file not found.
+20241024 002100 user:none -- Daily zip of FLT, for F1
+20241024 002145 user:none -- Daily zip of FLT, for F5
+20241024 002230 user:none -- Daily zip of CLC, for C1
+20241024 235959 user:none -- ********* Daily System Log end of day Report (start) **********
+20241024 235959 user:none -- System id o054, System data root directory C:.
+20241024 235959 user:none -- UIPC Program code version Build 20110811A
+20241024 235959 user:none -- UIPC Program code Released Aug 11, 2011
+20241024 235959 user:none -- DAC Program code version 3.26 (C) 2010 
+20241024 235959 user:none -- DAC Program code release 16 Mar 2012 
+20241024 235959 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241024 235959 user:none -- 
+20241024 235959 user:none -- Bridging Gravity signals during Vstd readings.
+20241024 235959 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241024 235959 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241024 235959 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241024 235959 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241024 235959 user:none -- 
+20241024 235959 user:none -- DAC Status = Active
+20241024 235959 user:none -- GPS Status = Active
+20241024 235959 user:none -- PPS = GPS PPS
+20241024 235959 user:none -- Clock = GPS Clock
+20241024 235959 user:none -- 
+20241024 235959 user:none -- Disk Status: 77.45 Gbytes Free 
+20241024 235959 user:none -- 
+20241024 235959 user:none -- Data storage format is TSF.
+20241024 235959 user:none -- Data storage for G2 enabled.
+20241024 235959 user:none -- Data storage for B2 disabled.
+20241024 235959 user:none -- 
+20241024 235959 user:none -- ********* Daily System Log end of day Report (end) **********
+20241025 000101 ********* Daily User Log start **********
+20241025 235959 ********* Daily User Log end **********
+20241025 000101 user:none -- ********* Daily System Log start **********
+20241025 000101 user:none -- System id o054, System data root directory C:.
+20241025 000101 user:none -- UIPC Program code version Build 20110811A
+20241025 000101 user:none -- UIPC Program code Released Aug 11, 2011
+20241025 000101 user:none -- DAC Program code version 3.26 (C) 2010 
+20241025 000101 user:none -- DAC Program code release 16 Mar 2012 
+20241025 000101 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241025 000101 user:none -- 
+20241025 000101 user:none -- Bridging Gravity signals during Vstd readings.
+20241025 000101 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241025 000101 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241025 000101 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241025 000101 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241025 000101 user:none -- 
+20241025 000101 user:none -- DAC Status = Active
+20241025 000101 user:none -- GPS Status = Active
+20241025 000101 user:none -- PPS = GPS PPS
+20241025 000101 user:none -- Clock = GPS Clock
+20241025 000101 user:none -- 
+20241025 000101 user:none -- Disk Status: 77.45 Gbytes Free 
+20241025 000101 user:none -- 
+20241025 000101 user:none -- Data storage format is TSF.
+20241025 000101 user:none -- Data storage for G2 enabled.
+20241025 000101 user:none -- Data storage for B2 disabled.
+20241025 000101 user:none -- 
+20241025 000101 user:none -- Mail message 38 connection failed.
+20241025 001545 user:none -- Daily zip of RAW, for G1
+20241025 001630 user:none -- Daily zip of RAW, for A1
+20241025 001715 user:none -- Daily zip of RAW, for A2
+20241025 001800 user:none -- Daily zip of RAW, for V1 aborted, file not found.
+20241025 001845 user:none -- Daily zip of RAW, for L1
+20241025 001930 user:none -- Daily zip of RAW, for L2
+20241025 002015 user:none -- Daily zip of RAW, for H1 aborted, file not found.
+20241025 002100 user:none -- Daily zip of FLT, for F1
+20241025 002145 user:none -- Daily zip of FLT, for F5
+20241025 002230 user:none -- Daily zip of CLC, for C1
+20241025 235959 user:none -- ********* Daily System Log end of day Report (start) **********
+20241025 235959 user:none -- System id o054, System data root directory C:.
+20241025 235959 user:none -- UIPC Program code version Build 20110811A
+20241025 235959 user:none -- UIPC Program code Released Aug 11, 2011
+20241025 235959 user:none -- DAC Program code version 3.26 (C) 2010 
+20241025 235959 user:none -- DAC Program code release 16 Mar 2012 
+20241025 235959 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241025 235959 user:none -- 
+20241025 235959 user:none -- Bridging Gravity signals during Vstd readings.
+20241025 235959 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241025 235959 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241025 235959 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241025 235959 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241025 235959 user:none -- 
+20241025 235959 user:none -- DAC Status = Active
+20241025 235959 user:none -- GPS Status = Active
+20241025 235959 user:none -- PPS = GPS PPS
+20241025 235959 user:none -- Clock = GPS Clock
+20241025 235959 user:none -- 
+20241025 235959 user:none -- Disk Status: 77.38 Gbytes Free 
+20241025 235959 user:none -- 
+20241025 235959 user:none -- Data storage format is TSF.
+20241025 235959 user:none -- Data storage for G2 enabled.
+20241025 235959 user:none -- Data storage for B2 disabled.
+20241025 235959 user:none -- 
+20241025 235959 user:none -- ********* Daily System Log end of day Report (end) **********
+20241026 000101 ********* Daily User Log start **********
+20241026 235959 ********* Daily User Log end **********
+20241026 000101 user:none -- ********* Daily System Log start **********
+20241026 000101 user:none -- System id o054, System data root directory C:.
+20241026 000101 user:none -- UIPC Program code version Build 20110811A
+20241026 000101 user:none -- UIPC Program code Released Aug 11, 2011
+20241026 000101 user:none -- DAC Program code version 3.26 (C) 2010 
+20241026 000101 user:none -- DAC Program code release 16 Mar 2012 
+20241026 000101 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241026 000101 user:none -- 
+20241026 000101 user:none -- Bridging Gravity signals during Vstd readings.
+20241026 000101 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241026 000101 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241026 000101 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241026 000101 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241026 000101 user:none -- 
+20241026 000101 user:none -- DAC Status = Active
+20241026 000101 user:none -- GPS Status = Active
+20241026 000101 user:none -- PPS = GPS PPS
+20241026 000101 user:none -- Clock = GPS Clock
+20241026 000101 user:none -- 
+20241026 000101 user:none -- Disk Status: 77.38 Gbytes Free 
+20241026 000101 user:none -- 
+20241026 000101 user:none -- Data storage format is TSF.
+20241026 000101 user:none -- Data storage for G2 enabled.
+20241026 000101 user:none -- Data storage for B2 disabled.
+20241026 000101 user:none -- 
+20241026 000101 user:none -- Mail message 39 connection failed.
+20241026 001545 user:none -- Daily zip of RAW, for G1
+20241026 001630 user:none -- Daily zip of RAW, for A1
+20241026 001715 user:none -- Daily zip of RAW, for A2
+20241026 001800 user:none -- Daily zip of RAW, for V1 aborted, file not found.
+20241026 001845 user:none -- Daily zip of RAW, for L1
+20241026 001930 user:none -- Daily zip of RAW, for L2
+20241026 002015 user:none -- Daily zip of RAW, for H1 aborted, file not found.
+20241026 002100 user:none -- Daily zip of FLT, for F1
+20241026 002145 user:none -- Daily zip of FLT, for F5
+20241026 002230 user:none -- Daily zip of CLC, for C1
+20241026 235959 user:none -- ********* Daily System Log end of day Report (start) **********
+20241026 235959 user:none -- System id o054, System data root directory C:.
+20241026 235959 user:none -- UIPC Program code version Build 20110811A
+20241026 235959 user:none -- UIPC Program code Released Aug 11, 2011
+20241026 235959 user:none -- DAC Program code version 3.26 (C) 2010 
+20241026 235959 user:none -- DAC Program code release 16 Mar 2012 
+20241026 235959 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241026 235959 user:none -- 
+20241026 235959 user:none -- Bridging Gravity signals during Vstd readings.
+20241026 235959 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241026 235959 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241026 235959 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241026 235959 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241026 235959 user:none -- 
+20241026 235959 user:none -- DAC Status = Active
+20241026 235959 user:none -- GPS Status = Active
+20241026 235959 user:none -- PPS = GPS PPS
+20241026 235959 user:none -- Clock = GPS Clock
+20241026 235959 user:none -- 
+20241026 235959 user:none -- Disk Status: 77.31 Gbytes Free 
+20241026 235959 user:none -- 
+20241026 235959 user:none -- Data storage format is TSF.
+20241026 235959 user:none -- Data storage for G2 enabled.
+20241026 235959 user:none -- Data storage for B2 disabled.
+20241026 235959 user:none -- 
+20241026 235959 user:none -- ********* Daily System Log end of day Report (end) **********
+20241027 000101 ********* Daily User Log start **********
+20241027 235959 ********* Daily User Log end **********
+20241027 000101 user:none -- ********* Daily System Log start **********
+20241027 000101 user:none -- System id o054, System data root directory C:.
+20241027 000101 user:none -- UIPC Program code version Build 20110811A
+20241027 000101 user:none -- UIPC Program code Released Aug 11, 2011
+20241027 000101 user:none -- DAC Program code version 3.26 (C) 2010 
+20241027 000101 user:none -- DAC Program code release 16 Mar 2012 
+20241027 000101 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241027 000101 user:none -- 
+20241027 000101 user:none -- Bridging Gravity signals during Vstd readings.
+20241027 000101 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241027 000101 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241027 000101 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241027 000101 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241027 000101 user:none -- 
+20241027 000101 user:none -- DAC Status = Active
+20241027 000101 user:none -- GPS Status = Active
+20241027 000101 user:none -- PPS = GPS PPS
+20241027 000101 user:none -- Clock = GPS Clock
+20241027 000101 user:none -- 
+20241027 000101 user:none -- Disk Status: 77.31 Gbytes Free 
+20241027 000101 user:none -- 
+20241027 000101 user:none -- Data storage format is TSF.
+20241027 000101 user:none -- Data storage for G2 enabled.
+20241027 000101 user:none -- Data storage for B2 disabled.
+20241027 000101 user:none -- 
+20241027 000101 user:none -- Mail message 40 connection failed.
+20241027 001545 user:none -- Daily zip of RAW, for G1
+20241027 001630 user:none -- Daily zip of RAW, for A1
+20241027 001715 user:none -- Daily zip of RAW, for A2
+20241027 001800 user:none -- Daily zip of RAW, for V1 aborted, file not found.
+20241027 001845 user:none -- Daily zip of RAW, for L1
+20241027 001930 user:none -- Daily zip of RAW, for L2
+20241027 002015 user:none -- Daily zip of RAW, for H1 aborted, file not found.
+20241027 002100 user:none -- Daily zip of FLT, for F1
+20241027 002145 user:none -- Daily zip of FLT, for F5
+20241027 002230 user:none -- Daily zip of CLC, for C1
+20241027 235959 user:none -- ********* Daily System Log end of day Report (start) **********
+20241027 235959 user:none -- System id o054, System data root directory C:.
+20241027 235959 user:none -- UIPC Program code version Build 20110811A
+20241027 235959 user:none -- UIPC Program code Released Aug 11, 2011
+20241027 235959 user:none -- DAC Program code version 3.26 (C) 2010 
+20241027 235959 user:none -- DAC Program code release 16 Mar 2012 
+20241027 235959 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241027 235959 user:none -- 
+20241027 235959 user:none -- Bridging Gravity signals during Vstd readings.
+20241027 235959 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241027 235959 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241027 235959 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241027 235959 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241027 235959 user:none -- 
+20241027 235959 user:none -- DAC Status = Active
+20241027 235959 user:none -- GPS Status = Active
+20241027 235959 user:none -- PPS = GPS PPS
+20241027 235959 user:none -- Clock = GPS Clock
+20241027 235959 user:none -- 
+20241027 235959 user:none -- Disk Status: 77.00 Gbytes Free 
+20241027 235959 user:none -- 
+20241027 235959 user:none -- Data storage format is TSF.
+20241027 235959 user:none -- Data storage for G2 enabled.
+20241027 235959 user:none -- Data storage for B2 disabled.
+20241027 235959 user:none -- 
+20241027 235959 user:none -- ********* Daily System Log end of day Report (end) **********
+20241028 000101 ********* Daily User Log start **********
+20241028 235959 ********* Daily User Log end **********
+20241028 000101 user:none -- ********* Daily System Log start **********
+20241028 000101 user:none -- System id o054, System data root directory C:.
+20241028 000101 user:none -- UIPC Program code version Build 20110811A
+20241028 000101 user:none -- UIPC Program code Released Aug 11, 2011
+20241028 000101 user:none -- DAC Program code version 3.26 (C) 2010 
+20241028 000101 user:none -- DAC Program code release 16 Mar 2012 
+20241028 000101 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241028 000101 user:none -- 
+20241028 000101 user:none -- Bridging Gravity signals during Vstd readings.
+20241028 000101 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241028 000101 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241028 000101 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241028 000101 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241028 000101 user:none -- 
+20241028 000101 user:none -- DAC Status = Active
+20241028 000101 user:none -- GPS Status = Active
+20241028 000101 user:none -- PPS = GPS PPS
+20241028 000101 user:none -- Clock = GPS Clock
+20241028 000101 user:none -- 
+20241028 000101 user:none -- Disk Status: 77.00 Gbytes Free 
+20241028 000101 user:none -- 
+20241028 000101 user:none -- Data storage format is TSF.
+20241028 000101 user:none -- Data storage for G2 enabled.
+20241028 000101 user:none -- Data storage for B2 disabled.
+20241028 000101 user:none -- 
+20241028 000101 user:none -- Mail message 41 connection failed.
+20241028 001545 user:none -- Daily zip of RAW, for G1
+20241028 001630 user:none -- Daily zip of RAW, for A1
+20241028 001715 user:none -- Daily zip of RAW, for A2
+20241028 001800 user:none -- Daily zip of RAW, for V1 aborted, file not found.
+20241028 001845 user:none -- Daily zip of RAW, for L1
+20241028 001930 user:none -- Daily zip of RAW, for L2
+20241028 002015 user:none -- Daily zip of RAW, for H1 aborted, file not found.
+20241028 002100 user:none -- Daily zip of FLT, for F1
+20241028 002145 user:none -- Daily zip of FLT, for F5
+20241028 002230 user:none -- Daily zip of CLC, for C1
+20241028 235959 user:none -- ********* Daily System Log end of day Report (start) **********
+20241028 235959 user:none -- System id o054, System data root directory C:.
+20241028 235959 user:none -- UIPC Program code version Build 20110811A
+20241028 235959 user:none -- UIPC Program code Released Aug 11, 2011
+20241028 235959 user:none -- DAC Program code version 3.26 (C) 2010 
+20241028 235959 user:none -- DAC Program code release 16 Mar 2012 
+20241028 235959 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241028 235959 user:none -- 
+20241028 235959 user:none -- Bridging Gravity signals during Vstd readings.
+20241028 235959 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241028 235959 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241028 235959 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241028 235959 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241028 235959 user:none -- 
+20241028 235959 user:none -- DAC Status = Active
+20241028 235959 user:none -- GPS Status = Active
+20241028 235959 user:none -- PPS = GPS PPS
+20241028 235959 user:none -- Clock = GPS Clock
+20241028 235959 user:none -- 
+20241028 235959 user:none -- Disk Status: 76.93 Gbytes Free 
+20241028 235959 user:none -- 
+20241028 235959 user:none -- Data storage format is TSF.
+20241028 235959 user:none -- Data storage for G2 enabled.
+20241028 235959 user:none -- Data storage for B2 disabled.
+20241028 235959 user:none -- 
+20241028 235959 user:none -- ********* Daily System Log end of day Report (end) **********
+20241029 000101 ********* Daily User Log start **********
+20241029 235959 ********* Daily User Log end **********
+20241029 000101 user:none -- ********* Daily System Log start **********
+20241029 000101 user:none -- System id o054, System data root directory C:.
+20241029 000101 user:none -- UIPC Program code version Build 20110811A
+20241029 000101 user:none -- UIPC Program code Released Aug 11, 2011
+20241029 000101 user:none -- DAC Program code version 3.26 (C) 2010 
+20241029 000101 user:none -- DAC Program code release 16 Mar 2012 
+20241029 000101 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241029 000101 user:none -- 
+20241029 000101 user:none -- Bridging Gravity signals during Vstd readings.
+20241029 000101 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241029 000101 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241029 000101 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241029 000101 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241029 000101 user:none -- 
+20241029 000101 user:none -- DAC Status = Active
+20241029 000101 user:none -- GPS Status = Active
+20241029 000101 user:none -- PPS = GPS PPS
+20241029 000101 user:none -- Clock = GPS Clock
+20241029 000101 user:none -- 
+20241029 000101 user:none -- Disk Status: 76.94 Gbytes Free 
+20241029 000101 user:none -- 
+20241029 000101 user:none -- Data storage format is TSF.
+20241029 000101 user:none -- Data storage for G2 enabled.
+20241029 000101 user:none -- Data storage for B2 disabled.
+20241029 000101 user:none -- 
+20241029 000101 user:none -- Mail message 42 connection failed.
+20241029 001545 user:none -- Daily zip of RAW, for G1
+20241029 001630 user:none -- Daily zip of RAW, for A1
+20241029 001715 user:none -- Daily zip of RAW, for A2
+20241029 001800 user:none -- Daily zip of RAW, for V1 aborted, file not found.
+20241029 001845 user:none -- Daily zip of RAW, for L1
+20241029 001930 user:none -- Daily zip of RAW, for L2
+20241029 002015 user:none -- Daily zip of RAW, for H1 aborted, file not found.
+20241029 002100 user:none -- Daily zip of FLT, for F1
+20241029 002145 user:none -- Daily zip of FLT, for F5
+20241029 002230 user:none -- Daily zip of CLC, for C1
+20241029 010006 user:none -- UPS report: (Unit ID "EY224FV001")
+20241029 010006 user:none -- UPS report: {Inverter: On}
+20241029 010105 user:none -- UPS report: (Unit ID "EY224FV001")
+20241029 010105 user:none -- UPS report: {Inverter: Off}
+20241029 130207 user:Administrator -- Login of user Administrator.
+20241029 133355 user:Administrator -- Automatic logout of user Administrator.
+20241029 134931 user:Administrator -- Login of user Administrator.
+20241029 141635 user:Administrator -- Automatic logout of user Administrator.
+20241029 150341 user:Administrator -- Login of user Administrator.
+20241029 155541 user:Administrator -- Automatic logout of user Administrator.
+20241029 235959 user:none -- ********* Daily System Log end of day Report (start) **********
+20241029 235959 user:none -- System id o054, System data root directory C:.
+20241029 235959 user:none -- UIPC Program code version Build 20110811A
+20241029 235959 user:none -- UIPC Program code Released Aug 11, 2011
+20241029 235959 user:none -- DAC Program code version 3.26 (C) 2010 
+20241029 235959 user:none -- DAC Program code release 16 Mar 2012 
+20241029 235959 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241029 235959 user:none -- 
+20241029 235959 user:none -- Bridging Gravity signals during Vstd readings.
+20241029 235959 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241029 235959 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241029 235959 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241029 235959 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241029 235959 user:none -- 
+20241029 235959 user:none -- DAC Status = Active
+20241029 235959 user:none -- GPS Status = Active
+20241029 235959 user:none -- PPS = GPS PPS
+20241029 235959 user:none -- Clock = GPS Clock
+20241029 235959 user:none -- 
+20241029 235959 user:none -- Disk Status: 76.86 Gbytes Free 
+20241029 235959 user:none -- 
+20241029 235959 user:none -- Data storage format is TSF.
+20241029 235959 user:none -- Data storage for G2 enabled.
+20241029 235959 user:none -- Data storage for B2 disabled.
+20241029 235959 user:none -- 
+20241029 235959 user:none -- ********* Daily System Log end of day Report (end) **********
+20241030 000101 ********* Daily User Log start **********
+20241030 235959 ********* Daily User Log end **********
+20241030 000101 user:none -- ********* Daily System Log start **********
+20241030 000101 user:none -- System id o054, System data root directory C:.
+20241030 000101 user:none -- UIPC Program code version Build 20110811A
+20241030 000101 user:none -- UIPC Program code Released Aug 11, 2011
+20241030 000101 user:none -- DAC Program code version 3.26 (C) 2010 
+20241030 000101 user:none -- DAC Program code release 16 Mar 2012 
+20241030 000101 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241030 000101 user:none -- 
+20241030 000101 user:none -- Bridging Gravity signals during Vstd readings.
+20241030 000101 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241030 000101 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241030 000101 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241030 000101 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241030 000101 user:none -- 
+20241030 000101 user:none -- DAC Status = Active
+20241030 000101 user:none -- GPS Status = Active
+20241030 000101 user:none -- PPS = GPS PPS
+20241030 000101 user:none -- Clock = GPS Clock
+20241030 000101 user:none -- 
+20241030 000101 user:none -- Disk Status: 76.87 Gbytes Free 
+20241030 000101 user:none -- 
+20241030 000101 user:none -- Data storage format is TSF.
+20241030 000101 user:none -- Data storage for G2 enabled.
+20241030 000101 user:none -- Data storage for B2 disabled.
+20241030 000101 user:none -- 
+20241030 000101 user:none -- Mail message 43 connection failed.
+20241030 001545 user:none -- Daily zip of RAW, for G1
+20241030 001630 user:none -- Daily zip of RAW, for A1
+20241030 001715 user:none -- Daily zip of RAW, for A2
+20241030 001800 user:none -- Daily zip of RAW, for V1 aborted, file not found.
+20241030 001845 user:none -- Daily zip of RAW, for L1
+20241030 001930 user:none -- Daily zip of RAW, for L2
+20241030 002015 user:none -- Daily zip of RAW, for H1 aborted, file not found.
+20241030 002100 user:none -- Daily zip of FLT, for F1
+20241030 002145 user:none -- Daily zip of FLT, for F5
+20241030 002230 user:none -- Daily zip of CLC, for C1
+20241030 144740 user:none -- UPS report: (Unit ID "EY224FV001")
+20241030 144740 user:none -- UPS report: {Inverter: On}
+20241030 144742 user:none -- UPS report: (Unit ID "EY224FV001")
+20241030 144742 user:none -- UPS report: {Inverter: Off}
+20241030 235959 user:none -- ********* Daily System Log end of day Report (start) **********
+20241030 235959 user:none -- System id o054, System data root directory C:.
+20241030 235959 user:none -- UIPC Program code version Build 20110811A
+20241030 235959 user:none -- UIPC Program code Released Aug 11, 2011
+20241030 235959 user:none -- DAC Program code version 3.26 (C) 2010 
+20241030 235959 user:none -- DAC Program code release 16 Mar 2012 
+20241030 235959 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241030 235959 user:none -- 
+20241030 235959 user:none -- Bridging Gravity signals during Vstd readings.
+20241030 235959 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241030 235959 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241030 235959 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241030 235959 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241030 235959 user:none -- 
+20241030 235959 user:none -- DAC Status = Active
+20241030 235959 user:none -- GPS Status = Active
+20241030 235959 user:none -- PPS = GPS PPS
+20241030 235959 user:none -- Clock = GPS Clock
+20241030 235959 user:none -- 
+20241030 235959 user:none -- Disk Status: 76.79 Gbytes Free 
+20241030 235959 user:none -- 
+20241030 235959 user:none -- Data storage format is TSF.
+20241030 235959 user:none -- Data storage for G2 enabled.
+20241030 235959 user:none -- Data storage for B2 disabled.
+20241030 235959 user:none -- 
+20241030 235959 user:none -- ********* Daily System Log end of day Report (end) **********
+20241031 000101 ********* Daily User Log start **********
+20241031 235959 ********* Daily User Log end **********
+20241031 000101 user:none -- ********* Daily System Log start **********
+20241031 000101 user:none -- System id o054, System data root directory C:.
+20241031 000101 user:none -- UIPC Program code version Build 20110811A
+20241031 000101 user:none -- UIPC Program code Released Aug 11, 2011
+20241031 000101 user:none -- DAC Program code version 3.26 (C) 2010 
+20241031 000101 user:none -- DAC Program code release 16 Mar 2012 
+20241031 000101 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241031 000101 user:none -- 
+20241031 000101 user:none -- Bridging Gravity signals during Vstd readings.
+20241031 000101 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241031 000101 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241031 000101 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241031 000101 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241031 000101 user:none -- 
+20241031 000101 user:none -- DAC Status = Active
+20241031 000101 user:none -- GPS Status = Active
+20241031 000101 user:none -- PPS = GPS PPS
+20241031 000101 user:none -- Clock = GPS Clock
+20241031 000101 user:none -- 
+20241031 000101 user:none -- Disk Status: 76.80 Gbytes Free 
+20241031 000101 user:none -- 
+20241031 000101 user:none -- Data storage format is TSF.
+20241031 000101 user:none -- Data storage for G2 enabled.
+20241031 000101 user:none -- Data storage for B2 disabled.
+20241031 000101 user:none -- 
+20241031 000101 user:none -- Mail message 44 connection failed.
+20241031 001545 user:none -- Daily zip of RAW, for G1
+20241031 001630 user:none -- Daily zip of RAW, for A1
+20241031 001715 user:none -- Daily zip of RAW, for A2
+20241031 001800 user:none -- Daily zip of RAW, for V1 aborted, file not found.
+20241031 001845 user:none -- Daily zip of RAW, for L1
+20241031 001930 user:none -- Daily zip of RAW, for L2
+20241031 002015 user:none -- Daily zip of RAW, for H1 aborted, file not found.
+20241031 002100 user:none -- Daily zip of FLT, for F1
+20241031 002145 user:none -- Daily zip of FLT, for F5
+20241031 002230 user:none -- Daily zip of CLC, for C1
+20241031 235959 user:none -- ********* Daily System Log end of day Report (start) **********
+20241031 235959 user:none -- System id o054, System data root directory C:.
+20241031 235959 user:none -- UIPC Program code version Build 20110811A
+20241031 235959 user:none -- UIPC Program code Released Aug 11, 2011
+20241031 235959 user:none -- DAC Program code version 3.26 (C) 2010 
+20241031 235959 user:none -- DAC Program code release 16 Mar 2012 
+20241031 235959 user:none -- GEP Program code version and release Version 4.01 Released 8/1/2011 
+20241031 235959 user:none -- 
+20241031 235959 user:none -- Bridging Gravity signals during Vstd readings.
+20241031 235959 user:none -- TSF theoretic gravity calculation based on wavegroups in file:
+20241031 235959 user:none -- C:\GWR_o054\Onsala_wavetable.cfg last updated: 04/06/2009 03:57:00
+20241031 235959 user:none -- TSF pot file 'potent.tsd' found in C:\GWR_o054\potent.tsd
+20241031 235959 user:none -- PKZip executable found in c:\Gwr_Uipc\pkzip25.exe
+20241031 235959 user:none -- 
+20241031 235959 user:none -- DAC Status = Active
+20241031 235959 user:none -- GPS Status = Active
+20241031 235959 user:none -- PPS = GPS PPS
+20241031 235959 user:none -- Clock = GPS Clock
+20241031 235959 user:none -- 
+20241031 235959 user:none -- Disk Status: 76.72 Gbytes Free 
+20241031 235959 user:none -- 
+20241031 235959 user:none -- Data storage format is TSF.
+20241031 235959 user:none -- Data storage for G2 enabled.
+20241031 235959 user:none -- Data storage for B2 disabled.
+20241031 235959 user:none -- 
+20241031 235959 user:none -- ********* Daily System Log end of day Report (end) **********
+99999999

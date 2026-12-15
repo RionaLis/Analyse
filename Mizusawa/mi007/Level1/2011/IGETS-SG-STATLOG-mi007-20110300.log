@@ -1,0 +1,42 @@
+Filename            : IGETS-SG-STATLOG-mi007-20110300.log
+Station             : Mizusawa, Japan
+Instrument          : GWR TT70/007
+Author              : Yoshiaki Tamura (yoshiaki.tamura@nao.ac.jp)
+#
+#  Brief observation history
+#    TT70/007 was installed at Esashi Earth Tides Station in 1988 initilally.
+#    The observation was stopped in 2008.  It was moved to Mizusawa VLBI
+#    Observatory, National Astronomical Observatory of Japan in late 2008.
+#    The observation at Mizusawa started in 2009 after replaceing tilt
+#    boad and GGP1 filter boad.
+#
+#  about scale factor:
+#  Tamura, Y., Sato, T., Fukuda, Y., and Higashi, T.: 2005, Scale Factor
+#    Calibration of a Superconducting Gravimeter at Esashi Station, Japan
+#    using Absolute Gravity Measurements, J. Geodesy, 78, 481-488.
+#
+#  about tidal factor:
+#  Tamura, Y., Sato, T., and Jike, T.: 2018, Gravity Tide Observations
+#    at VERA Stations, J. Geod. Soc. Japan, 63, 139-156. (in Japanese
+#    with English abstract, tables and figures)
+#
+#  Tohoku Earthquake, 2011/03/11
+#     Gravity change cannot be estimated because of instrumental offset.
+#     There are many many aftershochs and there are lots of offsets.
+#     The featrue of the trend changed after this earthquake.
+#
+yyyymmdd hhmmss  comments
+C*************************************************
+77777777
+20110301 000000  start of recording
+20110309 024500  Earthquake, offset exists
+20110311 054600  Tohoku Earthquake, scale out, power failure
+20110324 050500  Guard coil adjustment start
+20110324 061000  Guard coil adjustment end, restart observation
+20110324 061000  coldhead alignment adjustment
+20110325 110000  offset exists
+20110327 220000  offset exists
+20110331 070000  offset exists
+20110331 235959  end of recording
+99999999
+88888888

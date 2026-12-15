@@ -1,0 +1,13 @@
+This work is freely available under a Creative Commons - Attribution 4.0 (CC-BY) Licence. 
+When using the dataset please cite it as follows
+Van Camp, Michel; Hendrickx, Marc; Castelein, Stefaan; Martin, Henri; Rapagnani, Giovanni (2021): Superconducting Gravimeter Data from Rochefort - Level 1. GFZ Data Services. 
+https://doi.org/10.5880/igets.rc.l1.001
+Filename            : IGETS-SG-CAL-rc019-20200100.cal                          
+Station             : Rochefort laboratory, Belgium              
+Instrument          : GWR iGrav 019                            
+Author              : M. Van Camp (mvc@oma.be)      
+each line gives the date and any updated value such as gcal, pcal, the time lag, 
+their errors and 'applied since' date. The format is (a8,4f10.4,2f10.3,5x,a8) 
+yyyymmdd gcal(nm/s^2/V); err; pcal(hPa/V); err;   time lag(s); err;   applied since
+C**************************************************************************************
+20141215 -719.4000    0.3000     1.000      .000     7.740     0.060     20141200
