@@ -1,0 +1,83 @@
+Filename            : IGETS-IGRAV-STATLOG-tr005-20130227.log
+Station             : Trappes, France
+Instrument          : IGRAV 005
+Author              : S. Merlet (sebastien.merlet@obspm.fr)
+yyyymmdd hhmmss  comments
+C********************************************
+77777777
+20130227 002406  start of recording 
+20130722 215226  computer failled, no data 
+20130730 063802  reboot computer, data recorded 
+20130806 055620  no data because of software upgrade 
+20130806 065859  end of upgrade, data recorded 
+20130905 080459  clock power supply faillure, no data 
+20130905 081927  clock power supply solved, data recorded 
+20141003         AG installed close to the iGrav, operator effect on gravity signal 
+20141009         AG removed 
+20141124 123320  coldhead removed
+20141124 134530  coldhead exchange (step of approx. 49.2 nm/s2) 
+20150918         AG installed close to the iGrav, operator effect on gravity signal 
+20151002         AG removed 
+20160330 104813  coldhead removed 
+20160330 110027  coldhead exchange (step of approx. 299.8 nm/s2) 
+20170510 075744  coldhead removed
+20170510 134230  coldhead exchange and finally the same one installed again (step of approx. 258.8 nm/s2) 
+20170807         relative g measurements close to the iGrav 
+20171204 125200  AG installed close to the iGrav, AG and operator effect on gravity signal 
+20171205 094400  AG removed 
+20180113 112100  add He gas to liquify, LiqHe level 38.5% 
+20180116 181600  close He gas bottle, LiqHe level 95.5% 
+20180221 073600  add He gas to liquify, LiqHe level 95.5% 
+20180221 135000  LiqHe level 99.5%  
+20180518 070900  remove coldhead, try to repair new one, several attempt to make the old one working again 
+20180518 134400  recording without coldhead  
+20180525 202700  lower the sphere, measurement stopped 
+20180704 040000  start of recording (step of approx. -752.4 nm/s2) 
+20190311 062800  hardware problem, no data recorded 
+20190311 131944  hardware problem solved after reseting the PCU 
+20190528 080600  tilt correction problem until 08:36:00, bad g data  
+20190528 125800  tilt correction problem until 13:55:00, bad g data 
+20190723         AG installed close to the iGrav, operator effect on gravity signal 
+20190809 153630  DewarPower started to decrease to 0 
+20190814 044500  DewarPower is still 0, sphere levitation lost 
+20190910         Pump, cool, liquefy He 
+20190927         Levitation 
+20191001 000000  start of recording (step of approx -1 383.1 nm/s2)
+20191001         AG operator close to the iGrav 
+20191011 090000  (around 9am), remove coldhead, clean neck (in 15 min), act on DewarPressure up to 11:08 
+20191021 073000  (around 7:30am) AG operator close to the iGrav 
+20191231 235959  iGrav working fine 
+20200101 000000  iGrav CPU not able any more to comunicate with iGrav 
+20200304 202914  New iGrav CPU installed, data lost from 20200101, levitation not lost 
+20200304 204551  Acquisition stoped 
+20200304 205256  Acquisition started (step of approx -1 850.15 nm/s2) 
+20201105 xxxxxx  (morning) AG operator close to iGrav 
+20201209 xxxxxx  Problem of water drainage in the drain detected 
+20201210 100000  water drainage pumping start again. From October to December : gravity increased due to water drainage problem  
+20201215 084330  coldhead exchange (step of approx. 10.0 nm/s2) 
+20210526 091603  CPU problem, need to stop 
+20210526 091741  restart of recording (no step) 
+20211116 084700  DewPres problem : from 0.02 psi to 1 psi, so power down to 0 mW 
+20211116 175500  Gravity jump of 332.5 nm/s2 
+20211118 042400  DewPower start again and DewPres approch 0.02 psi 
+20211210 085925  coldhead removed
+20211210 092309  coldhead exchange (step of approx. 0.0 nm/s2) 
+20221220 075703  coldhead removed 
+20221220         coldhead exchange (step of approx. 0.0 nm/s2), change compressor with new absorber  
+20230524 170500  No data registered 
+20230525 051044  Acquisition register data again, no idea of the problem 
+20240104 0903xx  Coldhead removed 
+20240104 0922xx  Coldhead exchange (step of approx. 0.0 nm/s2) 
+20240727 104128  Time synchronization lost 
+20240912 170549  Data acquisition stoped, automatic CPU uptade and program did not re-start 
+20240913 045524  Restart program from remote 
+20240924 145954  Time synchronization active : 145954=150124 
+20250212 082040  Colhead removed
+20250212 085643  Coldhead exchange (step of approx. 461.0 nm/s2) 
+20250914 000000  GPS rollover problem 
+20250917 063328  Try to solve GPS rollover problem, strange data up to 20250918 
+20251113 144730  GPS rollover problem solved 
+20260303 xxxxxx  Coldhead exchange (step of approx. 597.2 nm/s2) and compressor and absorber changed
+20261010 171000  Data acquisition stoped, automatic CPU uptade and program did not re-start
+20261012 054133  Restart program from remote
+99999999

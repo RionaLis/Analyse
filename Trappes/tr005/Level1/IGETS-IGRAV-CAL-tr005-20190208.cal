@@ -1,0 +1,22 @@
+Filename            : IGETS-IGRAV-CAL-tr005-20190208.cal
+Station             : Trappes, France
+Instrument          : IGRAV 005
+Author              : S. Merlet (sebastien.merlet@obspm.fr)
+each line gives the date and any updated value such as gcal, pcal, the time lag,
+their standard deviations and 'applied since' date. the format is (a8,6f10.3,5x,a8)
+This .cal file is a priliminary one, it will be improved, particularly in terms of uncertainty
+yyyymmdd gcal(nm/s^2/V); std; pcal(hPa/V); std; time lag(s); std; applied since
+C**********************************************************************************
+20130613  -899.2         4.3    1.0                               20130613
+20140302  -899.0         4.2    1.0                               20140302
+20141126                                         11.0        0.5  20141126
+20141227  -898.0         0.5    1.0                               20141227
+20150420  -897.9         0.2    1.0                               20150420
+20150929  -897.8         0.5    1.0                               20150929
+20160220  -898.4         0.7    1.0                               20160220
+20161202  -899.5         2.9    1.0                               20161202
+20170901  -896.4         4.3    1.0                               20170901
+20180428  -896.1         5.1    1.0                               20180428
+20180914  -899.4         2.9    1.0                               20180914
+20181123  -897.8         2.2    1.0                               20181123       
+99999999

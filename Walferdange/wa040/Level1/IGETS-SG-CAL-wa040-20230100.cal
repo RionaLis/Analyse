@@ -1,0 +1,19 @@
+This work is freely available under a Creative Commons - Attribution 4.0 (CC-BY) Licence. 
+
+When using the dataset please cite it as follows:
+
+Francis, Olivier; Tabibi, Sajad; Klein, Gilbert (2020): Superconducting Gravimeter Data from Walferdange - Level 1. GFZ Data Services. https://doi.org/10.5880/igets.wa.l1.001
+
+Filename             : IGETS-SG-MIN-wa040-20230300.ggp
+Station              : Walferdange, Grand Duchy of Luxembourg 
+Instrument           : OSG-CT40
+Author	             : Olivier FRANCIS (olivier.francis@uni.lu)
+
+Each line gives the date and any updated value such as gcal, pcal, the time lag,
+their standard deviations and 'applied since' date. the format is (a8,6f10.3,5x,a8)
+yyyymmdd gcal(nm/s^2/V); std; pcal(hPa/V); std;	time lag(s); std;	applied since
+C**********************************************************************************
+20030305   -651.88     1.09      1.000     0.001                         20020121
+99999999
+20040601   -750.87     0.34      1.000     0.001       8.3       0.1     20031213					
+99999999							

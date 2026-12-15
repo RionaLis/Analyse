@@ -1,0 +1,20 @@
+This work is freely available under a Creative Commons - Attribution 4.0 (CC-BY) Licence. 
+When using the dataset please cite it as follows
+Foerste, C., Voigt, C., Abe, M., Kroner, C., Neumeyer, J., Pflug, H., Fourie, P. (2016) 
+Superconducting Gravimeter Data from Sutherland – Level 1. GFZ Data Services. 
+http://doi.org/10.5880/igets.su.l1.001
+
+Filename            : IGETS-SG-CAL-su052-20161200.ggp                          
+Station             : Sutherland, South Africa              
+Instrument          : GWR SG052
+Author              : C. Voigt (cvoigt@gfz-potsdam.de)      
+This is the recommended format for the IGETS SG calibration file
+the filename is taken from the station code and instrument
+each line gives the date and any updated value such as gcal, pcal, the time lag, 
+their errors and 'applied since' date. the format is (a8,6f10.3,5x,a8) 
+yyyymmdd gcal(nm/s^2/V); err; pcal(hPa/V); err;   time lag(s); err;   applied since
+C**************************************************************************************
+20111127  -748.300     0.500
+20150221                                             8.520     0.020  
+20150221  -748.300     0.500     1.000     0.001     8.520     0.020  20080801
+99999999
