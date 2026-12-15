@@ -1,0 +1,20 @@
+This work is freely available under a Creative Commons - Attribution 4.0 (CC-BY) Licence. 
+When using the dataset please cite it as follows
+Voigt, C., Pflug, H., Foerste, C., Flechtner, F., Rehm, T. (2019) 
+Superconducting Gravimeter Data from Zugspitze – Level 1. GFZ Data Services. 
+http://doi.org/10.5880/igets.zu.l1.001
+
+Filename            : IGETS-SG-CAL-zu052-20191000.ggp                          
+Station             : Zugspitze, Germany              
+Instrument          : GWR OSG052
+Author              : C. Voigt (cvoigt@gfz-potsdam.de)      
+This is the recommended format for the IGETS SG calibration file
+the filename is taken from the station code and instrument
+each line gives the date and any updated value such as gcal, pcal, the time lag, 
+their errors and 'applied since' date. the format is (a8,6f10.3,5x,a8) 
+yyyymmdd gcal(nm/s^2/V); err; pcal(hPa/V); err;   time lag(s); err;   applied since
+C**************************************************************************************
+20181020  -746.680     1.300
+20190301                                            10.530     0.030  
+20190301  -746.680     1.300     1.000     0.001    10.530     0.030  20180920
+99999999
