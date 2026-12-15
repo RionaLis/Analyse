@@ -1,0 +1,79 @@
+Filename            : AP110700.log
+Station             : Apache Point, New Mexico, USA
+Instrument          : GWR OSG 046
+Author              : Tom Murphy (tmurphy@physics.ucsd.edu)
+C**********************************************************
+02-07-2011  04:23:54 user:Tom Murphy:
+>  all clear
+05-07-2011  14:56:47 user:Tom Murphy:
+>  Dewr-P, RelHum1 alarms cleared;
+>  microseisms small last 24 hours;
+06-07-2011  23:26:22 user:Tom Murphy:
+>  network switch was powered off in shutdown ops; back up now
+06-07-2011  23:28:06 user:Tom Murphy:
+>  event at 19:16 is 7.6 EQ near New Zealand at 19:03; cleared grav1 alarm
+10-07-2011  04:11:38 user:Tom Murphy:
+>  instrument clear, though dewar heater not full blast;
+>  quake at 01:10 is 7.1 EQ off Japan (near Sendai) at 00:57
+13-07-2011  01:34:27 user:Tom Murphy:
+>  cleared Dewr-P alarm;
+20-07-2011  20:44:55 user:Tom Murphy:
+>  some cooling failures last 24 hours; recovering now; several AC power dropouts may have triggered
+22-07-2011  00:42:25 user:Tom Murphy:
+>  recovered from cooling loss; slight LHe loss (now 97.4)
+>  cleared dewar-P, RelHum1, Tmpr-1 alarms
+24-07-2011  19:00:05 user:Tom Murphy:
+>  super-low background today; let's hope it holds for AG cal next week
+>  cleared RelHum1 alarm; cooling working well
+25-07-2011  07:00:22 user:Tom Murphy:
+>  at APO; all looks fine; will plan to change coldhead tomorrow.  Also should back-correlate recent movement of mirror for re-aluminizing--look fro grav signal.
+25-07-2011  15:19:16 user:Tom Murphy:
+>  some quakes, but microseisms remain low (start AG in a few days; replace coldhead today)
+25-07-2011  16:56:45 user:Tom Murphy:
+>  coldhead off now; stupidly vented compressor He and lost 60before Nick caught the error and we terminated vent; should be able to get ultrapure He
+>  tomorrow and recharge.
+26-07-2011  00:19:41 user:Tom Murphy:
+>  back to cooling; went to El Paso to get UHP He; TREE open about 0:00 UTC
+>  charged to 285 psi; T1 was 163; T2 was 101 at start of cooling; T3=3.84, T4=4.51
+>  cooling looks promising
+26-07-2011  14:27:25 user:Tom Murphy:
+>  dewar in control, at 19 mA control current; at 94.1He.  Will turn on for some liquefication...
+26-07-2011  14:39:25 user:Tom Murphy:
+>  connected reg. purity He to start liq. just a couple minutes ago
+26-07-2011  14:41:22 user:Tom Murphy:
+>  T2 was 39; T1 was 3.96; after turn on, T2=42; T1=3.88
+26-07-2011  19:46:56 user:Tom Murphy:
+>  liquefying at about 0.5 1.955325e-278very 2-hour check; should be done tomorrow morning
+>  EQ may be 5.9 in gulf of California at 17:44
+26-07-2011  20:29:34 user:Tom Murphy:
+>  started AG unload about 1/2 hour ago
+26-07-2011  20:29:59 user:Tom Murphy:
+>  clear grav, dewr-P alarms
+27-07-2011  02:35:32 user:Tom Murphy:
+>  power failure for just a few seconds knocked out compressor.  Won't re-start, probably because too hot.  Bled off a little gas (310 --> 300 psi)
+27-07-2011  04:07:50 user:Tom Murphy:
+>  back to cooling/liqueing, but the outage put a dent in the rate; expect mid-morning finish now
+27-07-2011  05:13:55 user:Tom Murphy:
+>  also, venting a little He from compressor will reduce cooling overdrive slightly and result in slower liquefication.
+27-07-2011  19:13:33 user:Tom Murphy:
+>  vacuumed compressor intake screens, and liquefication appears to have doubled speed from before (was 0.12/hr, now 0.25/hr); compressor pressures
+>  also running lower, so maybe compressor running cooler now.
+27-07-2011  19:21:12 user:Tom Murphy:
+>  P3Hi now runs 325-331; P4Lo runs 118-128; momentary off --> meet at 273 psi --> a little low, perhaps, but LHe cooling seems effective enough, and we'll
+>  see what the dewar heater current ends up being...
+27-07-2011  20:23:38 user:Tom Murphy:
+>  AG set initiated 8:18 UTC; will give SG ~3 more hours to complete LHe fill, then shut off gas.
+27-07-2011  22:03:16 user:Tom Murphy:
+>  100.079and shutting off gas
+27-07-2011  23:10:27 user:Tom Murphy:
+>  dropped back to 99.8 (current now 18 mA); turning He back on...
+28-07-2011  01:07:41 user:Tom Murphy:
+>  two readings in a row > 100, so off He; AG is stalled
+28-07-2011  03:28:57 user:Tom Murphy:
+>  Dewar heater stabilized at 19.7 mA (good); got 1010 psi in He cyl.; LHe check set to 104 hours;
+>  AG still stuck.
+28-07-2011  13:43:42 user:Tom Murphy:
+>  cleared RelHum1 alarm; at 21 mA, plenty of cooling capacity, even at reduced pressure of 319-225; 116-126.  Now within spec of 319-348 (used to be
+>  360).  Perhaps driving less hard will result in longer coldhead life?  Must keep intake screens clear of dust.
+29-07-2011  21:46:34 user:Tom Murphy:
+>  21 mA stable; AG reported up since 3PM yesterday

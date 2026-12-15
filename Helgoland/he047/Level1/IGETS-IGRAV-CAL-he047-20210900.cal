@@ -1,0 +1,21 @@
+This work is freely available under a Creative Commons - Attribution 4.0 (CC-BY) Licence. 
+When using the dataset please cite it as follows
+Voigt, C., Stolarczuk, N., Pflug, H., Foerste, C., Flechtner, F., Peters, H., Fietz, M. (2020) 
+Superconducting Gravimeter Data from Helgoland – Level 1. GFZ Data Services. 
+http://doi.org/10.5880/igets.he.l1.001
+
+Filename            : IGETS-IGRAV-CAL-he047-20200800.cal                          
+Station             : Helgoland, Germany              
+Instrument          : GWR iGrav047
+Author              : C. Voigt (cvoigt@gfz-potsdam.de)      
+This is the recommended format for the IGETS SG calibration file
+the filename is taken from the station code and instrument
+each line gives the date and any updated value such as gcal, pcal, the time lag, 
+their errors and 'applied since' date. the format is (a8,6f10.3,5x,a8) 
+yyyymmdd gcal(nm/s^2/V); err; pcal(hPa/V); err;   time lag(s); err;   applied since
+C**************************************************************************************
+20200706  -941.179     2.069                                          'First FG5 cal at Helgoland (4 days)
+20200818                                             9.020     0.040  'First step response experiment
+20210626  -944.576     1.479                                          'Second FG5 cal at Helgoland (3.5 days)
+20200818  -943.427     1.203     1.000     0.001     9.020     0.040  20200301
+99999999

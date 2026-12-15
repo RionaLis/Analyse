@@ -1,0 +1,75 @@
+Filename            : AP100400.log
+Station             : Apache Point, New Mexico, USA
+Instrument          : GWR OSG 046
+Author              : Tom Murphy (tmurphy@physics.ucsd.edu)
+C**********************************************************
+02-04-2010  00:26:48 user:Tom Murphy:
+>  condition clear
+05-04-2010  04:58:17 user:Tom Murphy:
+>  grav1, tmpr1 alarms cleared (grav1 due to Calexico 7.2!)
+05-04-2010  16:45:26 user:Tom Murphy:
+>  mostly settled out from quake.
+05-04-2010  23:35:07 user:HP:
+>  Harish Checking for any offsets. Will communicate with Tom related to results
+>  ..HP
+06-04-2010  23:01:05 user:Tom Murphy:
+>  system normal
+06-04-2010  23:17:22 user:Tom Murphy:
+>  7.8 mag quake off Sumatra last hour
+08-04-2010  00:52:42 user:Tom Murphy:
+>  grav alarm cleared for Sumatra quake
+10-04-2010  00:46:56 user:Tom Murphy:
+>  all clear
+12-04-2010  22:07:49 user:Tom Murphy:
+>  clear Dewr-P alarm
+12-04-2010  22:09:06 user:Tom Murphy:
+>  dewar heater drifting down: now at 17 mA
+14-04-2010  14:48:07 user:Tom Murphy:
+>  6.9 to 7.1 quake in China (on land) is visible, but not as crazy (I think) as water quakes at similar size/distance
+14-04-2010  14:48:48 user:Tom Murphy:
+>  Dewr-P and RelHum1 alarms cleared
+14-04-2010  14:49:54 user:Tom Murphy:
+>  Dewar heater back up to 20 mA level
+15-04-2010  21:29:26 user:Tom Murphy:
+>  APOLLO's GPS is also locking up presently (starting 19:19 or so)
+19-04-2010  03:05:50 user:Tom Murphy:
+>  find GPS failure; about 2 hr old; fault cannot be "cleared"; update of status yields nothing at all
+19-04-2010  03:07:02 user:Tom Murphy:
+>  clear Dewr-P; RelHum1
+19-04-2010  03:08:37 user:Tom Murphy:
+>  Dewar heater just went through a step after a long decline: also see impulse in dewar pressure; is cold head acting up?
+19-04-2010  03:09:20 user:Tom Murphy:
+>  See impulse in neck temperatures too
+19-04-2010  03:12:45 user:Tom Murphy:
+>  try GPS clock reboot
+19-04-2010  03:14:11 user:Tom Murphy:
+>  so far see no effect/response in system log or status update page....
+19-04-2010  03:17:27 user:Tom Murphy:
+>  Met station still okay, FWIW
+19-04-2010  18:10:34 user:Tom Murphy:
+>  GPS still looks dead; no response to Update All on Show screen; all other DAC inputs seem fine.
+19-04-2010  18:36:28 user:Tom Murphy:
+>  Ed Leon replaced GPS fuse on front panel of DAC, and all is fine...
+19-04-2010  18:37:47 user:Tom Murphy:
+>  appears there will be a time discontinuity as a result
+19-04-2010  18:49:28 user:Tom Murphy:
+>  jump at 18:16 was *not* a dome motion, according to Ed Leon.  Nature unknown.
+19-04-2010  18:52:32 user:Tom Murphy:
+>  Also, Ed did not replace fuse for GPS; just unseated and re-seated as means of power cycling GPS.
+21-04-2010  00:31:00 user:Tom Murphy:
+>  clear RelHum1 alarm
+21-04-2010  00:32:40 user:Tom Murphy:
+>  P4CompLo is hanging out around 140-145 psi: higher than usual 125-135
+22-04-2010  19:46:35 user:HP:
+>  Harish from GWR checking the system
+>  ..HP
+24-04-2010  06:45:47 user:Tom Murphy:
+>  Dewr-P and RelHum1 alarms cleared.
+24-04-2010  06:47:25 user:Tom Murphy:
+>  loads of dome motion activity in last 24 hours (good testing ground for corrective function)
+28-04-2010  14:23:56 user:Tom Murphy:
+>  cleared Dewr-P, Tmpr-!, RelHum1
+28-04-2010  14:24:26 user:Tom Murphy:
+>  very small microseismic activity last 24 h
+28-04-2010  14:26:52 user:Tom Murphy:
+>  Dewr-Htr down to 17 mA; compressor low hanging around 140 psi

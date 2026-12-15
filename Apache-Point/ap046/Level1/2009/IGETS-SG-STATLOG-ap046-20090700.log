@@ -1,0 +1,74 @@
+Filename            : AP090700.log
+Station             : Apache Point, New Mexico, USA
+Instrument          : GWR OSG 046
+Author              : Tom Murphy (tmurphy@physics.ucsd.edu)
+C**********************************************************
+07-07-2009  23:16:30 user:Tom Murphy:
+>  DAC com is not functioning.
+>  From the main page we see the last GPS synch was 4/7/09 at 13:56:53 and the last data point was at 13:56:52.
+>  Note the Neck T1 and Neck T2 kelvin values reportrd on the sttus page do nto agree withthose on the temp graphical display
+>  adn that they differ in time by almost a minute due to the difference in update interval.
+>         status data (1/sec)          temp page (1/min)
+>  T1  40.6 K                               33.148  K
+>  T2   6.8 K                                3.8  K
+>  T.M. & E.B.
+
+07-07-2009  23:17:05 user:Tom Murphy:
+>  Tried to regain com by disabling Com 1 on uipc and then re-enabling but no effect.
+07-07-2009  23:18:20 user:Tom Murphy:
+>  Now try stopping UIPC (program only) and restart...
+>  ... TM/EB
+
+
+07-07-2009  23:19:41 user:Tom Murphy:
+>  back up on UIPC program...
+07-07-2009  23:21:25 user:Tom Murphy:
+>  killing UIPC then restarting computer to try to re-establich DAC communications...
+>  TWM/EB
+
+
+07-07-2009  23:28:16 user:Tom Murphy:
+>  UIPC back up; no DAC action...
+08-07-2009  00:12:13 user:Tom Murphy:
+>  Jon Brinkman found DAC trigger LEDs on constant, not blinking at 1PPS;
+>  only blinking light was actual 1PPS light.  Jon reset hard switch, and
+>  system recovered fine: no anomalous temperatures, etc.
+>  Seems buffer lost, but gravity tab still shows stuff!!
+08-07-2009  17:45:02 user:Tom Murphy:
+>  all seems fine; not sure why LHe measurement came when it did; I intentionally set the period at 104 h yesterday after restart.
+10-07-2009  23:29:54 user:Tom Murphy:
+>  cleared Tmpr1 and RelHm1 data alarms
+15-07-2009  16:31:39 user:Tom Murphy:
+>  Grav-1, Dewr-P, Tmpr1 data alarms cleared
+15-07-2009  16:33:15 user:Tom Murphy:
+>  huge event at 09:38 is 7.6 mag at 09:22 off new zealand coast
+15-07-2009  16:36:13 user:Tom Murphy:
+>  LHe has not updated in >6 days
+>  reset and applied 104 h
+21-07-2009  18:46:06 user:Tom Murphy:
+>  had to reset data alarms; Dewr-P, Tmpr1, RelHum1 (the usual three) had tripped
+24-07-2009  00:30:09 user:Tom Murphy:
+>  Dewr-P alarm LED reset
+24-07-2009  00:30:34 user:Tom Murphy:
+>  Dave Woods shut off He cyl valve earlier today
+24-07-2009  00:30:50 user:Tom Murphy:
+>  LHe not updating on schedule
+27-07-2009  17:20:47 user:Tom Murphy:
+>  Tmpr1, RelHm1 data alarms got triggered...as always...
+27-07-2009  17:23:15 user:Tom Murphy:
+>  forced LHe update, since not happening on its own.
+>  Will restart UIPC and see if this fixes its wagon...
+
+
+27-07-2009  17:25:05 user:Tom Murphy:
+>  just out of restart to try and get LHe update happening on its own...
+30-07-2009  20:26:19 user:Tom Murphy:
+>  Dwr-P, Tmpr1 alarms cleared
+31-07-2009  22:30:41 user:Tom Murphy:
+>  Shutting down UIPC to incorporate new "gain" of 784.3 nm/s^2 from 817.2 nm/s^2
+
+
+31-07-2009  22:33:09 user:Tom Murphy:
+>  restart successful with new gain coeff.
+31-07-2009  22:56:14 user:Tom Murphy:
+>  also adjusted offset as 450 nm/s^2 constant in coefficient: immediate effect--> resid near zero now.  Where residuals should be...

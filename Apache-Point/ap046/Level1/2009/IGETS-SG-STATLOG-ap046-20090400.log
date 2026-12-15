@@ -1,0 +1,154 @@
+Filename            : AP090400.log
+Station             : Apache Point, New Mexico, USA
+Instrument          : GWR OSG 046
+Author              : Tom Murphy (tmurphy@physics.ucsd.edu)
+C**********************************************************
+01-04-2009  00:18:42 user:Tom Murphy:
+>  TWM: checking to see if new log file has correct config info...
+01-04-2009  00:22:50 user:Tom Murphy:
+>  TWM: changed height and standard barometric pressure in config file (added decimals, since height did not show up correctly in log file--maybe didn't like
+>  integer??).  Going to quit and restart UIPC...
+
+
+01-04-2009  00:24:01 user:Tom Murphy:
+>  TWM: just restarted; will clear alarms, etc...
+01-04-2009  00:28:30 user:Tom Murphy:
+>  TWM: won't know if site height change takes effect until next log wrap at 5PM Wed.
+01-04-2009  01:56:39 user:Tom Murphy:
+>  TWM: check to see if model tracking better now...
+01-04-2009  03:48:52 user:Tom Murphy:
+>  model tracking well, though offset; baro now showing up on resid plot (maybe due to change ofbaro to 716.0 in config file?)
+>  TWM
+01-04-2009  05:03:38 user:Tom Murphy:
+>  TWM: bad ringing began 20 minutes ago??
+01-04-2009  15:44:21 user:Tom Murphy:
+>  date is ALL screwer up, I just realized!!!
+01-04-2009  15:48:47 user:Tom Murphy:
+>  Oh--I've been "April Fooled"--was thinking it meant Jan 4 at first, though this format is more sensible in any case...
+>  TWM
+01-04-2009  20:39:03 user:Tom Murphy:
+>  fooling with scale on resid tab: ignore negative spike on resid
+>  TWM
+01-04-2009  21:14:18 user:Tom Murphy:
+>  Eric from GWR checking system
+01-04-2009  22:29:21 user:Tom Murphy:
+>  RJW looking at data.
+>  Looks like liquefying is continuing.
+>  P1 gas cyl at .211; P2 Gas Reg at .271 with level almost 90
+>  So this looks good.
+>  ...rjw
+02-04-2009  00:22:00 user:Tom Murphy:
+>  height still not coming thru in G1 log file, despite appearance in config;
+>  orig P1,P2 = 0.725,0.303 --> 1974 psi & 64 psi
+>  now 0.202,0.217 --> 9 psi & 10 psi --> done
+>  calib: P1: 4 to 20 mA across 49.9 ohm --> 0 to 3000 psi
+>           P2: 4 to 20 mA across 49.9 ohm resistor --> 0 to 500 psi
+>  TWM
+02-04-2009  00:23:20 user:Tom Murphy:
+>  also looked at jumps in F60 resid; some correlate well to telescope motion, but not all do...
+>  we should design a good campaign to measure (what dwell time should we use?)
+>  TWM
+02-04-2009  00:25:30 user:Tom Murphy:
+>  surprised that with He gas ~spent, dewar pressure now 0.31`, up from more typical 0.125 during full-scale liquefy mode
+02-04-2009  00:51:33 user:Tom Murphy:
+>  dewar pressure is going back down; both P readings settling to 0.200 V --> 0 psi
+02-04-2009  04:03:45 user:Tom Murphy:
+>  Dewar in control at 0.003 psi; heater 20 mA.
+>  He cyl at 0.200 both channels;
+>  He level steady; reset interval to 104 hours (made another meas. in so doing) and temporarily disturbed Dewar control...
+02-04-2009  17:38:28 user:Tom Murphy:
+>  He cyl valved off at cylinder and needle valve at regulator (to dewar)--Nick did valving
+02-04-2009  17:43:10 user:Tom Murphy:
+>  changed dewar capacity to 35 liters on LHe page
+02-04-2009  21:53:56 user:RJW:
+>  Looking at system briefly ...rjw
+03-04-2009  03:51:14 user:Tom Murphy:
+>  tried to remove resid. offset in resid tab using c0 coeff; but no effect
+03-04-2009  04:00:48 user:Tom Murphy:
+>  crudely correlated gravity events to not only 6.3 New Guinea at 3:55 2009-04-01, but also two n AK: 5.9 Kodiak 7:13 03-30 and 5.7 Aluetian: 12:07 03-30
+03-04-2009  20:48:54 user:Tom Murphy:
+>  testing connection from UCSD lab using extra dell machine
+03-04-2009  21:17:55 user:Tom Murphy:
+>  setting up auto ftp to cocoa, but cocoa not yet supporting ftp: Fritz on the job...
+03-04-2009  22:25:07 user:Tom Murphy:
+>  still working on cocoa ftp config...
+03-04-2009  23:10:36 user:Tom Murphy:
+>  got ftp to work (via tmurphy, not anonymous)
+>  must check to see if automatic working correctly...
+04-04-2009  00:47:07 user:Tom Murphy:
+>  auto FTP of zipped files successful...
+04-04-2009  19:06:27 user:Tom Murphy:
+>  residual flare-ups may be assoc. with 6.3 Philippines, 5:32 UTC;
+>  5.7 Tonga @ 11:07 UTC
+>  substantial delay before reaching gravimeter, as with New Guinea...
+04-04-2009  21:23:09 user:Tom Murphy:
+>  cought up on back-transfer of data to cocoa; set up full transfer (including mothyly TSOFT) daily
+05-04-2009  17:25:51 user:Tom Murphy:
+>  all looks good...
+06-04-2009  15:48:01 user:Tom Murphy:
+>  See events from 6.3 in Italy at 1:32; 5.9 Tonga 12:16
+>  He holding level at 88.3 (over 104 hours)
+06-04-2009  17:48:57 user:RJW:
+>  rjw new login and data check -
+>  Real nice quiet periond 4/5 at 12:40 to 4/6 at 1:45
+>  shows what mode would look like with telescope stationary.
+>  Small steps at 33 nm/s2 are due to telescope ?
+>  ...rjw
+06-04-2009  18:40:10 user:RJW:
+>  though box is checked, daily FTP of TSF does not appear to happen; instead get GGP
+07-04-2009  03:13:32 user:Tom Murphy:
+>  ripples at 19:00 may be associated with scope move, but doubtful: scope moved low to high, but only one step-move--no explanation for ripple quality...
+07-04-2009  23:47:54 user:Tom Murphy:
+>  event at 18:32 likely .6 central Italy at 7:47;
+>  event at 19:07 likely 4.6 gulf of california at 19:02 (local)
+08-04-2009  00:02:32 user:Tom Murphy:
+>  bumps in record last two days around 18:00 to 20:00 UTC; inquiry into dome activity
+08-04-2009  21:15:54 user:Tom Murphy:
+>  aforementioned bumps in record reported to be related to Ben fashioning a roof and enclosure for the gravimeter within the cone room.
+09-04-2009  23:08:17 user:Tom Murphy:
+>  can't see any evidence that TREE is attempting to regulate temperature at all
+09-04-2009  23:30:48 user:Tom Murphy:
+>  someone else on?
+09-04-2009  23:38:00 user:Tom Murphy:
+>  big step at 19:15 NOT associ. with telescope motion;
+>  series of slew tests from ~19:45 to 22:00 not showing up (but fast enough that maybe filtered out?)
+10-04-2009  00:17:57 user:Tom Murphy:
+>  rjw on to look at data
+>  ...rjw
+11-04-2009  01:05:24 user:RJW:
+>  Close Data window.  Perhaps data not being written to it because it was left open?
+>  ...rjw
+11-04-2009  04:57:35 user:Tom Murphy:
+>  hit update on LHe page and seems it made measurement.  Prev. meas was 06-04-2009 at 12:00; much more than 104 hours ago; why didn't it do this on
+>  10-04-2009 at 20:00?
+11-04-2009  15:37:43 user:Tom Murphy:
+>  disturbance at 9:30 was 4.9 in Guerrero, MX at 9:22?
+12-04-2009  07:36:06 user:Tom Murphy:
+>  Russet reported "different" sound from compressor: "vibrating and rattling more"
+>  It's cold in the dome, maybe 0C (?)  in the intermediate level, but the instrument appears to be working fine (dewar current, pressure, cold head temp., etc.
+16-04-2009  01:53:23 user:Tom Murphy:
+>  event at 20:18 is 6.1 at 20:01 in Indonesia;
+>  event at 1:30 is 6.0 at 0:43 in New Guinea
+16-04-2009  16:54:11 user:Tom Murphy:
+>  huge event at 15:10 is 6.5 at 14:57 in South Sandwich Islands
+>  seems like events near or under water are particularly visible to the SG
+17-04-2009  01:12:48 user:Tom Murphy:
+>  rjw looking at data from GWR
+20-04-2009  01:44:24 user:Tom Murphy:
+>  survived the weekend with my eyes off the system for 2 days!
+20-04-2009  17:10:22 user:RJW:
+>  rjw looking at data from GWR
+21-04-2009  23:05:19 user:Tom Murphy:
+>  still no LHe update (sched at 104 h)...
+21-04-2009  23:05:37 user:Tom Murphy:
+>  forcing update of LHe...
+25-04-2009  16:44:50 user:Tom Murphy:
+>  not much offsetting overnight, despite active telescope.  hmm.
+28-04-2009  00:28:32 user:RJW:
+>  rjw looking at data.
+28-04-2009  22:12:49 user:RJW:
+>  rjw looking at electronics rack temp.
+30-04-2009  00:52:00 user:Tom Murphy:
+>  had set LHe interval to 1 hr as test, now back to 104 h since it is clear it worked automatically at 1 hr intervals
+30-04-2009  20:45:35 user:Tom Murphy:
+>  Jon Brinkmann and Dave WOods were here looking around.

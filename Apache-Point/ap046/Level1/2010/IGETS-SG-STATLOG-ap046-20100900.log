@@ -1,0 +1,69 @@
+Filename            : AP100900.log
+Station             : Apache Point, New Mexico, USA
+Instrument          : GWR OSG 046
+Author              : Tom Murphy (tmurphy@physics.ucsd.edu)
+C**********************************************************
+01-09-2010  03:36:00 user:Tom Murphy:
+>  cleared CLK, PPS, Dewar-P alarms
+01-09-2010  21:47:27 user:Tom Murphy:
+>  just plugged in a new wavegroup from Harish
+01-09-2010  23:14:24 user:Tom Murphy:
+>  Tempr-1; RelHum1 alarms reset
+02-09-2010  22:37:08 user:Tom Murphy:
+>  new wavegrup may have reduced residual swings by about a factor of four
+02-09-2010  22:37:28 user:Tom Murphy:
+>  cleared Tempr-1 alarm
+03-09-2010  20:22:31 user:Tom Murphy:
+>  cleared Dewr-P and Tempr1 alarms
+03-09-2010  20:25:11 user:Tom Murphy:
+>  event at 11:22 is 6.3 mag at 11:16 off aleutian islands;
+>  event at 16:48 is 7.0 mag at 16:35 on S. island of New Zealand
+05-09-2010  00:23:58 user:Tom Murphy:
+>  all quiet
+08-09-2010  04:16:21 user:Tom Murphy:
+>  cleared RelHum1 alarm
+11-09-2010  05:56:04 user:Tom Murphy:
+>  clear dewr-P; relhum1
+13-09-2010  05:15:53 user:Tom Murphy:
+>  quiet, low noise
+14-09-2010  00:12:52 user:Tom Murphy:
+>  big jump at 22:30; 0.9 uGal; too big for dome
+14-09-2010  00:14:14 user:Tom Murphy:
+>  jump took 4 minutes to execute: not wht I imagine instrument jump to look like
+14-09-2010  16:36:15 user:Tom Murphy:
+>  reset CLK, PPS alarms
+14-09-2010  16:42:52 user:Tom Murphy:
+>  Mark Klaene reports 0.7 inches of rain between 22:15 and 23:15 yesterday, during the jump. But the jump is so fast and large--can it really be rain?
+14-09-2010  16:55:15 user:Tom Murphy:
+>  Reineman thinks it's a thunderhead mass turn-over; Klaene did say there was lightning and a storm.
+14-09-2010  17:03:29 user:Tom Murphy:
+>  Ed Leon reports big hail storm in Alamo arount 5-6PM, and it came down the mountain; piles of hail still on the ground; reports it was a fast-moving storm:
+>  "was a bad storm"
+15-09-2010  22:06:42 user:Tom Murphy:
+>  cleared CLK, PPS, Tempr1, RelHum1 alarms
+16-09-2010  20:48:02 user:Tom Murphy:
+>  cleared CLK, PPS alarms
+17-09-2010  22:04:20 user:Tom Murphy:
+>  clear PPS and CLK alarms
+17-09-2010  22:09:56 user:Tom Murphy:
+>  big bump in F60 resid 20:33 to 20:42; amid excess noise in 1s resid, so can't see clean evolution, but no hard steps apparent.
+>  try to reach APO, but quitting time on Friday.
+>  45 nm/s^2 is big for dome, but not by much
+19-09-2010  00:43:19 user:Tom Murphy:
+>  cleared CLK, PPS, RelHum1 alarms
+24-09-2010  14:00:51 user:Tom Murphy:
+>  reset Tempr1, RelHum1 alarms
+24-09-2010  14:01:32 user:Tom Murphy:
+>  can really see signal drifting; residual up near 10000 now
+24-09-2010  14:09:29 user:Tom Murphy:
+>  changed +450 in resid to +1450 (but in a few confused steps); also changed scale/offset in main grav page from 4.5/0.8 to 5.0/1.5
+24-09-2010  14:14:27 user:Tom Murphy:
+>  also set resid grav to 4x/-5000 so it will more closely follow the model at zero offset
+27-09-2010  03:46:05 user:Tom Murphy:
+>  all clear
+29-09-2010  04:38:39 user:Tom Murphy:
+>  fuzzy with microseisms today; cleared Tempr1, RelHum1 alarms
+30-09-2010  04:31:38 user:Tom Murphy:
+>  event at 17:26 is 6.2 and 7.2 a minute apart at 17:11 off Papau
+>  no alarms
+>  may be unable to monitor for a while during drive to east coast

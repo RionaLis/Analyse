@@ -1,0 +1,18 @@
+Filename            : APOSG046.cal
+Station             : Apache Point, New Mexico, USA
+Instrument          : GWR OSG 046
+Author              : Tom Murphy (tmurphy@physics.ucsd.edu)
+each line gives the date and any updated value such as gcal, pcal, the time lag, 
+their errors and 'applied since' date. The format is (a8,4f10.4,2f10.3,2x,a8,5x,a30)
+yyyymmdd gcal(nm/s^2/V); err; pcal(hPa/V); err;   time lag(s); err; applied since comment
+C******************************************************************************************
+20090401 -784.3000    1.0000    1.0000    0.0010     8.160     0.100               'first tidal cal
+20110801 -793.8878    0.9398    1.0000    0.0010     8.160     0.100  20090401     'first AG cal
+99999999							
+20130908																		   'new sensor
+20131120 -944.2018    6.2837 	1.0000    0.0010     8.160     0.100     	       'new gcal
+20140910 -943.1688	  2.8296	1.0000    0.0010     8.160     0.100		       'new gcal
+20140910 -943.3429    2.5801    1.0000    0.0010     8.160     0.100               'merged gcal
+20160604 -948.4662    3.1484	1.0000    0.0010     8.160     0.100		       'new gcal
+20171201 -945.4012    1.9956    1.0000    0.0010     8.160     0.100  20130908     'merged gcal                          
+

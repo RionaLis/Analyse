@@ -1,0 +1,29 @@
+Filename            : AP100600.log
+Station             : Apache Point, New Mexico, USA
+Instrument          : GWR OSG 046
+Author              : Tom Murphy (tmurphy@physics.ucsd.edu)
+C**********************************************************
+03-06-2010  03:32:40 user:Tom Murphy:
+>  clear CLK, PPS, Tempr1, RelHum1, DewarP
+03-06-2010  03:34:28 user:Tom Murphy:
+>  deware heater at 0.00; dewar pressure 0.076; P4lo 150 psi
+>  unsure why
+06-06-2010  15:41:49 user:Tom Murphy:
+>  dewar heater at 10 mA; pressure 0.002; p4lo=155.
+>  temperature holding okay in heat wave; AD2 = 4 right now, with ambient at 27 C
+08-06-2010  15:56:01 user:Tom Murphy:
+>  clear Tempr1, RelHum1 alarms
+08-06-2010  15:58:02 user:Tom Murphy:
+>  Dewar Heater 13 mA; P4lo=155 psi
+12-06-2010  15:06:14 user:Tom Murphy:
+>  reset Tmpr1, relhum1 alarms;
+>  dewar heater 15 mA; P4lo = 150 psi
+17-06-2010  00:03:18 user:Tom Murphy:
+>  Grav1, Tempr1 alarms reset
+>  Indonesia earthquakes about 7.0 mag
+22-06-2010  00:15:41 user:Tom Murphy:
+>  DewrP, RelHum1 alarms reset
+30-06-2010  00:24:47 user:Tom Murphy:
+>  clear CLK, PPS, Dewr-P, RelHum1, Tempr1
+30-06-2010  00:26:22 user:Tom Murphy:
+>  Dewr-Htr around 8 mA; P4Lo around 155 psi

@@ -1,0 +1,138 @@
+Filename            : AP100200.log
+Station             : Apache Point, New Mexico, USA
+Instrument          : GWR OSG 046
+Author              : Tom Murphy (tmurphy@physics.ucsd.edu)
+C**********************************************************
+01-02-2010  17:27:26 user:HP:
+>  LHe Level is 94
+>  ..HP
+02-02-2010  18:38:52 user:HP:
+>  LHe Level is 94.8
+>  ..HP
+03-02-2010  06:18:13 user:Tom Murphy:
+>  RelHum1 alarm reset
+03-02-2010  23:46:17 user:HP:
+>  Getting mails with UPS failure messages.
+>  Checking the system.
+>  ..HP
+04-02-2010  20:45:12 user:HP:
+>  Harish Checking the system
+>  ..HP
+04-02-2010  23:58:39 user:Tom Murphy:
+>  clear RelHum1 alarm
+05-02-2010  00:00:31 user:Tom Murphy:
+>  residual over last 24 hr is unusually flat (and quiet too)
+05-02-2010  00:01:18 user:Tom Murphy:
+>  except for little spikes that also show up on tilt record
+05-02-2010  01:24:02 user:Tom Murphy:
+>  Think I fixed FTP failures in cocoa: firestarter was running and interfering.
+05-02-2010  01:27:55 user:Tom Murphy:
+>  transferred 090125, 100104, 100113, then 100125 thru 100204 (latest)
+05-02-2010  01:28:32 user:Tom Murphy:
+>  first date above should be 091225; no files pending now
+05-02-2010  20:09:21 user:HP:
+>  Checking Status of the system
+>  ..HP
+05-02-2010  22:12:01 user:Tom Murphy:
+>  GPS hiccup continues every 12.5 minutes like clockwork
+07-02-2010  00:38:58 user:Tom Murphy:
+>  set LHe interval to 104 h
+>  noisy microseisms last 24 hours
+08-02-2010  00:12:09 user:Tom Murphy:
+>  microseisms got up to 150 nm/s^2 pk-pk last 24h
+08-02-2010  17:14:54 user:HP:
+>  checking system status
+>  ..HP
+08-02-2010  20:42:32 user:Tom Murphy:
+>  ar 20:14:35 out of step with usual GPS hiccup, got a GPS state 7; missing TOW; switch to DAC clock...
+>  ..but did not return to state 13 promptly, as usual; instead: ms tic decreased at 20:34:59.
+>  When I logged in one minute later (coincidence?), it seemed to fix itself with a new rash of atypical messages.
+08-02-2010  20:43:33 user:Tom Murphy:
+>  now at 20:42:08 back to its usual tricks, on schedule
+09-02-2010  21:30:36 user:Tom Murphy:
+>  all is well; saw GPS --> 7 -- 13 just when I went to system log tab, by coincidence
+10-02-2010  05:15:42 user:Tom Murphy:
+>  system fine
+11-02-2010  02:25:11 user:Tom Murphy:
+>  system fine.
+12-02-2010  00:41:39 user:EB:
+>  eb from gwr...still working on GPS tracking channge issue...checking this system.
+>  ....eb
+12-02-2010  00:49:31 user:EB:
+>  bye from gwr
+12-02-2010  01:14:12 user:Tom Murphy:
+>  system fine
+13-02-2010  00:47:20 user:Tom Murphy:
+>  system looks fine
+16-02-2010  01:59:11 user:Tom Murphy:
+>  puffy resids last 24 h; stable performance over unchecked weekend.
+16-02-2010  23:43:26 user:Tom Murphy:
+>  condition clear
+19-02-2010  15:54:12 user:Tom Murphy:
+>  quake at 11:49 is 5.4 in Tomga?
+>  system looks fine
+19-02-2010  23:04:15 user:HP:
+>  Checking system status
+>  ..HP
+19-02-2010  23:12:14 user:HP:
+>  Signing OFF
+>  ..HP
+23-02-2010  02:48:35 user:Tom Murphy:
+>  cleared RelHum1 alarm (spurious nonsense value)
+>  barometer very low at 715
+24-02-2010  03:12:59 user:Tom Murphy:
+>  system fine
+>  big jump in pressure last 24h: good for seeing admittance
+25-02-2010  02:47:23 user:Tom Murphy:
+>  all clear
+27-02-2010  08:26:28 user:Tom Murphy:
+>  at APO; tuned in to see effect of 8.1 Chile earthquake.  PMG--off scale oscillations still: -10.0 V to 10.0 V in few seconds
+>  will take a good while to settle out
+27-02-2010  08:28:26 user:Tom Murphy:
+>  even F60 way out of whack, but looks like settling toward rational value, so maybe okay eventually...
+27-02-2010  17:22:46 user:Tom Murphy:
+>  still settling out from 8.8 quake on shore of Chile.  At least not off scale now.
+27-02-2010  18:25:02 user:Tom Murphy:
+>  about to turn on He cyl (at 2074 psi; 59.8 psi low) to liquefy
+27-02-2010  18:27:42 user:Tom Murphy:
+>  He cyl on; dewar p = 0.133 psi; 0.00 mA current
+27-02-2010  23:21:11 user:EB:
+>  front open; soon back open to do GPS firmware upgrade; trackball inop, logged in as EB by mistake.
+28-02-2010  00:08:46 user:EB:
+>  will attempt to do GPS update from UIPC computer, since I don't have a laptop with a serial port!
+>  set up COM6 (PCI) to 112500 N 1
+28-02-2010  00:10:57 user:EB:
+>  @ front panel ans \usb mouse in ack; have control again!
+28-02-2010  00:11:50 user:EB:
+>  disconnecting GPS now
+28-02-2010  00:37:38 user:EB:
+>  GPS update successful.  Did not happen at 112500 8N1 but at 9600 8O1.  took 88 seconds, so who cares.  Now at version 1.12
+>  TREE buttoned up again.
+28-02-2010  00:40:42 user:EB:
+>  Odd behavior on console: first no trackball--not just flakey, but dead.  Later, keyboard did not work either!
+>  No clue what's up.  Noticed odd bright orange/red blinking LED on back of UIPC CPU.  Maybe a little right of
+>  center.  Symbol below looked like an "information" "i".  Maybe always there, but looking for anomalies assoc.
+>  with keyboard failure.  Tested connections at rear of console unit, power cycled, slid in and out, no luck.
+>  But maybe live VNC connection was problem?
+28-02-2010  00:42:29 user:EB:
+>  no longer can see residuals (filtered or not)!
+28-02-2010  00:47:30 user:EB:
+>  shutting down UIPC to see if this fixes residuals (only shows last 15 seconds of 02-28 (hasn't happened yet)
+
+
+28-02-2010  00:50:37 user:Tom Murphy:
+>  back in and now residuals behaving properly: no more "signal" at 23:59:50 on 28-02-2010 (in future)
+28-02-2010  01:40:57 user:Tom Murphy:
+>  VNC session terminated; have keyboard on console again, but still no trackball!
+28-02-2010  04:59:25 user:Tom Murphy:
+>  turning off He cylinder for night, since project 10017545132672uld happen at 3AM!
+>  Also dialing down He check interval...
+28-02-2010  16:26:43 user:Tom Murphy:
+>  He cyl back on; hi P = 1775; dewar P = 0.130; level = 97.48
+28-02-2010  18:13:27 user:Tom Murphy:
+>  F60 resid ringing at 8 minute period
+28-02-2010  19:24:10 user:Tom Murphy:
+>  TREE front open for UPS play
+>  trackball still inop
+28-02-2010  20:45:20 user:Tom Murphy:
+>  close TREE for now (2 UPS running; COM to new (primary) unit.

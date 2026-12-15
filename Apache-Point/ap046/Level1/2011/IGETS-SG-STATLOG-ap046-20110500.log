@@ -1,0 +1,48 @@
+Filename            : AP110500.log
+Station             : Apache Point, New Mexico, USA
+Instrument          : GWR OSG 046
+Author              : Tom Murphy (tmurphy@physics.ucsd.edu)
+C**********************************************************
+01-05-2011  02:56:11 user:Tom Murphy:
+>  condition clear
+09-05-2011  05:15:39 user:Tom Murphy:
+>  condition clear after many days unchecked;
+>  quiet on microseism front; 0S0 not apparent;
+>  dewar heater at 8 mA, seems trouble is brewing
+12-05-2011  15:48:01 user:Tom Murphy:
+>  Tempr1, RelHum1 alarms cleared; DewrHtr at 14 mA
+17-05-2011  00:11:03 user:Tom Murphy:
+>  clear Tempr1, RelHum1 alarms; dewar heater 16 mA; P4CmpLow not reachint 120's now (was okay recently)
+19-05-2011  03:02:54 user:Tom Murphy:
+>  Tempr1 DewrP alarms cleared; seems there was a long AC outage;
+>  Dewar-Htr is back up to 19 mA;
+>  microseisms much bigger today than last few times I looked
+22-05-2011  04:03:52 user:Tom Murphy:
+>  condition clear; 18 mA heater
+25-05-2011  21:00:32 user:Tom Murphy:
+>  Tmpr1 alarm cleared;
+>  load test of crane with different weight 15:30-16:30 oday; see some excursion 15:30-15:54; said to be 4+ tons
+25-05-2011  21:01:50 user:Tom Murphy:
+>  dewr-heater at 5 mA (!), but p4lo getting down to 128
+26-05-2011  18:41:13 user:Tom Murphy:
+>  dewar_Htr is off, and pressure is now at +0.011 psi.  Seems we are out of range for cooling
+27-05-2011  00:19:10 user:Tom Murphy:
+>  Bill Ketzeback vacuumed inlet vents to compressor, but this did not improve cooling capability; now at 0.04 psi
+27-05-2011  21:31:58 user:Tom Murphy:
+>  Dewr-Press now at 0.14 psi; forced meas of LHe and found 100.1, so this is unaffected so far
+29-05-2011  00:24:55 user:Tom Murphy:
+>  pressure 0.21; P3Hi: 355; P4Lo: 137 to 147; T1: 33.42; T2: 3.62
+29-05-2011  00:25:59 user:Tom Murphy:
+>  pressure = 0.209 psi = 6.835 V
+29-05-2011  00:27:52 user:Tom Murphy:
+>  disabled Tmpr1 and RelHum1 e-mail notification: happens too frequently, and begin to ignore
+29-05-2011  17:40:30 user:Tom Murphy:
+>  pressure = 0.380 psi = 7.517 V; T1=80, T2=24; P4Lo sometimes down to 120, and see surges of cooling;
+>  jus tin few minutes, now T1=69, T2=11!  pressure = 0.2
+29-05-2011  17:45:35 user:Tom Murphy:
+>  pressure = 0.073 psi = 6.29 V; T1 = 47; T2 = 4.1
+29-05-2011  20:23:57 user:Tom Murphy:
+>  Back in control!  pressure = 0.002 psi = 6.010 V; heater 18.4 mA; T1=33.9; T2=3.85; P4Lo down to 135 psi; 99.8He
+>  weathered this one, for now
+31-05-2011  20:53:13 user:Tom Murphy:
+>  still in control; P4Lo down to 133 psi; cleared Tmpr1 and Dewr-P alarms, but see no excursions since 29-05-2011 17:40 anomaly

@@ -1,0 +1,95 @@
+Filename            : AP091100.log
+Station             : Apache Point, New Mexico, USA
+Instrument          : GWR OSG 046
+Author              : Tom Murphy (tmurphy@physics.ucsd.edu)
+C**********************************************************
+01-11-2009  00:33:34 user:Tom Murphy:
+>  CLK, PPS reset
+>  temps not so stable last 24 hours
+03-11-2009  00:34:55 user:Tom Murphy:
+>  all systems go
+03-11-2009  00:42:24 user:Tom Murphy:
+>  time axis on plots is off by one hour, following switch from DST
+>  :
+>  changed computer time to GMT with no DST adjustment; was Pacific time
+>  :
+>  did not change plot behavior.  Have to restart UIPC?  Might as well try...
+
+
+03-11-2009  00:43:44 user:Tom Murphy:
+>  back in UIPC--don't know yet if restart helped...
+03-11-2009  00:45:36 user:Tom Murphy:
+>  time axis seems to be fixed now
+06-11-2009  01:38:11 user:Tom Murphy:
+>  CLK, PPS, Tmpr1 cleared
+10-11-2009  00:51:39 user:Tom Murphy:
+>  Tmpr1 alarm cleared
+12-11-2009  03:24:34 user:Tom Murphy:
+>  reset RelHum1 alarm
+17-11-2009  00:56:16 user:Tom Murphy:
+>  clear RelHum1 alarm
+19-11-2009  05:01:07 user:Tom Murphy:
+>  CLK, PPS, Tmpr1, RelHum1 reset alarms
+>  ...TMW
+20-11-2009  01:47:06 user:Tom Murphy:
+>  CLK, PPS reset
+>  :
+>  LHe last update on 11/11; forced update just now
+24-11-2009  01:02:40 user:Tom Murphy:
+>  CLK, PPS reset
+29-11-2009  05:28:23 user:Tom Murphy:
+>  Dewr-P alarm reset
+29-11-2009  05:30:06 user:Tom Murphy:
+>  manually forced LHe update; had not happened in 8-9 days
+29-11-2009  20:58:49 user:Tom Murphy:
+>  BAD failure: DAC offline; numerous UPS failure reports recently; UPS says Comm fault
+>  No comm with GPS; last data appears to be 20:07 (now 20:57)
+29-11-2009  20:59:33 user:Tom Murphy:
+>  UIPC run time 26 days 20:16:27 hms
+29-11-2009  21:00:48 user:Tom Murphy:
+>  doubt restarting UIPC will have any effect, and may lose interesting plots/data, so will not do so.
+>  suspect the DAC needs a power cycle.  Wonder if this is the same problem we had some months ago...
+29-11-2009  21:07:14 user:Tom Murphy:
+>  joe is at obs. and will help...
+29-11-2009  21:12:09 user:Tom Murphy:
+>  Joe saw lights on DAC all looking normal.  All 4 triggers on; PPS blinking; all others on solid.
+29-11-2009  21:18:57 user:Tom Murphy:
+>  EB says cycle power; reset switch in a little hole on front panel; to right of lowest trigger LED
+29-11-2009  21:20:54 user:Tom Murphy:
+>  joe going up to reset
+
+
+29-11-2009  21:26:00 user:Tom Murphy:
+>  Joe hit reset button on DAC and it started responding.  I found the UIPC session hung, so had to kill it and restart.
+>  Looks normal so far...
+30-11-2009  16:23:16 user:Tom Murphy:
+>  got e-mail that DAC offline again.
+30-11-2009  16:24:49 user:Tom Murphy:
+>  but still running; reset CLK, PPS, DAC, LHe, UPS, RelHum1 alarms
+30-11-2009  16:26:43 user:Tom Murphy:
+>  much of status data hung up, but grav, baro reporting
+30-11-2009  18:22:26 user:Tom Murphy:
+>  only Tmpr1 and RelHum1 (external) are updating on status data tab
+30-11-2009  18:28:32 user:Tom Murphy:
+>  Ed is going to hit reset button and observe trigger LEDs before and after...
+30-11-2009  18:35:03 user:Tom Murphy:
+>  pause at 18:32:51; offline; resume 18:33:27
+>  still no update of status data; will try restart of UIPC program
+
+
+30-11-2009  18:36:03 user:Tom Murphy:
+>  back up
+30-11-2009  18:37:25 user:Tom Murphy:
+>  no change; status data still messed up; try restart computer!
+
+
+30-11-2009  18:41:58 user:Tom Murphy:
+>  computer restarted
+30-11-2009  18:43:07 user:Tom Murphy:
+>  Status Data tab still frozen except for Tempr1, RelHum1
+30-11-2009  20:08:20 user:Tom Murphy:
+>  Ed cycled power on GEP; worked.
+30-11-2009  20:08:42 user:Tom Murphy:
+>  Dewar pressure was at -0.911, heading toward zero now...
+30-11-2009  22:19:41 user:Tom Murphy:
+>  Dewar pressure back "up" to -0.94.  Hmm.  Now 99Helium (forced read).

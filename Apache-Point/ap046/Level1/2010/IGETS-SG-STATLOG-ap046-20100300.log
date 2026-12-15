@@ -1,0 +1,58 @@
+Filename            : AP100300.log
+Station             : Apache Point, New Mexico, USA
+Instrument          : GWR OSG 046
+Author              : Tom Murphy (tmurphy@physics.ucsd.edu)
+C**********************************************************
+01-03-2010  01:35:42 user:Tom Murphy:
+>  turn off He cyl
+01-03-2010  02:36:10 user:Tom Murphy:
+>  LHe is full and looks good (diaphram slack).
+01-03-2010  02:36:36 user:Tom Murphy:
+>  Second UPS is installed in parallel to first; COM hooked to new (primary) unit.
+01-03-2010  15:43:59 user:Tom Murphy:
+>  cleared clock and PPS alarm
+01-03-2010  15:47:21 user:Tom Murphy:
+>  GPS in and out, but not on 12.5 minute cycle. APOLLO GPS also froze up last night around 3:02 UTC.
+>  Had a snow/sleet storm last 24 hours.
+03-03-2010  03:37:14 user:Tom Murphy:
+>  now F60 resid shows 40 minute periodic spiking.  Chile afermath?
+03-03-2010  03:38:33 user:Tom Murphy:
+>  no alarms over a few days.  Yay!
+03-03-2010  18:06:38 user:Tom Murphy:
+>  RelHum1 alarm reset (said 119 at one point)
+05-03-2010  22:09:03 user:Tom Murphy:
+>  9:37 event is 6.0 at 9:19 off Chile
+>  11:55 event is 6.6 at 11:47 off Chile
+>  16:25 event is 6.5 at 16:07 SW of Sumatra
+>  ringing now with about 20 minute period
+>  otherwise all looks good (no alarms)
+09-03-2010  07:29:24 user:Tom Murphy:
+>  clear Tempr1, RelHum1 alarms
+11-03-2010  16:20:59 user:Tom Murphy:
+>  grav alarm reset following mag 7 quake in Chile at 14:39
+11-03-2010  16:24:16 user:Tom Murphy:
+>  still seeing 20 minute ring from original quake on 2010.02.27, I think
+12-03-2010  02:01:20 user:Tom Murphy:
+>  20 minute wiggles seem to persist at about same previous amplitude after mag 7 quake settled out: likely not sphere mode?
+13-03-2010  01:10:45 user:Tom Murphy:
+>  all looks fine (still some wiggle)
+18-03-2010  00:03:46 user:Tom Murphy:
+>  still have wiggles.  Beginning to doubt geophysical origin
+23-03-2010  08:53:43 user:Tom Murphy:
+>  In Frascati, Italy...
+>  cleared GPS CLK and PPS alarms; Tempr1 alarm
+23-03-2010  08:55:08 user:Tom Murphy:
+>  20 minute wiggle mostly gone now
+23-03-2010  09:02:13 user:Tom Murphy:
+>  GPS problem starts 19:09
+>  recover 20:07 to 21:17, then fail again
+>  recover 23:00
+>  meanwhile, APOLLO clock reports clock hung at 19:14, 19:26, 19:29, 19:33, then later 22:14, 22:35
+>  so perhaps real problem with GPS signals?
+24-03-2010  06:13:51 user:Tom Murphy:
+>  reset PPS, CLK alarms.
+>  failures from 18:16 to 22:59; also APOLLO and other APO GPS units had problems.
+>  Jon Brinkman points to WSMR testing jamming capabilities.
+>  I believe it.
+30-03-2010  04:22:42 user:Tom Murphy:
+>  clear PPS, CLK, RelHum1, Tmpr1, Dewar-P alarms

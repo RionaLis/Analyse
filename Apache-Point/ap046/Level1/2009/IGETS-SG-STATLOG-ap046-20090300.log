@@ -1,0 +1,197 @@
+01-03-2009  16:22:44 user:RJW:
+>  Let this run undisturbed as baseline to compare to TIGO and China
+>  which I am doing temperature tests on during this time.
+>  ...rjw
+03-03-2009  00:18:06 user:RJW:
+>  See if return GGP card from Japan works or not.
+03-03-2009  04:48:47 user:RJW:
+>  REturn back to Murphy electronics.
+>  ...rjw
+03-03-2009  04:53:28 user:RJW:
+>  FB Modulator was putting force on sphere.  Turn it off and output voltage of Tide
+>  is close to that observed with GEP-2 GGP card.
+>  ...rjw
+13-03-2009  17:32:12 user:RJW:
+>  rjw look at data briefly
+16-03-2009  21:20:31 user:RJW:
+>  Using Murphy electronics to cooldown Al Body.
+>  ..rjw
+
+
+
+
+
+
+20-03-2009  02:08:48 user:RR:
+>  up and running on 220 VAC through UPS, UPS COntroller and UPS Automatic Redundancey Module
+22-03-2009  18:16:39 user:RR:
+>  pull out  refer to pack up for shipment to APO
+>  rr
+23-03-2009  15:54:35 user:RR:
+>  pack up to ship cold to APO
+
+
+
+
+
+
+
+
+
+
+27-03-2009  00:15:45 user:RR:
+>  Eric is that you
+
+27-03-2009  13:39:05 user:RR:
+>  snowing outside!!
+>  rr
+27-03-2009  14:25:23 user:RR:
+>  Hi Rich
+>  Winter wonderland isn't it?
+>  I'm up and about .
+>  dick
+27-03-2009  14:28:43 user:RR:
+>  hi
+
+27-03-2009  15:46:50 user:RJW:
+>  Looks like everything is running okay
+>  wear long johns if you cam it is freezinf inhere
+
+>  ok, Im going to take a shower first and eat some brkfast.
+>  How cold did the Lhe get.  It started at 3.8 K at this elevation
+>  where is that dsatas
+>  Since the dewar pressure is stilll positive, it has not cooled enough yet.
+>  Of course we have only had the refer on less than 15 ?? hours.
+>  need 23 hrs to statrt liq,
+>  im coming bacvk for more clothesa
+>  cofee is rea\dy in kithchen
+>  ok see you soon.
+
+
+27-03-2009  20:10:48 user:RJW:
+>  Dewar sucked down to -.65 psi with Dewar heater disconnected.
+>  Belly temp decr to 3.66 K .
+>  Disconnect Body temp controller and measure gravity offset.
+27-03-2009  20:11:11 user:RJW:
+>  Gravity went offscale in RUN
+>  Switch to MFB
+>  ...rjw
+27-03-2009  20:15:43 user:RJW:
+>  .Add gas to body to speed process.
+>  ...rjw
+27-03-2009  20:19:38 user:RJW:
+>  Offset is about 0.15 V in SFB.  Very large - turn off refer.
+>  ..rjw
+27-03-2009  21:20:32 user:RJW:
+>  Decrese x and y micrometers 10 mils.
+>  ...rjw
+27-03-2009  23:56:38 user:RJW:
+>  Leave 0.6 A in lower guard coil for centering.
+28-03-2009  00:13:33 user:RJW:
+>  Final low temp anneal 4.9 K; .35 Temp,6K
+>  ....rjw
+28-03-2009  00:13:49 user:RJW:
+>  adjusted LGC to center to 1.4 A
+>  ...rjw
+28-03-2009  00:20:13 user:RJW:
+>  Instal coldhead and turn on with foil bellows
+>  ...rjw
+28-03-2009  04:19:38 user:RJW:
+>  hi richard
+
+28-03-2009  04:20:09 user:RJW:
+>  we're ssh port-forwarding from a Mac through one of APOLLO's machines...
+
+28-03-2009  04:20:23 user:RJW:
+>  so it should work from SD
+28-03-2009  04:26:13 user:RJW:
+>  Lets try tilting in 020 reset steps.  starting Xreset = 77e; Yreset = 8C0
+>  Start by XR 77e to 79e
+>  ...rjw
+28-03-2009  04:31:10 user:RJW:
+>  L79b to 7ab
+>  ..rjw
+28-03-2009  04:42:22 user:RJW:
+>  richard...
+
+28-03-2009  04:43:01 user:RJW:
+>  we're now connected on a windows machine through our APOLLO machine to your GWR, so all is fine!
+28-03-2009  04:44:10 user:RJW:
+>  so do you want to continue to tilt in 020 steps.  You can see the process on the strip chart.
+>  or i can come up and explain. ...rjw
+28-03-2009  04:45:15 user:RJW:
+>  I'd prefer you come up; this way you see if the scope moves during your tilt process, which might fool you on your tilt moves
+
+28-03-2009  04:45:48 user:RJW:
+>  I dont think you will see it on this scale; at least not yet.
+28-03-2009  04:46:56 user:RJW:
+>  But if we do see it, what should we do.  Wait until morning?
+28-03-2009  04:47:50 user:RJW:
+>  at least the program this evening is staying on the same target for a LONG time, so not many motions.  Just slow tracking.  If there were a step change,
+>  would it ruin your process?
+
+28-03-2009  04:49:09 user:RJW:
+>  yes, it it were big enough.  Normally we look for a straight line versus tilt difference signals.  So deviation from
+>  linearity would indicate a disturbance.
+>  anyway, I will wander up to see if I can find you.
+28-03-2009  04:49:21 user:RJW:
+>  okay; sounds like a good plan
+
+28-03-2009  06:26:27 user:RJW:
+>  I have change config files to put in new calibration of -817.17.  Hopefully this will give flatter residuals overnight.
+
+>  I have to turn off UIPC to activate these files.
+>  ...rjw
+
+
+28-03-2009  13:22:46 user:RJW:
+>  RJW looking at data.
+>  ...rjw
+28-03-2009  15:32:52 user:RJW:
+>  Tom M was in room from 14:30 to 14:45 approximately.
+>  ...rjw
+28-03-2009  16:00:02 user:RJW:
+>  turned off AC PWR to check UPS.  hands cold.  UPS took over, 60bat, 20ºurrent, alarm beeped, faint siren sound (?); no connection to TREE, so
+>  did not get any status on CPU.
+>  ...twm
+28-03-2009  16:19:18 user:RJW:
+>  last 15 min had back open to route UPS cable outside of TREE; put foam in feed-thru to block air; cable is female, and TESTPASS connectors on UPS
+>  also female; did not connect;
+28-03-2009  16:19:35 user:RJW:
+>  RJW going into cone room...
+
+28-03-2009  17:00:42 user:RJW:
+>  Reconected gas manifold.  Last night found all teflon seals leaking.
+>  Replaced with epoxy at electronic pressure guages, adaptor to He cylinder;
+>  and extra plug to manifold.
+>  Much better today, but can still see some slow loss on high pressure side when turn off
+>  low pressure and watch high pressure needle indicator.
+
+>  Connected to SG and adusted to 60 to 80 psi.
+>  Adjusted low pressure regulator to start liquefaction - reading .140 psi looks okay.
+>  ...rjw
+28-03-2009  17:02:36 user:RJW:
+>  Compressor operating at 2.25 to 2.28 MPa looks okay.
+>  Tom M needs a copy of manual, but will keep it at UCSD.
+>  ...rjw
+28-03-2009  18:08:06 user:RJW:
+>  P1 reads .303 v and P2 reads 0.725 v.
+>  Will change to see if got high and low pressure in correct places.
+>  ...rjw
+28-03-2009  18:10:23 user:RJW:
+>  Switched sensor electronics at gas cylinder.
+>  Now P1 reads higher v.
+>  ...rjw
+28-03-2009  18:10:50 user:RJW:
+>  Leaving the site now.
+>  ...rjw and tm
+29-03-2009  06:15:08 user:RJW:
+>  TWM look once home in S.D.
+29-03-2009  16:20:17 user:Tom Murphy:
+>  TWM looking from home
+29-03-2009  20:32:18 user:Tom Murphy:
+>  TWM: trying (no success) to get FTP access from cocoa: does not accept username/password pairs that I know to be valid...
+29-03-2009  20:34:57 user:Tom Murphy:
+>  fiddled with scale on resids, not realizing it does not efffect past: looks like spike; maybe will re-scale and leave it so it's more apparent
+29-03-2009  21:00:39 user:Tom Murphy:
+>  installed putty ftp, but inconvenient terminal program: but got stuff on cocoa all the same...need better solution

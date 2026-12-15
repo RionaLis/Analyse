@@ -1,0 +1,49 @@
+Filename            : AP110600.log
+Station             : Apache Point, New Mexico, USA
+Instrument          : GWR OSG 046
+Author              : Tom Murphy (tmurphy@physics.ucsd.edu)
+C**********************************************************
+01-06-2011  21:47:22 user:Tom Murphy:
+>  clear RelHum1 alarm; had to slide F60 plot to track drift;
+>  now at 15.5 mA; P4Lo down to 137;
+>  quake is 6.2 off Chile at 12:55
+02-06-2011  16:47:49 user:Tom Murphy:
+>  see strong correlation: when dewar heater is flagging, AC power failure (compressor goes off) fixes problem when power returns; 5/5 success April/May
+06-06-2011  17:15:59 user:Tom Murphy:
+>  AC power failures have been keeping system in firm control
+>  cleared Dewr-P and RelHum1 alarms;
+12-06-2011  01:41:33 user:Tom Murphy:
+>  cleared RelHum1 alarm; dewar heater sagging to 10 mA
+15-06-2011  22:14:59 user:Tom Murphy:
+>  cleared RelHum1, Tempr1 alarms; Dewar Pressure just shot up and heater turned off;
+>  P4CompLo = 311 psi, so as if compressor is off
+15-06-2011  22:33:03 user:Tom Murphy:
+>  Ed Leon turned off compressor about 10 minutes ago for planned 15 minute off-time
+15-06-2011  22:37:35 user:Tom Murphy:
+>  compressor back on: off state had PHi=308, PLo=306
+15-06-2011  22:53:53 user:Tom Murphy:
+>  very hot today; seldom gets this hot
+16-06-2011  00:06:30 user:Tom Murphy:
+>  pressure going down; AD-2 cooling fan maxed out at 9.9 V
+16-06-2011  00:49:10 user:Tom Murphy:
+>  dewar back in control at 7 mA heater current
+18-06-2011  06:11:52 user:Tom Murphy:
+>  having trouble with GPS (also APOLLO clock)
+>  clear Dewar-P alarm
+18-06-2011  16:30:03 user:Tom Murphy:
+>  GPS back as of this morning; Dewar Heater at 20 mA; may not monitor for several days
+26-06-2011  05:57:26 user:Tom Murphy:
+>  cleared CLK and PPS alarms; cooling abruptly stopped earlier.
+>  Joe going up to cycle compressor off for 10 min
+26-06-2011  06:11:37 user:Tom Murphy:
+>  back on after 10 minutes and starting to cool agian; P4CompLo down in 80's!
+26-06-2011  06:15:45 user:Tom Murphy:
+>  Belly T3 = 3.91; Body T4 = 4.51
+26-06-2011  17:12:37 user:Tom Murphy:
+>  rapid cooling changed abruptly to slow cooling, but temps still trending down; unclear whether dewar will come back under pressure control.
+27-06-2011  14:43:43 user:Tom Murphy:
+>  cleared tempr1, dewar-p, grav1 (?) alarms; re-established control, with one hiccup near end of journey
+29-06-2011  00:48:56 user:Tom Murphy:
+>  hot day; 32 C around TREE, and TREE cooling maxed out; dewar in solid control
+30-06-2011  04:13:52 user:Tom Murphy:
+>  cleared dewar-P alarm; LHe reads 98.9‹ÿU‹ìV‹u÷Æeem to have lost some in recent cooling failures

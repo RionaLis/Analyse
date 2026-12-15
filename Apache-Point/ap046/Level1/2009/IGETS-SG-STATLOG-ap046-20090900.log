@@ -1,0 +1,42 @@
+Filename            : AP090900.log
+Station             : Apache Point, New Mexico, USA
+Instrument          : GWR OSG 046
+Author              : Tom Murphy (tmurphy@physics.ucsd.edu)
+C**********************************************************
+01-09-2009  23:50:46 user:Tom Murphy:
+>  RelHum1 alarm reset
+10-09-2009  00:12:34 user:Tom Murphy:
+>  Dewr-P alarm reset
+10-09-2009  00:20:51 user:Tom Murphy:
+>  LHe updating properly now
+11-09-2009  21:10:21 user:Tom Murphy:
+>  RelHum1 alarm cleared
+16-09-2009  00:09:30 user:Tom Murphy:
+>  RelHum1 alarm cleared
+16-09-2009  21:51:30 user:Tom Murphy:
+>  all fine
+17-09-2009  19:26:18 user:Tom Murphy:
+>  Fixed chn_o046 file to use 784.3 instead of placeholder 750.0 for all grav gains (G1 and G2) across the board
+17-09-2009  19:26:29 user:Tom Murphy:
+>  restarting UIPC
+
+
+17-09-2009  19:27:35 user:Tom Murphy:
+>  back in
+17-09-2009  23:07:02 user:Tom Murphy:
+>  looks like residual and F60 resid are now in line with each other: fixing gains in all places worked
+27-09-2009  00:15:54 user:Tom Murphy:
+>  Clock, PPS alarm LED's on; cleared
+>  :
+>  Grav-1, Dewr-P, Tmpr1, RelHum1 alarms all reset
+30-09-2009  00:09:28 user:EB:
+>  EB logging on to check which temp sensor is to be used near the compressor.
+>  ...It is T3
+>  ...bye   EB
+30-09-2009  04:51:03 user:Tom Murphy:
+>  Grav-1 and two other usual suspects alarm reset
+30-09-2009  04:53:01 user:Tom Murphy:
+>  Giganto event was 8.0 off Somoa (tsunami-generating) at 17:48
+>  Even the f60 is ringing still, 11 hours later...
+30-09-2009  04:56:31 user:Tom Murphy:
+>  ringing at 15 sec and 6 minute periods (15 sec may be real microseisms from tsunami waves

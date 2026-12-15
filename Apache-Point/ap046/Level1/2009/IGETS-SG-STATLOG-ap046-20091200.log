@@ -1,0 +1,56 @@
+Filename            : AP091200.log
+Station             : Apache Point, New Mexico, USA
+Instrument          : GWR OSG 046
+Author              : Tom Murphy (tmurphy@physics.ucsd.edu)
+C**********************************************************
+01-12-2009  00:03:07 user:Tom Murphy:
+>  Joe turning off compressor to speed pressure release.  Will turn on in two hours or after diaphram bulges a bit, if he can get access to cone room to
+>  monitor.
+01-12-2009  01:13:04 user:Tom Murphy:
+>  pressure easing
+01-12-2009  07:00:38 user:Tom Murphy:
+>  Joe forgot to turn the compresser back on; got to 0.44 psi (positive).  Turning back on now.
+>  It's -3 C outside, but fortunately 3 C at compresser, so should be ~okay to start up.
+01-12-2009  07:09:32 user:Tom Murphy:
+>  Neck temperatures rather high;
+>  LHe meas (forced) says 100.1again, after dip to 99; surprised we haven't lost any in compressor off-state
+01-12-2009  07:27:07 user:Tom Murphy:
+>  just cleared LHe alarm, and DAC went offline for half a minute.
+>  Seems bizarre
+01-12-2009  09:18:08 user:Tom Murphy:
+>  DAC went offline again; had Joe restart.
+>  SOme sort of tantrum period!
+01-12-2009  15:36:29 user:Tom Murphy:
+>  GD GEP offline again!
+03-12-2009  03:10:16 user:Tom Murphy:
+>  Compressor turned off yesterday, prior to series of power outages.  Back on today, pressure dropping slowly; not too much He lost.  Cleared alarms and
+>  they stayed cleared except for data alarm.  -RJM, instructed by TWM
+03-12-2009  03:24:23 user:Tom Murphy:
+>  FTP failing; will have to try later when APO site/internet more settled.
+03-12-2009  16:29:45 user:Tom Murphy:
+>  dewar pressure finally back under control!
+03-12-2009  18:49:24 user:Tom Murphy:
+>  still holding up well...
+03-12-2009  21:13:29 user:Tom Murphy:
+>  solved FTP problem: iptables was running on cocoa and should not be.  On cocoa: /etc/init.d/iptables stop to kill.  Can't figure out how they're getting
+>  started: not through rc.d process...
+03-12-2009  21:36:39 user:Tom Murphy:
+>  much larger-than-normal microseims: 200 nm/s pk-pk
+04-12-2009  01:19:42 user:Tom Murphy:
+>  display is suddenly black & white via VNC.  Rather odd...
+04-12-2009  01:28:11 user:Tom Murphy:
+>  overcame color problem by accessing C: disk and restarting VNC on my (remote) machine.  Don't know which fixed it, but accessed via My Computer and
+>  via dos prompt.  Color not restored until after re-connect VNC; got hint from web : forum.ultravnc.info
+04-12-2009  07:13:35 user:Tom Murphy:
+>  RelHum1 alarm reset
+04-12-2009  21:28:14 user:Tom Murphy:
+>  microseisms back down, now 40 nm/s^2 pk-pk
+>  VERY cold outside, even < 0 in intermediate level
+06-12-2009  17:25:30 user:Tom Murphy:
+>  Looking fine, but will restart UIPC so hopefully LHe u[dates on schedule again...
+
+
+06-12-2009  17:28:01 user:Tom Murphy:
+>  restart successful; now wait to see if LHe is read by Thursday PM
+08-12-2009  16:01:06 user:Tom Murphy:
+>  loads of AC failure e-mails overnight, but all is fine...

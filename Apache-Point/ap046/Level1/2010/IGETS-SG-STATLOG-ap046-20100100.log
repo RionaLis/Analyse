@@ -1,0 +1,139 @@
+Filename            : AP100100.log
+Station             : Apache Point, New Mexico, USA
+Instrument          : GWR OSG 046
+Author              : Tom Murphy (tmurphy@physics.ucsd.edu)
+C**********************************************************
+
+
+25-01-2010  17:30:34 user:Tom Murphy:
+>  DAC flash replaced; finally some feedback!
+25-01-2010  17:46:25 user:Tom Murphy:
+>  Ed just turned He cylinder off.  at 100; heater fluctuating; gravity settled, but wild ride at first; data alarms cleared...
+26-01-2010  00:16:28 user:Tom Murphy:
+>  GPS clock giving some fits; could be snow on antenna?
+26-01-2010  00:31:43 user:Tom Murphy:
+>  Saw that the Tilt Control is oscillating at about 20 minutes. Suspecting Thermal leveler oscillations. Turning in to Temp FB for both X and Y Axis
+>  ..HP and Tom
+26-01-2010  00:55:18 user:Tom Murphy:
+>  Found that the oscillations are also present in Dewar pressure and the LHe Level is higher than 100 May be the neck is filled with LHe - the neck
+>  temperature is about ~3.0 Kand  belly is about 3.3K - So the main suspect is Over filling of LHe and the suggestions are:
+>  1) Switch OFF compressor for two days and wait and see how the LHe level is decreasing.
+>  2) Switch ON LHe level indicator every hour and see how the level is decreasing.
+
+>  The tilt controls are back on to RUN
+>  ..HP
+
+26-01-2010  01:07:12 user:Tom Murphy:
+>  GPS Alarms are cleared (both GPS and PPS)
+>  ..HP
+26-01-2010  01:12:55 user:Tom Murphy:
+>  Asked Jeff at Observatory to turn off main breaker (rotary) on back of compressor; he's going to do it now...
+26-01-2010  01:19:39 user:Tom Murphy:
+>  compressor confirmed off
+26-01-2010  05:59:55 user:Tom Murphy:
+>  tilt problems have more-or-less stopped since turning off compressor
+>  gravity resids noticably quieter
+26-01-2010  16:31:34 user:Tom Murphy:
+>  clear CLK, PPS, Tempr1, RelHum1
+26-01-2010  17:42:31 user:Tom Murphy:
+>  Harish From GWR logged in to check the system:
+>  Status Report:
+>  1) Neck 1 = 165.48
+>  2) Neck 2 = 112.176
+>  3) Belly = 3..45 (RPS page remote ON - Normally Keep them OFF to save LHe)
+>  4) Body = 4.50 (RPS page remote ON - Normally keep them OFF to save LHe)
+>  5) LHe level = 100.1
+>  Oscillations are absent in Dewar pressure and also on Tilt thermal levelers
+>  Keep the compressor off for two more days atleast.
+>  ..HP
+26-01-2010  17:45:13 user:Tom Murphy:
+>  HP Logging OFF
+>  ..HP
+26-01-2010  17:46:04 user:Tom Murphy:
+>  RPS Page remote disabled before logging off. Body and Belly thermometers will be inactive due to this.
+>  ..HP
+26-01-2010  21:48:01 user:Tom Murphy:
+>  belly 3.52
+26-01-2010  22:11:39 user:Tom Murphy:
+>  Harish from GWR Checking the system and logging out
+>  ..HP
+27-01-2010  07:32:15 user:Tom Murphy:
+>  belly 3.60
+27-01-2010  07:43:29 user:Tom Murphy:
+>  GPS status changes to 7 from 13 every 12-13 minutes; very strange
+27-01-2010  16:42:21 user:Tom Murphy:
+>  Belly 3.70; Body 4.50
+27-01-2010  17:07:29 user:Tom Murphy:
+>  Belly temp 3.7K
+>  Body temp 4.5K
+>  ..HP from GWR
+28-01-2010  05:40:21 user:Tom Murphy:
+>  belly 3.83; body 4.5
+28-01-2010  18:07:33 user:Administrator:
+>  HP from GWR checking the system
+>  ..HP
+28-01-2010  18:10:40 user:Administrator:
+>  Belly Temp = 3.9K
+>  ..HP
+28-01-2010  18:11:33 user:Administrator:
+>  LHe Level is still 100.079
+>  ..HP
+28-01-2010  18:11:51 user:Administrator:
+>  Will be checking the system later in the day
+>  ..HP
+28-01-2010  18:13:20 user:HP:
+>  Added user HP
+>  ..HP
+28-01-2010  18:13:28 user:HP:
+>  logging out
+>  ..HP
+28-01-2010  19:12:19 user:Tom Murphy:
+>  belly 3.90; body 4.50
+29-01-2010  01:28:18 user:Tom Murphy:
+>  belly 3.90; body 4.50
+29-01-2010  16:47:50 user:Tom Murphy:
+>  belly 3.90; body 4.50; but LHe now 97.94(started fall about 12 h ago...
+29-01-2010  16:49:35 user:Tom Murphy:
+>  No one answering at APO (heavy snow last night).
+29-01-2010  16:51:42 user:Tom Murphy:
+>  about 0 deg C around compressor, so must heat up before turning on...
+>  darn!  didn't catch at 99 2106897850ke I hoped; who knows how much more we'll have to lose before getting it back!
+29-01-2010  18:10:20 user:Tom Murphy:
+>  Talked to Bill Ketzeback at 17:15 UTC, and he was set to put a heater on the compressor for 1-2 hr and then turn it on
+29-01-2010  18:42:19 user:Tom Murphy:
+>  got DAC status offline e-mail: seems okay, but red LED on main tab was lit, though condition cleared itself.
+>  No indication of why, though continual GPS error may be at the root of it?
+29-01-2010  18:43:49 user:Tom Murphy:
+>  just added Harish to e-mail recipient list
+29-01-2010  21:11:14 user:Tom Murphy:
+>  compressor came on at 19:29; T3ext = 4.38 C at the time
+>  compressor pressure values look good
+29-01-2010  21:12:38 user:Tom Murphy:
+>  snow removal from roof in progress--see downward trend in residual that may relate to this activity?
+29-01-2010  21:14:01 user:Tom Murphy:
+>  but the sharp deflection in resid is coincidentally at the same time as the compressor came on, which is suspect...
+30-01-2010  00:27:15 user:HP:
+>  Harish from GWR checking the system.
+>  Got a mail today with Dewar pressure alarm.
+>  ..HP
+30-01-2010  00:31:49 user:HP:
+>  Neck 1 = 96 K
+>  Neck 2 = 8.16 K
+>  Belly = 3.89K
+>  Body = 4.5K
+>  Means Compressor started and cooling down necks.. waiting to get the Dewar to control. Send a mail to Tom to tell him not to supply helium gas until
+>  Dewar controls itself.
+>  ..HP
+30-01-2010  17:26:50 user:Tom Murphy:
+>  clear RelHum1 and DewarP alarms, now that dewar pressure back in non-alarm range
+30-01-2010  17:50:18 user:Tom Murphy:
+>  at zero pressure, and heat is coming up...
+30-01-2010  17:55:06 user:Tom Murphy:
+>  belly 3.80; body 4.50; neck 3.66
+>  heater in control
+31-01-2010  00:21:00 user:Tom Murphy:
+>  fully controlled, and looking stable, excpet for GPS losing TOW, etc. every 12 minutes
+31-01-2010  19:03:33 user:Tom Murphy:
+>  clear RelHum1, after spurious reading of 189
+31-01-2010  19:05:04 user:Tom Murphy:
+>  quiet day, all stable

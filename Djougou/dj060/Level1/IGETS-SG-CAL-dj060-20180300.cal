@@ -1,0 +1,10 @@
+Filename            : IGETS-SG-CAL-dj060-20180300.cal
+Station             : Djougou, Benin              
+Instrument          : GWR SG 060                            
+Author              : J.-P. Boy (jeanpaul.boy@unistra.fr)      
+each line gives the date and any updated value such as gcal, pcal, the time lag, 
+their errors and 'applied since' date. The format is (a8,4f10.4,2f10.3,5x,a8) 
+yyyymmdd gcal(nm/s^2/V); err; pcal(hPa/V); err;   time lag(s); err;   applied since
+C**************************************************************************************
+20100101 -709.8000    1.0000    1.0000    0.0001    10.600     0.1000
+99999999

@@ -1,0 +1,38 @@
+Filename            : AP101000.log
+Station             : Apache Point, New Mexico, USA
+Instrument          : GWR OSG 046
+Author              : Tom Murphy (tmurphy@physics.ucsd.edu)
+C**********************************************************
+01-10-2010  21:16:24 user:HP:
+>  Downloaded data for september to look at trend once again
+>  ..HP
+17-10-2010  18:01:48 user:APO:
+>  first look in long time: was not able to access cocoa/gravity from road; now have VPN set up on my Mac so I can see gravity directly.
+17-10-2010  18:02:57 user:APO:
+>  did not have to enter login, and seem to have no control; try logging out and coming back in...
+17-10-2010  18:04:29 user:Tom Murphy:
+>  now in as me; cleared PPS, CLK, Dewr-P, Tempr1, RelHum1 alarms
+17-10-2010  18:05:33 user:Tom Murphy:
+>  all looks normal/good
+18-10-2010  02:25:22 user:Tom Murphy:
+>  APOLLO clock needed warmstart, but this one never saw a hiccup
+18-10-2010  20:37:59 user:Tom Murphy:
+>  work on UPS for houston did not seem to have any impact on gravimeter, as expected
+19-10-2010  12:36:06 user:Tom Murphy:
+>  CLK,PPS alarms cleared; trouble at 09:27; APOLLO clock got locked up and e-mailed at 06:23
+>  don't know if related
+19-10-2010  12:48:29 user:Tom Murphy:
+>  correction: The APOLLO clock e-mail was at 02:23 PDT, meaning 09:23 UTC.  I had myself on EDT...
+21-10-2010  00:35:21 user:Tom Murphy:
+>  condition clear...
+26-10-2010  00:02:23 user:Tom Murphy:
+>  event at 15:00 was 7.7 Indonesia at 14:42
+>  reset Grav1 and Dewr-P alarms
+26-10-2010  00:04:01 user:Tom Murphy:
+>  read 99.8 He not usual 100.15
+>  hmmmm
+29-10-2010  22:55:57 user:Tom Murphy:
+>  LHe back up to 100.08;
+>  cleared Tempr1, RelHum1 alarms
+30-10-2010  18:27:17 user:Tom Murphy:
+>  reset RelHum1 alarm

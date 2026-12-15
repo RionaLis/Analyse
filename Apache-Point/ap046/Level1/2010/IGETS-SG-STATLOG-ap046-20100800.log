@@ -1,0 +1,180 @@
+Filename            : AP100800.log
+Station             : Apache Point, New Mexico, USA
+Instrument          : GWR OSG 046
+Author              : Tom Murphy (tmurphy@physics.ucsd.edu)
+C**********************************************************
+01-08-2010  00:48:38 user:Tom Murphy:
+>  hold on...I'm coming soon!
+02-08-2010  01:10:46 user:Tom Murphy:
+>  at APO, taking stock
+02-08-2010  01:26:35 user:Tom Murphy:
+>  state was: DewrP 0.48; T1: 223.3; T2: 150.8; T3: 3.917; T4: 4.512; P3: 289.7; P4: 288.6
+>  Compressor at 16397.2 hrs; vents had solid dust film covering
+>  :
+>  dusted off vents; turned compressor on; cold head not chrping, but rasping at 10 Hz.
+>  Shut off, but noticed T2 slight decrease, so run for another ten minutes just to see.
+02-08-2010  03:07:17 user:Tom Murphy:
+>  seems temp change not real
+02-08-2010  03:10:12 user:Tom Murphy:
+>  in short; vented cold-head: no oil smell whatsoever; pulled out cold head; cleaned fluffy ice from inside neck (two rounds of cleaning); detach old head
+>  from diaphram; attach new head; wipe clean with fresh blue rag; attach supply, return, electrical to new head; insert into neck
+02-08-2010  03:11:41 user:Tom Murphy:
+>  dewarP 0.086; T1=240.2; T2=183.9; T3=3.825; T4=4.512; P1=1541; P3=285.7; P4=284.2
+
+02-08-2010  03:12:29 user:Tom Murphy:
+>  compressor at 16397.4 hours; turn on: --> P3=360; P4=82; CHIRPY CHIRPY makes the happy sound
+02-08-2010  03:14:01 user:Tom Murphy:
+>  T2 surged to about 190 (warm thermal mass added), but already falling: 176 and down
+02-08-2010  03:15:22 user:Tom Murphy:
+>  LHe now at 19.66; expect to fall more before it stabilizes and can start to liquefy
+02-08-2010  03:23:04 user:Tom Murphy:
+>  okay; official progress; T2 is lower than it was before I arrived, now dipping below 150K
+02-08-2010  05:30:12 user:Tom Murphy:
+>  continued cooling; T2 at 16K now; T1 at 105; pressures normal
+02-08-2010  06:34:35 user:Tom Murphy:
+>  going to bed; He still turned off; T1=103.7; T2=12.7; T3=3.91; T4=4.51; P3=339; P4=119
+02-08-2010  14:34:08 user:Tom Murphy:
+>  DewrP=0.435; T1=68.7; T2=6.7; T3=3.91; T4=4.51; P3=334; P4=120; He at 17.6
+>  two more hours for T1 to reach 50 K.  Turning off T3/T4 when not reading, BTW
+02-08-2010  15:38:02 user:Tom Murphy:
+>  just was outside when generator kicked on.  This AC power glitch was real enough!
+02-08-2010  15:54:07 user:Tom Murphy:
+>  glitch knocked out compressor for a bit; P3=P4.  Went to check on it, and was chirping fine; back at computer, saw reasonable (different) pressures: must
+>  have kicked in when I was in transit
+02-08-2010  16:28:46 user:Tom Murphy:
+>  dewar-P showing some signs of softening...
+02-08-2010  17:01:48 user:Tom Murphy:
+>  another blip when we switched back to utility
+02-08-2010  17:49:06 user:Tom Murphy:
+>  Eric Checking temps from GWR.
+>  ....eb
+02-08-2010  17:53:56 user:Tom Murphy:
+>  From the temp graph it looks like cooling started at about 03:00 UTC on 8/2 (about 14 hours ago).
+>  Cooling looks very good.
+>  Dewar Pressure  is not yet controlling but this is not expecteed for up to another 10 hours.
+>  If time permits I agree with the suggestion in Tom's email to wait until the DEwar pressure controlls and we can see the Dewar heater control value
+>  stabelize.
+>  Then turn on gas to liquify and get thisngs thing back to 100
+>  ....EB
+02-08-2010  17:54:03 user:Tom Murphy:
+>  check
+>  TM
+02-08-2010  17:54:23 user:Tom Murphy:
+>  Hi, Tom.
+>  Anything else?
+>  ...eb
+02-08-2010  17:55:33 user:Tom Murphy:
+>  I'm about to run for lunch--can call after I get back.  Not much to discuss, but I want to get a picture of the thermal landscape: at what belly temperatures
+>  do things happen (liquefy), is there a time penalty in waiting for the dewar heater to stabilize vs. start to heat, etc.?  More later...
+
+02-08-2010  17:56:45 user:Tom Murphy:
+>  Ok, talk to you after lunc,
+>  The only time penalty is the lag between the heater comig on and the addition of gas.
+>  If you are there to watch this happen this could be as liittle as 15 minutes-1 hour....moe later
+>  ....EVB
+
+
+02-08-2010  17:57:08 user:Tom Murphy:
+>  okay: I may try to leave the site at 8AM tomorrow morning, so whatever I can do in that time is fair game.
+02-08-2010  17:57:26 user:Tom Murphy:
+>  Got tals to you after lunch...bye
+02-08-2010  22:40:35 user:Tom Murphy:
+>  T2 at LHe level, and dewar pressure starting a descent.
+>  DewarP=0.405; T1=45.4; T2=4.06; T3=3.900; T4=4.512
+02-08-2010  22:46:33 user:Tom Murphy:
+>  can see in the dewar pressure plot little spikes every 2 hours from LHe measurement, plus two power glitch spikes as well.
+03-08-2010  00:49:09 user:Tom Murphy:
+>  At long last found source(s) of pesky He cyl leak. Long time convinced on high-pressure stage, but finally figured out that it was the two spare unused
+>  ports. The He leaks out slowly even when these are valved off.  One was 5x worse than other.  Was to the point that you could watch the high pressure
+>  drop 100 psi every 30 sec after turning cylinder off; now sort-of indefinite.  Fixed by putting hard caps on outlets.
+03-08-2010  02:59:07 user:Tom Murphy:
+>  came to zero pressure at about 02:17, and within minutes ramped up heater, stabilizing at about 19.9 mA
+03-08-2010  02:59:37 user:Tom Murphy:
+>  erroneous LHe measurement at 01:51; no idea why it is so far off.
+03-08-2010  03:00:33 user:Tom Murphy:
+>  about to turn on He gas for liquefy...
+03-08-2010  03:08:01 user:Tom Murphy:
+>  true to word, it was about 24 hours before cooldown was complete and liquefying could begin
+03-08-2010  13:31:08 user:Tom Murphy:
+>  liquefying at about 2 liters per day; will take 2 weeks to top off; will require two cylinder exchages.
+>  I think I will go with regular helium for the next cylinder, which should get us to 8517545132672r so, then finish off with ultrapure (to have on hand), which will still be
+>  60 0.000000ull at top-off.
+04-08-2010  19:15:02 user:Tom Murphy:
+>  liquefying at about 2.25 l/day, 445 psi/day
+06-08-2010  00:20:24 user:Tom Murphy:
+>  asked Bill Ketzeback to turn off He cylinder for overnight, as it's close to spent.  Will give it more time tomorrow to squeeze last bit out.
+06-08-2010  14:15:51 user:Tom Murphy:
+>  I see that Bill turned the gas back on about an hour ago.
+07-08-2010  01:24:09 user:Tom Murphy:
+>  have been locked out due to network switch-over; not complete yet, but have access to SG again.
+>  Bill shut off cylinder whan he saw it was near zero, so no liquefication for a while.
+>  Dewar-P rose slightly, so alarm set--now cleared...
+07-08-2010  02:43:27 user:Tom Murphy:
+>  wiggles visible in F60 are correlated with big oscillations in "regulated" gas pressure of 60 psi feeding liquefication as bottle ran out of gas.
+07-08-2010  22:59:39 user:Tom Murphy:
+>  22.4 mA on dewar heater
+09-08-2010  19:09:24 user:Tom Murphy:
+>  all stable; still waiting on new He
+10-08-2010  20:17:36 user:Tom Murphy:
+>  gas (normal He) hooked up: 2015 psi; 38.3, dewar-P=0.147; T1=36.5, T2=3.58; T3=3.82; T4=4.51
+10-08-2010  20:28:51 user:Tom Murphy:
+>  gravity now on private network again; cocoa connection works; FTP works again
+10-08-2010  20:37:22 user:Tom Murphy:
+>  event seen at 05:34 is 7.3 mag at 05:24 at Vanuatu in the south pacific near New Zealand
+11-08-2010  18:27:26 user:Tom Murphy:
+>  1575 psi & 43.9; following usual 450 psi/day and 77D94B5BAer day; expect this bottle will get us to 67 621427350r so; probably spend another reg. He bottle before
+>  switching to ultra-pure again.
+12-08-2010  21:17:06 user:Tom Murphy:
+>  11:58 event is 7.1 in ecuador, at 11:54, ON LAND
+12-08-2010  21:20:03 user:Tom Murphy:
+>  looks like a pair of compressor failures (AC failure?) on temperature of neck.
+>  liquefying continues: 1040 psi and 51
+13-08-2010  18:22:59 user:Tom Murphy:
+>  636 psi; 57.15
+>  will arrange for someone to turn off tomrrow afternoon...
+14-08-2010  00:51:25 user:Tom Murphy:
+>  event at 21:31 is 7.2 mariana islands at 21:19
+14-08-2010  06:36:57 user:Tom Murphy:
+>  415 psi; 60.3; expect out of He near beginning of night tomorrow, about 67(meaning one bottle is 30, and need one more of regular He.
+15-08-2010  04:25:36 user:Tom Murphy:
+>  61 psi; 65.6; time to turn it off.
+15-08-2010  04:37:48 user:Tom Murphy:
+>  looks like gas got turned off alright.
+15-08-2010  04:59:39 user:Tom Murphy:
+>  heater has come on, and heading toward stability
+17-08-2010  14:52:58 user:Tom Murphy:
+>  clear RelHum1 alarm
+17-08-2010  14:56:22 user:Tom Murphy:
+>  oops; had left LHe check every 2 hours; switched back to 104; will order new cylinder today
+18-08-2010  05:19:33 user:Tom Murphy:
+>  quiet conditions; He regulator is finally holding indefinitely now that leaks found and plugged.
+20-08-2010  00:55:34 user:Tom Murphy:
+>  looks like new He cylinder connected, not turned on yet.  Will get Bill to do it tomorrow.
+20-08-2010  00:56:03 user:Tom Murphy:
+>  CLK, PPS alarms reset.
+20-08-2010  16:51:05 user:Tom Murphy:
+>  gas hooked up; 2250 psi; let the liquefying begin!  He on 2 hour interval, starting 65.6
+22-08-2010  23:48:10 user:Tom Murphy:
+>  cleared RelHum1 alarm
+27-08-2010  06:02:23 user:Tom Murphy:
+>  just turned old cylinder back on at 210 psi, LHe at 90.5; has enough to last until morning
+27-08-2010  06:03:07 user:Tom Murphy:
+>  BTW, at APO; had Bill turn of He cylinder Wed morning, about 39 hours ago.
+27-08-2010  06:03:50 user:Tom Murphy:
+>  cleared RelHum1, also cleared LHe alarm since now over 90(yay!)
+27-08-2010  15:43:26 user:Tom Murphy:
+>  about to shut off He; 92.8, 53 psi.
+27-08-2010  15:58:00 user:Tom Murphy:
+>  new cylinder (regular He) in; 2147 psi; 93.05; nailed the 60 psi setting: 60.001!
+28-08-2010  05:07:58 user:Tom Murphy:
+>  1936 psi; 95.84
+29-08-2010  03:19:26 user:Tom Murphy:
+>  1623 psi; 99.5; 1690 psi on dial; shutting off for night: will polish off tomorrow
+29-08-2010  04:32:28 user:Tom Murphy:
+>  dewar heater coming up slowly this time, unlike previous times when it oscillated into equilibrium.
+30-08-2010  01:30:51 user:Tom Murphy:
+>  about to turn gas back on for final push
+30-08-2010  03:21:20 user:Tom Murphy:
+>  turned off He at cylinder, at port, and at entry to dewar.  We're DONE..
+30-08-2010  04:15:20 user:Tom Murphy:
+>  set LHe interval for 104 hours

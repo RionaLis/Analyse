@@ -1,0 +1,41 @@
+Filename            : AP090800.log
+Station             : Apache Point, New Mexico, USA
+Instrument          : GWR OSG 046
+Author              : Tom Murphy (tmurphy@physics.ucsd.edu)
+C**********************************************************
+03-08-2009  15:09:14 user:Tom Murphy:
+>  RelHm alarm reset
+03-08-2009  15:10:08 user:Tom Murphy:
+>  seems unfiltered resid and F60 resid don't subtract the same: amplitude somewhat different!  Also relative offset!
+10-08-2009  22:39:34 user:Tom Murphy:
+>  Grav-1, Tempr1, RelHum1 alarms cleared
+10-08-2009  22:41:03 user:Tom Murphy:
+>  LHe updating correctly now
+10-08-2009  22:57:23 user:Tom Murphy:
+>  event at 4:15 is mag 6.6 off Australia at 4:06;
+>  HUGE event at 20:12 is mag 7.6 off Myanmar at 19:55
+14-08-2009  04:37:36 user:Tom Murphy:
+>  no alarms; in summer shutdown until Sept 7
+14-08-2009  04:41:37 user:Tom Murphy:
+>  why is unfiltered pk-pk only 30 nm/s^2, while F60 filtered residual is +/- 0 nm/s^2 over last 24 hours, and shape is also different?
+17-08-2009  21:37:36 user:Tom Murphy:
+>  Dewr-P, Tempr1, RelHum1 alarms cleared
+17-08-2009  21:42:05 user:Tom Murphy:
+>  unnatural excursion at 18:41:57 to 18:43:03
+>  followed by step offset (real or fake?) at 18:50:19
+21-08-2009  00:50:36 user:Tom Murphy:
+>  LHe not logging at approp intervals
+21-08-2009  00:51:56 user:Tom Murphy:
+>  manual update of LHe
+29-08-2009  15:46:00 user:Tom Murphy:
+>  Dewr-P and RelHum1 alarm LEDs cleared
+29-08-2009  15:49:16 user:Tom Murphy:
+>  forced LHe update
+29-08-2009  15:50:39 user:Tom Murphy:
+>  restarting UIPC to see if this fixes He refresh, and also see if F60 resid flattens out like instantaneous resid does...
+
+
+29-08-2009  15:53:07 user:Tom Murphy:
+>  restart successful
+30-08-2009  23:28:20 user:EB:
+>  Reset RelHum1 alarm

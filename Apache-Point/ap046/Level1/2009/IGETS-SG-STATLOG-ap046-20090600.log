@@ -1,0 +1,68 @@
+Filename            : AP090600.log
+Station             : Apache Point, New Mexico, USA
+Instrument          : GWR OSG 046
+Author              : Tom Murphy (tmurphy@physics.ucsd.edu)
+C**********************************************************
+02-06-2009  04:52:49 user:Tom Murphy:
+>  event at 2:30 is 6.5 at 2:17 in vanuatu (near new zealand)
+02-06-2009  04:55:40 user:Tom Murphy:
+>  getting bad UPS packets since Fritz put in null modem today...
+03-06-2009  17:12:41 user:Tom Murphy:
+>  CLK and PPS "LEDs" were red
+03-06-2009  17:22:07 user:Tom Murphy:
+>  Eric from GWR joining VNC connection from GWR....eb
+
+
+03-06-2009  17:37:34 user:Tom Murphy:
+>  restart UIPC new version
+
+
+03-06-2009  17:41:49 user:Tom Murphy:
+>  restart after confirming Lhe 104 hours...
+03-06-2009  17:59:31 user:Tom Murphy:
+>  systems checkout: now have comm to UPS; some concern over intermittent tendency to report that shutdown status is SHUTDOWN, but not clear this is
+>  "real"
+03-06-2009  22:34:00 user:Tom Murphy:
+>  event at 21:40 is 5.7 off Baja tip at 21:37
+05-06-2009  04:31:49 user:Tom Murphy:
+>  something amiss on GPS clock?  LEDs red; system log errors
+09-06-2009  18:50:21 user:Tom Murphy:
+>  long time, no look;
+>  GPS "LEDs" were red; cleared
+13-06-2009  03:05:06 user:Tom Murphy:
+>  brief check-in; all looks ok
+15-06-2009  20:10:05 user:EB:
+>  eb chicking in from GWR to see if the ups shutdown message is ever seen??
+15-06-2009  20:25:03 user:EB:
+>  hey EB; I just popped in (Tom)
+
+15-06-2009  20:26:07 user:EB:
+>  Hi, Ken our software guy is here and we are trying to figure out why the UPS reports the shutdown message even though it clearly is not sutting down.
+>  We have a system here and it works fine so we are looking at yours.
+>  \....eb
+15-06-2009  20:26:37 user:EB:
+>  Okay; I'll check back in later--odd that we should be on at the same time given the recent infrequency of my visits!
+
+15-06-2009  20:27:07 user:EB:
+>  Yes...I havent been checking lately either ...good afternoon...
+15-06-2009  20:32:58 user:EB:
+>  eb signing off for now....eb
+18-06-2009  20:46:25 user:Tom Murphy:
+>  everything looks okay
+18-06-2009  22:23:57 user:EB:
+>  quick login by eb to check a data file header
+>  ....eb
+18-06-2009  22:31:26 user:EB:
+>  Note to Tom Murphy:
+>  You might want to edit the config file to change the author to your email addres.
+>  The file is at d:\gwr_o046\gwr_o046.cfg.
+>  .....eb
+18-06-2009  22:37:33 user:EB:
+>  Its nice to see that clean tide signal, green LEDs, and 100.1He level!
+>  eb signing off from GWR
+22-06-2009  23:25:08 user:Tom Murphy:
+>  Main tab LEDs green after days; good sign
+27-06-2009  01:39:34 user:Tom Murphy:
+>  all looks good; had to reset Data Alarm LED
+30-06-2009  00:33:36 user:Tom Murphy:
+>  had to clear data alarm LED for Dewar-P

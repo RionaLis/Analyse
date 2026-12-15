@@ -1,0 +1,215 @@
+Filename            : AP090500.log
+Station             : Apache Point, New Mexico, USA
+Instrument          : GWR OSG 046
+Author              : Tom Murphy (tmurphy@physics.ucsd.edu)
+C**********************************************************
+01-05-2009  22:06:40 user:Tom Murphy:
+>  transfer April TSF file; check on system
+05-05-2009  17:47:23 user:RJW:
+>  Check temperature range of electronics.
+>  ...rjw
+
+
+05-05-2009  23:22:31 user:Tom Murphy:
+>  started new UIPC & chn_o046.cfg file
+06-05-2009  01:22:17 user:Tom Murphy:
+>  set alarm values & verified various bug fixes;
+>  saw that restart incorporated c0 offset coeffficient; calc didn't seem to change much, but resid in calc file did-->mysterious
+06-05-2009  18:01:58 user:Administrator:
+>  added EB as user with administrative permissions
+>  ....eb
+06-05-2009  21:07:17 user:Tom Murphy:
+>  verify ftp setup looks okay;
+>  yesterday only got raw grav, not many of the others??
+>  will not raise alarm if okay today...
+07-05-2009  17:48:45 user:EB:
+>  FTP only sending first in queue; queue building up; TSF now included (and has RelHum fields now)
+07-05-2009  18:25:45 user:EB:
+>  put in some new wavegroup numbers, but not a perfect match to the fields already there.  So may be insufficient...
+08-05-2009  15:54:47 user:Tom Murphy:
+>  hot yesterday; TREE (really EE) got to 30 C.
+>  flurry of telescope moves around 8h to 22h yesterday do not imprint on F60 residual at all
+
+
+09-05-2009  00:29:48 user:Tom Murphy:
+>  restarting with hybrid wavegroup using a frit provided by Juergen
+09-05-2009  00:44:26 user:Tom Murphy:
+>  connected new He bottle and opened valve, then off again.  \\\\connect at 6:40 local;
+>  plan is to see how fast leak is.  \read 2300 psi high side, 63 psi low; see 0.800V and .298V
+09-05-2009  00:54:28 user:Tom Murphy:
+>  so far high pressure is holding *much* better than it did last time.  I wonder if the old bottle's valve seat was scuffed.
+>  Installed protective cover in front of 1U CPU in TREE
+09-05-2009  01:19:26 user:Tom Murphy:
+>  Changed chn file to convert pressure sensors to PSI not kPa.  I know I should embrace metric, but I guess I have more intuition about PSI after all...
+09-05-2009  01:19:40 user:Tom Murphy:
+>  seems I must restart UIPC...
+
+
+09-05-2009  01:21:04 user:Tom Murphy:
+>  changed chn file to present pressure in PSI not kPa.  Seems it worked fine...
+09-05-2009  04:40:53 user:Tom Murphy:
+>  opened up He for liquification to begin...
+09-05-2009  04:44:07 user:Tom Murphy:
+>  Tilt reacted strongly to turning on He pressure, but recovered;
+>  Set LHe measurement interval to 2 hours
+09-05-2009  04:47:41 user:Tom Murphy:
+>  got a gravity bump from the He turn-on, probably because of tilt jog;
+>  set off 1 minute period oscillation in sphere, it seems
+09-05-2009  16:22:42 user:Tom Murphy:
+>  LHe transfer rate all messed up: the units labled l/m, l/h, l/d
+>  read 2.624, 0.044, 0.002, respectively.  The 2.624 number is about
+>  right for l/d (not l/min), in which case, l/h = 0.109, l/m = 0.0018.
+>  The numbers presented are reversed, but also suggest 60 hours per day
+>  and 24 minutes per hour.  The multiply to the correct number of minutes
+>  per day, but reverse the numbers.
+09-05-2009  16:36:35 user:Tom Murphy:
+>  correlating Tom are you there??  Yess--Who is this? Its RJW - plz give me a call!
+>  at what #?858 452-7655OK
+09-05-2009  17:39:05 user:Tom Murphy:
+>  took front and back covers off TREE
+09-05-2009  18:20:08 user:Tom Murphy:
+>  EB on line from GWR....will email you shotrly regarding LHe filling.
+>  ....EB
+09-05-2009  18:31:17 user:Tom Murphy:
+>  I just sent an email regarding liquifaction.
+>  I suggest turning off the LHe supply gas to the dewar when the Liquifaction slope flattens out near 100
+>  If you go a few hours past this time it should not cause problems.
+>  If noise were to increase due to overfilling, the situation can be remedied by turning off the refrigeration system for a period of time.
+>  ....Eric
+09-05-2009  18:33:27 user:Tom Murphy:
+>  Eric signoing off of VNC.
+>  Looks like liquifaction is proceeding very nicely!
+>  Good luck with everything!
+>  ....EB
+10-05-2009  00:08:30 user:Tom Murphy:
+>  temporarily shutting off UIPC for remote card swap.
+>  also will revert to older wavegroup...
+10-05-2009  00:09:43 user:Tom Murphy:
+>  hmm--this time new wavegroup changed theory right away; maybe don't have to shut off??
+
+
+10-05-2009  00:23:56 user:Tom Murphy:
+>  restart okay; big transients that will have to be removed; maybe some ringing, but not too bad; grav picked up where it left off...
+10-05-2009  00:24:43 user:Tom Murphy:
+>  T1-Ext and T2-Ext look reasonable.  T3-Ext unreasonable
+10-05-2009  01:16:16 user:Tom Murphy:
+>  just hooked up heater and back of tree with omega controller
+10-05-2009  01:26:40 user:Tom Murphy:
+>  closing up front of tree...
+>  feeling hot air coming out...
+10-05-2009  01:47:10 user:Tom Murphy:
+>  hooked up UPS via gender changer; no effect on comm fault
+>  had to open front of tree to check
+10-05-2009  02:12:46 user:Tom Murphy:
+>  starting up scope; az 102.5; el 29
+10-05-2009  02:13:28 user:Tom Murphy:
+>  slewing to 262, 47
+10-05-2009  02:17:28 user:Tom Murphy:
+>  event at 1:21 is 5.8 quake off ecuador at 1:16 UT
+10-05-2009  02:30:58 user:Tom Murphy:
+>  definitely saw that big azimuth slew at 2:13
+10-05-2009  02:38:21 user:Tom Murphy:
+>  big slew
+
+10-05-2009  02:38:52 user:Tom Murphy:
+>  going to 5
+10-05-2009  02:58:25 user:Tom Murphy:
+>  slew to south (-24.7) a few minutes back
+10-05-2009  03:22:30 user:Tom Murphy:
+>  barely see a slew from -30 to -75 at 3:09
+10-05-2009  03:46:04 user:Tom Murphy:
+>  barely see -75 to -178 slew at 3:16
+10-05-2009  05:54:34 user:Tom Murphy:
+>  scope hit az wrap at -180 and had to slew all the way around to +180 at 4:44 UTC; made cute dip in grav...
+10-05-2009  06:48:23 user:Tom Murphy:
+>  temperature looking rock steady now.
+10-05-2009  06:54:06 user:Tom Murphy:
+>  Having watched a number of azimuth slews and associated steps in gravity, there is now no question in my mind that this is *the* cause of the steps, and
+>  therefore should be easy to map and remove.
+10-05-2009  15:42:27 user:Tom Murphy:
+>  scope shut down at 8:00 UT last night; last big step at 6:14; small step at 8:00
+10-05-2009  15:42:59 user:Tom Murphy:
+>  Temperature indeed rock-solid all night, so have regulation, and can call it a TREE again
+10-05-2009  15:45:19 user:Tom Murphy:
+>  switch to hybrid wavegroup: mostly to see if effect is "now" without UIPC restart
+10-05-2009  17:51:50 user:Tom Murphy:
+>  front cover off; adjusted setpoint to 30 C from 35C
+10-05-2009  17:53:38 user:Tom Murphy:
+>  rear panel off tree and unplugged
+10-05-2009  19:34:31 user:Tom Murphy:
+>  fan/heaters re-mounted on back panel; back panel on, plugged in
+>  closing up front now
+10-05-2009  20:20:10 user:Tom Murphy:
+>  reverting to original wavegroup
+10-05-2009  21:01:56 user:Tom Murphy:
+>  back lid off briefly to affix some left-out rack screws; also test BNC connection for monitoring heater duuty cycle.
+>  Put fans at 48 V (jumper in SmartFan) because we had creeped to 0 1.955303e-278ating duty cycle (ran out of control range at 30.0 setpoint)
+11-05-2009  02:14:58 user:Tom Murphy:
+>  dome open at 2:11
+11-05-2009  02:15:42 user:Tom Murphy:
+>  first slew 2:15
+11-05-2009  02:18:28 user:Tom Murphy:
+>  but 2:15 slew was small (114 to 90); 2:17 slew to 58
+11-05-2009  15:45:32 user:Tom Murphy:
+>  shut off needle valve to dewar @ 15:41; left main cylinder valve open; cyl reads 1208 psi (electronically; physical looks closer to 1300)
+11-05-2009  17:31:17 user:RJW:
+>  RJW checking TREE temperatures.
+>  ...rjw from GWR
+12-05-2009  06:34:32 user:Tom Murphy:
+>  back home; checking system
+12-05-2009  06:36:41 user:Tom Murphy:
+>  set LHe high threshold to 100.5
+12-05-2009  19:34:48 user:RJW:
+>  Difficult to know what is happening with TREE temp control lowered \set point from 35 to 30 C.
+>  Some of the electronic temp sensors correlate; some anticorrelate; some look fairly well controlled.
+>  But over a 5 C room temp change G1 is only controlled to 2.5 C, which is not very good.
+>  Note: also changed Remote Control card at same time changed set point.
+>  ...rjw
+14-05-2009  03:45:24 user:Tom Murphy:
+>  He leaking slowly from cylinder, even though needle valve is off
+14-05-2009  03:45:58 user:Tom Murphy:
+>  obvious azimuth steps last night
+15-05-2009  15:52:48 user:Tom Murphy:
+>  very clean resids last 24 hours
+>  Temp_TY controlled to 0.5 C
+16-05-2009  17:50:00 user:Tom Murphy:
+>  event at 1:07 was 6.4 quake at 00:53 at Kermadec Islands
+>  smaller events at ~18:00 were 4.5-ish at Kodiac Island
+17-05-2009  20:38:01 user:Tom Murphy:
+>  large tilt events at 10:29 and 13:19 of unknown cause
+17-05-2009  20:40:23 user:Tom Murphy:
+>  Dewar heater, dewar pressure jog at same time, esp. later 13:19 event.  Seem to precede tilt reaction.
+19-05-2009  00:07:30 user:Tom Murphy:
+>  event at 14:10 is 5.8 near coast of Peru at 14:01
+22-05-2009  20:45:47 user:Tom Murphy:
+>  severe disruptions in gravity signal 13:35:12 to 13:36:53; 14:21:49 to 14:22:28; 14:32:09 to 14:33:46
+>  cause unknown; status plot shows no anomalies preceding this activity
+22-05-2009  22:54:59 user:RJW:
+>  rjw looking from GWR at above phenom.
+22-05-2009  23:12:18 user:RJW:
+>  These events above are very short.  It is almost like the signal cable or drive cable was
+>  disconnected and reconnected.
+>  I notice that the system is operating with the GEP-3 Remote enabled.  Perhaps someone came on line
+>  and disturbed the system.  For example turing the Grav from Run to Open loop and back; or chaning the gain and back.
+>  These all seem unlikely; unless Eric and Ken were looking at the system - but I see no evidence of someone external
+>  signing on.
+>  ....rjw
+25-05-2009  23:58:21 user:Tom Murphy:
+>  cleared CLK, PPS, and DAC Status alarms--no idea why triggered
+27-05-2009  04:32:29 user:Tom Murphy:
+>  big step (actually, a series of steps) at 18:22--large and of unknown origin
+28-05-2009  16:38:18 user:Tom Murphy:
+>  HUUUGE quake signal at 8:30 is 7.1 mag offshore Honduras at 8:24
+28-05-2009  16:59:31 user:Tom Murphy:
+>  APO UPS failure at 3:17 UTC did not affect gravimeter...
+28-05-2009  17:19:03 user:Tom Murphy:
+>  Eric--I got called away: check out the jump at about 18:30 yesterday...
+>  ...Tom
+28-05-2009  19:02:18 user:Tom Murphy:
+>  step series at 18:22 is crane test masses (3) being moved back into place.
+>  24 hours earlier they moved the masses out, which is also visible!
+28-05-2009  21:21:18 user:EB:
+>  hi from GWR
+>  ....EB
+31-05-2009  16:18:10 user:Tom Murphy:
+>  series of huge disruptions on 5-30 at 8:45 to 10:00 UTC.  Not correlated with seismic events.  Mystery.

@@ -1,0 +1,149 @@
+Filename            : AP091000.log
+Station             : Apache Point, New Mexico, USA
+Instrument          : GWR OSG 046
+Author              : Tom Murphy (tmurphy@physics.ucsd.edu)
+C**********************************************************
+01-10-2009  00:08:35 user:Tom Murphy:
+>  another big event (7.6 at 0:16) appearing at 10:32 is off southern Sumatra
+02-10-2009  02:46:44 user:Tom Murphy:
+>  At APO.  Have heater retrofit, compressor pressure/temp sensor, TREE insulation.  Will install sometime this visit.
+02-10-2009  19:46:19 user:Tom Murphy:
+>  opened TREE front and soon back for heater refit, etc.
+02-10-2009  20:07:45 user:Tom Murphy:
+>  big dome move right now
+02-10-2009  20:08:16 user:Tom Murphy:
+>  swapped gray breakout box; no AC power necessary
+02-10-2009  20:16:33 user:Tom Murphy:
+>  compressor meas cable routed out thru left side hole of TREE (pressure right-angle heads barely make it!)
+02-10-2009  23:04:16 user:Tom Murphy:
+>  fixin to plug in rear panel w/heater assy
+02-10-2009  23:09:08 user:Tom Murphy:
+>  back lid on, plugged up
+02-10-2009  23:11:41 user:Tom Murphy:
+>  foam strip on top of TREE rack not yet in; do a test run without first
+02-10-2009  23:12:23 user:Tom Murphy:
+>  about to close up front, then turn off compressor and install manifold for pressure sensors.
+02-10-2009  23:28:33 user:Tom Murphy:
+>  sensors hooked up and manifold on; compressor still off
+03-10-2009  00:09:50 user:Tom Murphy:
+>  buttoning up front for the night...
+03-10-2009  00:10:52 user:Tom Murphy:
+>  oh--prior to restarting the compressor, the familiar chirp was gone, and reportedly has been for some time.  It came back for a bit when the compressor
+>  came back on, but is already subdued again.
+03-10-2009  00:12:03 user:Tom Murphy:
+>  also, the series of UPS-reported AC failures last week were very likely associated with a scheduled power outtage and generator operation.  Will look into
+>  times of generator operation--maybe it's dirty enough to make the UPS register many complaints.
+03-10-2009  03:37:24 user:Tom Murphy:
+>  Dewr-P alarm reset
+03-10-2009  19:08:53 user:Tom Murphy:
+>  temperatures held within about 1-deg-C range
+05-10-2009  01:27:48 user:Tom Murphy:
+>  RelHum1 alarmed (201; got e-mail)
+05-10-2009  02:29:36 user:Tom Murphy:
+>  opened up TREE front, soon back, to install insulation
+05-10-2009  02:30:15 user:Tom Murphy:
+>  also, just turned on He cyl to get a read of its pressure.  Analog says 700 psi, sensor says 750.
+05-10-2009  04:07:04 user:Tom Murphy:
+>  was wrong in prev. msg: analog reads 800 psi, not 700; sensor reads 750.
+05-10-2009  04:08:31 user:Tom Murphy:
+>  all 5 insulation panels on with spray adhesive; blocked up with foam pushers for overnight, will remove tomorrow.  Back closed now, front closing in a few.
+>  Also installed foam strip un back top of rack for better contrlled airflow.
+05-10-2009  04:39:27 user:Tom Murphy:
+>  controller website (192.168.2.100) shows that the control is very good, between 29.8-30, as intended.
+>  The fans are now at 1.8-2.0 V (9-10 V at fan) instead of at the 1.52 V floor, now that insulation is in place.
+>  Now we wait for rest of box to come to equilibrium.
+05-10-2009  14:48:47 user:Tom Murphy:
+>  Temps look pretty darn flat (though not much external variation either).
+05-10-2009  15:31:01 user:Tom Murphy:
+>  front lid off; soon rear; removing foam blocks.  keyboard toasty on cool hands.
+>  Turned off He cyl.
+05-10-2009  15:58:11 user:Tom Murphy:
+>  back on; put labels on rear connector cables; front going on...
+05-10-2009  17:32:11 user:Tom Murphy:
+>  checked on UPS power glitches on Sept 27.  There was a scheduled outage from 9:00 to 12:00 UTC.
+>  All the UPS failures reported were within this window (started 8:59:21), while the local generator was on.
+05-10-2009  19:06:19 user:Tom Murphy:
+>  cleared Dewr-P alarm
+05-10-2009  19:10:44 user:Tom Murphy:
+>  Temp_TX and Temp_TE changed places after taking out foam block supports.
+>  Mostly it's that Temp_TX went down more than a degree; most went down, but Temp_TE rose a bit.
+06-10-2009  06:10:35 user:Tom Murphy:
+>  temps starting to sag in decreasing ambient
+07-10-2009  01:16:28 user:Tom Murphy:
+>  RelHum1, Dewr-P alarms reset; will add to e-mail so we understand better
+07-10-2009  01:21:24 user:Tom Murphy:
+>  Temps appear to be holding to within 1 deg range, but no extreme external swings yet.
+08-10-2009  00:57:02 user:Tom Murphy:
+>  cleared alarms for Grav1, Tempr1, RelHum1
+08-10-2009  00:59:59 user:Tom Murphy:
+>  7.8 and 7.7 quakes off Vanuatu/Santa Cruz islands at 22:03 and 22:18
+10-10-2009  00:20:58 user:EB:
+>  eb looking at the resids to see if the resid and residf60 stil disagree in amplitude..
+>  ..finding it hard to reproduce the trouble at GWR!
+>  ...eb
+10-10-2009  00:34:38 user:EB:
+>  It appears that the Resid and residF60 residual plots are now in agreement.
+>  As far as I know the only change was to correct the gain coef for the F60 channel changing it from -750 to -784.3.
+>  Have to do the math to see if this change could account for th edifference in the two ploted values of 40nm/s^2pp compared to 135nm/s^2pp
+>  observed on 9/17/2009.
+>  Now a rough comparison is about 49nm/s^2pp compared to 51nm/s^2pp, which is within the margin of error i would expect from this pp calculation by
+>  "eye".
+>  ....Eric
+10-10-2009  01:15:51 user:EB:
+>  I checked the math...yes the incorect gain factor in the chaneels.cfg file on the F60 channels would account for the incorrect resid60 values.
+>  Must remember to update ALL ocurences of the gravity gain coeficients in both the channels config file and the gwr config files.
+>  Internal GWR note:  In the future these should all be moved to a single location.
+>  ....eb...bye
+10-10-2009  01:18:03 user:EB:
+>  The tidal model for this site should still be improved to achieve smaller tidal residuals.
+>  ....Eric
+10-10-2009  22:43:42 user:Tom Murphy:
+>  looking healthy--and in resp. to prev. comments; yes, the gain change from 750 to 784 brought the F60 resid in agreement
+>  with the normal resid.  A better tidal model will be nice, but must first get ETERNA running somewhere at UCSD...
+12-10-2009  19:13:05 user:Tom Murphy:
+>  RelHum1 reset; reached 120 at 06:01
+13-10-2009  00:21:46 user:Tom Murphy:
+>  big jump at 05:29 is *not* dome motion: LOOKS LIKE OFFSET/JUMP
+13-10-2009  00:22:07 user:Tom Murphy:
+>  talking to APO about giving us dome signal into AD-1.
+13-10-2009  17:06:54 user:EB:
+>  EB...just checking a field name in the channels config file.
+>  ....bye...EB
+13-10-2009  17:14:46 user:EB:
+>  Looked quickly at 10-12-09 05:29 step which TWM asked about.
+>  Mode filter signature also looks to me like an offsett ocurred then.
+>  ...EB
+
+14-10-2009  03:03:30 user:Tom Murphy:
+>  changed e-mail to come from "APO Gravimeter" instead of "Tom Murphy" to more easily separate e-mails from the two...
+14-10-2009  03:04:37 user:Tom Murphy:
+>  cleared RelHum1 alarm (142 17545132672r something like this)
+14-10-2009  22:16:21 user:Tom Murphy:
+>  cleared Tempr1, RelHum1 alarms
+17-10-2009  00:32:38 user:Tom Murphy:
+>  Big jump at 11:37 looks like offset jump
+17-10-2009  22:29:18 user:Tom Murphy:
+>  reset Tmpr1 alarm
+20-10-2009  00:39:27 user:Tom Murphy:
+>  fans working today (ambient around 23)
+20-10-2009  00:43:00 user:Tom Murphy:
+>  jump at 11:06 was dome move from -65 to 104 deg (170 deg move)
+21-10-2009  03:54:57 user:Tom Murphy:
+>  cleared RelHum1 alarm
+>  temps holding steady
+>  clean record of late (earth quiet)
+24-10-2009  06:16:59 user:Tom Murphy:
+>  CLK, PPS, Tmpr1, RelHum1 alarms all cleared
+>  ...TMW
+27-10-2009  04:08:46 user:Tom Murphy:
+>  CLK, PPS, Tmpr1, RelHum1 all cleared---deja vu
+27-10-2009  04:10:11 user:Tom Murphy:
+>  CLK and PPS just failed in front of my eyes; looked at complete info, and looks fine: overdetermined fixes error was all
+28-10-2009  22:56:40 user:Tom Murphy:
+>  CLK, PPS, Dewr-P alarms reset
+29-10-2009  15:05:21 user:Tom Murphy:
+>  outside air < -7 C overnight; < 0 C around TREE; hardest test yet
+>  ...
+>  Got 5-inches of snow overnight (do we see grav. signal from snow on dome?
+29-10-2009  15:09:55 user:Tom Murphy:
+>  TREE temps sagged about 1 C in last 24 hours as external temp (T3) fell about 10 C and outside fell 13 C to -11.

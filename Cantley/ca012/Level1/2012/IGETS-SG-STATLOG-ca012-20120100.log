@@ -1,0 +1,36 @@
+Filename                : CA120100.LOG
+Station                 : Cantley, Quebec, Canada
+Instrument              : GWR T012 TT70
+Author                  : jacques.liard@nrcan.gc.ca
+yyyymmdd hhmmss comment
+C********************************************
+77777777
+20120103 152929 C GAGNON: Routine report
+20120103 152929 He at 72.1% 6.2 PSIG
+20120103 152929 internal temp 19 at thermostat increased to 20 and heat pump started up
+20120103 162823 C GAGNON: Problem report
+20120103 162823 gwr computer had wrong year and day, 2014 and jan 2. Voltmeters both indicating jan 2 2013.
+20120103 162823 restarted program and all were set to right dates and time.
+20120103 170412 C GAGNON: Problem report
+20120103 170412 rebooted cpu and program ran for ten minutes then an error occured and program restarted date and time still good.
+20120103 175125 C GAGNON: Problem report
+20120103 175125 date changed to 2014 again voltmeters remain at 2012, disconnected trimble gps serial cable will leave it off and 
+20120103 175125 run time and date from computer and set manually
+20120105 161213 C GAGNON: Problem report
+20120105 161213 Changed Trimble GPS receiver.  The GPS receiver is outputting correct date and time.  Uploaded the time to PC and 
+20120105 161213 PC and GWR date was switched to 2016-01-01.  Reset the PC clock manually at 2012-01-05-16-07-30
+20120112 151815 J LIARD: Problem report
+20120112 151815 New Trimble TGS(beta) installed and running to set the clock every two
+20120112 151815 hours; the old TimeKeeper was adding a year for every day of the week
+20120112 151815 starting Jan 1, 2012
+20120113 145646 J LIARD: Routine report
+20120113 145646 He at 69.3% and 18 PSI
+20120113 145646 the gaps are due to GPS time tests
+20120116 161546 J LIARD: Problem report
+20120116 161546 GPS time not being set right - and hanging the GWR program also
+20120117 135210 J LIARD: Problem report
+20120117 135210 short GPS test - no resolution yet
+20120120 214442 J LIARD: Routine report
+20120120 214442 I have added a scheduler to set the clock time with the GPS in the other room
+20120120 214442 by using w32tm /resync function and using internet time function to 132.156.120.122
+99999999
