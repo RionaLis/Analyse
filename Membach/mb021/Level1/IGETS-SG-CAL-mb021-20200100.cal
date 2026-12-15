@@ -1,0 +1,18 @@
+This work is freely available under a Creative Commons - Attribution 4.0 (CC-BY) Licence. 
+When using the dataset please cite it as follows
+Van Camp, Michel; Hendrickx, Marc; Castelein, Stefaan; Martin, Henri; Rapagnani, Giovanni (2021): Superconducting Gravimeter Data from Membach - Level 1. GFZ Data Services
+https://doi.org/10.5880/igets.mb.l1.001
+Filename            : IGETS-SG-CAL-mb021-20200100.cal                          
+Station             : Membach laboratory, Belgium              
+Instrument          : GWR C#021                            
+Author              : M. Van Camp (mvc@oma.be)      
+each line gives the date and any updated value such as gcal, pcal, the time lag, 
+their errors and 'applied since' date. The format is (a8,4f10.4,2f10.3,5x,a8) 
+yyyymmdd gcal(nm/s^2/V); err; pcal(hPa/V); err;   time lag(s); err;   applied since
+C**************************************************************************************
+20210216 -784.0000    0.3000   133.322      .000     9.900     0.060     19980611
+20210216 -784.0000    0.3000   133.322      .000     9.790     0.060     19990909
+20210216 -784.0000    0.3000   133.322      .000     9.900     0.060     19991101
+20210216 -784.0000    0.3000   133.322      .000     9.790     0.060     19991201
+20210216 -784.0000    0.3000   133.322      .000     8.880     0.060     20051101
+20210216 -784.0000    0.3000    60.000     0.001     8.880     0.060     20110616 Add 800 to the calibrated pressure

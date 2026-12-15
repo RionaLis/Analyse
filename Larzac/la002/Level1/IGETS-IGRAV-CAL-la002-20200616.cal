@@ -1,0 +1,13 @@
+Filename            : IGETS-IGRAV-CAL-la002-20200616.cal
+Station             : Larzac, France
+Instrument          : IGRAV 002
+Author              : C. Champollion (cedric.champollion@umontpellier.fr)
+Author              : N. Lemoigne (Nicolas.Lemoigne@gm.univ-montp2.fr)
+each line gives the date and any updated value such as gcal, pcal, the time lag,
+their standard deviations and 'applied since' date. the format is (a8,6f10.3,5x,a8)
+This .cal file is a priliminary one, it will be improved, particularly in terms of uncertainty
+yyyymmdd gcal(nm/s^2/V); std; pcal(hPa/V); std; time lag(s); std; applied since
+C**********************************************************************************
+20110501  -894.8         0.0    1.0    0.0                        20110511
+20200615  -901.3         0.0    1.0    0.0                        20180101
+99999999
